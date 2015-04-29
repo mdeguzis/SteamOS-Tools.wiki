@@ -1,4 +1,4 @@
-Welcome to the SteamOS-Tools wiki!
+###Welcome to the SteamOS-Tools wiki!
 ***
 Here you can find information on SteamOS-Tools
 
