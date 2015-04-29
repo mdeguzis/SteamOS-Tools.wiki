@@ -1,0 +1,10 @@
+Welcome to the SteamOS-Tools wiki!
+***
+Here you can find information on SteamOS-Tools
+
+***
+###Source website
+Scripts and modules are developed and maintained by PK, owner and main editor of www.libregeek.org. The project also owes a lot to contributions and assistance from others. You can find them, and their notable contributions in the AUTHORS file. If you are interested in any information related to that website or this project, you can always use the Contact page to submit an inquiry.
+
+Thank you!  
+**-pk**
