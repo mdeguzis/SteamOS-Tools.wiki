@@ -8,6 +8,7 @@
 
 #### Utilities
 * [Building chroots for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Building-chroots-for-testing)
+* [Building Docker containers for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Build-Docker-container-for-testing)
 * [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
 
 ##### Quick Links
