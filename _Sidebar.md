@@ -4,6 +4,7 @@
 * [Development and Features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features)
 
 ##### Software
+* [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
 
 #### Utilities
