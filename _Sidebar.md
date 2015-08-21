@@ -7,8 +7,8 @@
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
 
 #### Utilities
-* [Build chroots for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Building-chroots-for-testing)
-* [Build Docker containers for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Build-Docker-container-for-testing)
+* [chroots for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Building-chroots-for-testing)
+* [Docker containers for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Build-Docker-container-for-testing)
 * [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
 
 ##### Quick Links
