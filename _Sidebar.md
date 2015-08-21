@@ -11,6 +11,7 @@
 * [chroots for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Building-chroots-for-testing)
 * [Docker containers for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Build-Docker-container-for-testing)
 * [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
+* [Pairing PS3 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS3-controllers)
 
 ##### Quick Links
 
