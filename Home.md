@@ -1,4 +1,5 @@
 ###Welcome to the SteamOS-Tools wiki!
+![SteamOS Banner](https://noplatform.files.wordpress.com/2013/09/steamos_logo.jpg)
 ***
 Here you can find information on SteamOS-Tools
 
