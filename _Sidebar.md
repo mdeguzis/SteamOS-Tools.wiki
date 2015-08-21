@@ -4,6 +4,9 @@
 * [Development and Features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features)
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
 
+#### Utilities
+* [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
+
 ##### Quick Links
 
 #### External Links
