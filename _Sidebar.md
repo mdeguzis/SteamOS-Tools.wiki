@@ -6,6 +6,7 @@
 ##### Software
 * [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
+* [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
 
 #### Utilities
 * [chroots for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Building-chroots-for-testing)
