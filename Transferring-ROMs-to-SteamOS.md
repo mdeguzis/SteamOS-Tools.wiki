@@ -5,6 +5,8 @@ This script transfers ROMs / requested files over your local network using the `
 
 Place any roms into /home/desktop/ROMs
 
+### SSH ROM transfer
+
 You can run the utility using the script file provided here:
 ```
 ./ssh-rom-transfer
