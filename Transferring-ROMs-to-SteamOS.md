@@ -1,7 +1,9 @@
 ### About
 This script transfers ROMs / requested files over your local network using the `scp` Linux application.
- 
-### SSH transfer over the network
+
+### Local transfer
+
+Place any roms into /home/desktop/ROMs
 
 You can run the utility using the script file provided here:
 ```
