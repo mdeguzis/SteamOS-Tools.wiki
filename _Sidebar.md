@@ -13,6 +13,7 @@
 * [Docker containers for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Build-Docker-container-for-testing)
 * [Pairing PS3 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS3-controllers)
 * [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
+* [SteamOS Mega Downloader](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Mega-Downloader)
 * [SteamOS stats tool](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-stats-tool)
 * [Transferring ROMs to SteamOS](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Transferring-ROMs-to-SteamOS)
 
