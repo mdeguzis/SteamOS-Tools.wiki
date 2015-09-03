@@ -1,7 +1,6 @@
 ### About
 Downloads, verifies, and images SteamOS releases to USB drives.
-
-\* Support for burning to CD's coming soon.
+ISO images can also be chosen to be burned to an available optical drive.
 
 ### SteamOS releases supported
 
