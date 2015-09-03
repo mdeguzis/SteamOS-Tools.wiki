@@ -1,6 +1,8 @@
 ### About
 Downloads, verifies, and images SteamOS releases to USB drives.
 
+\* Support for burning to CD's coming soon.
+
 ### SteamOS releases supported
 
 * Alchemist (standard zip, UEFI only)
