@@ -23,7 +23,7 @@ cd SteamOS-Tools/utilities
 ./steamos-mega-downloader
 ```
 
-### Releases information
+### Release information
 
 * [Valve official releases](https://github.com/ValveSoftware/SteamOS/wiki)
 * [Stephenson's Rocket](http://stephensonsrocket.horse/)
