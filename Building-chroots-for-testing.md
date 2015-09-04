@@ -27,7 +27,7 @@ cd SteamOS-Tools
 
 ##### Types: 
 
-[debian|steamos] 
+[debian|steamos|steamos-beta] 
 
 ##### Releases 
 
