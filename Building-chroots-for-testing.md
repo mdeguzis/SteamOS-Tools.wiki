@@ -9,8 +9,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# build-test-chroot-readme.md
-
 ### About
 Builds a Debian Jessie / SteamOS chroot for testing. 
 
