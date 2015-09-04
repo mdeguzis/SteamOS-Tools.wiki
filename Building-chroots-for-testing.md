@@ -20,24 +20,19 @@ This script is very much **in progress**!
 
 Install and run the utility using the script file provided here:
 ```
-./build-test-chroot.sh [type] [release]
-```
-
-#### Types: 
-
-[debian|steamos] 
-
-#### Releases 
-
-Releases (Debian type):       [wheezy|jessie]  
-Releases (SteamOS/Beta type): [alchemist|brewmaster]
-
-Alternatively, and ideally, clone the repo for easy updates
-```
 git clone https://github.com/ProfessorKaos64/SteamOS-Tools
 cd SteamOS-Tools
 ./build-test-chroot.sh
 ```
+
+##### Types: 
+
+[debian|steamos] 
+
+##### Releases 
+
+Releases (Debian type):       [wheezy|jessie]  
+Releases (SteamOS/Beta type): [alchemist|brewmaster]
 
 ### Please note
 
