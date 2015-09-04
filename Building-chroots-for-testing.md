@@ -10,9 +10,8 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ### About
-Builds a Debian Jessie / SteamOS chroot for testing. 
+Builds a Debian Wheezy/Jessie, or SteamOS (brewmaster) chroot for testing. 
 
-This script is very much **in progress**! 
  
 ### Usage
 
