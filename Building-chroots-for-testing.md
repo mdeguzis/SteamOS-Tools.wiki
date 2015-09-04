@@ -32,7 +32,10 @@ cd SteamOS-Tools
 ##### Releases 
 
 Releases (Debian type):       [wheezy|jessie]  
-Releases (SteamOS/Beta type): [alchemist|brewmaster]
+Releases (SteamOS/Beta type): [brewmaster]
+
+Side Note:  
+Due to how repo.steamstatic.com is setup, only the current release is available.
 
 ### Please note
 
