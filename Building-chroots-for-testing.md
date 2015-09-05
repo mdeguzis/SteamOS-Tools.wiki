@@ -28,8 +28,8 @@ cd SteamOS-Tools
 
 ##### Releases 
 
-Releases (Debian type):       [wheezy|jessie]  
-Releases (SteamOS/Beta type): [alchemist|alchemist_beta|brewmaster|brewmaster_beta]
+Releases (Debian type):       [wheezy | jessie]  
+Releases (SteamOS/Beta type): [alchemist | alchemist_beta | brewmaster | brewmaster_beta]
 
 ### Please note
 
