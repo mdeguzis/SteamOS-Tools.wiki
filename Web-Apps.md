@@ -86,7 +86,7 @@ One nice device to have, until I can figure out some gamepad input to control th
 <a name="launchers"></a>
 #Adding launchers to SteamOS
 
-Return to Steam Big Picture Mode and click on your library. Choose the "+" sign and "Add non-Steam game to my library." Locate "Netflix", or any other web app, and hit ok/A on your controller.
+Return to Steam Big Picture Mode and click on your library. Choose the "+" sign and "Add non-Steam game to my library." Locate "Netflix", or any other web app, and hit ok/A on your controller. As of 20150901, The Steam beta client has moved this to Settings > Add Library Shortcut.
 
 <a name="artwork"></a>
 
