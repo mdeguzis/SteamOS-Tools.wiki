@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [SteamOS releases supported](#steamos-releases-supported)
+- [Usage](#usage)
+- [Release information](#release-information)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### About
 Downloads, verifies, and images SteamOS releases to USB drives.
 ISO images can also be chosen to be burned to an available optical drive.

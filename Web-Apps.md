@@ -1,3 +1,27 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Web Apps](#web-apps)
+    - [Table of Contents](#table-of-contents)
+- [Summary](#summary)
+- [Controls](#controls)
+      - [Gamepad](#gamepad)
+      - [Keyoard](#keyoard)
+- [Custom Shortcuts](#custom-shortcuts)
+- [Extensions that provide controller support](#extensions-that-provide-controller-support)
+- [Pre-requisites](#pre-requisites)
+- [Installation](#installation)
+- [The Process](#the-process)
+- [Adding launchers to SteamOS](#adding-launchers-to-steamos)
+- [Additional artowork / Steam banner images](#additional-artowork--steam-banner-images)
+- [**Troubleshooting** ](#troubleshooting)
+- [Thanks](#thanks)
+- [Troubleshooting](#troubleshooting)
+- [<a name="issue1"></a>](#a-nameissue1a)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Web Apps
 
 ### Table of Contents

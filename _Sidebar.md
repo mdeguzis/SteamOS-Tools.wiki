@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+  - [Main Documentation List](#main-documentation-list)
+  - [Software](#software)
+- [Utilities](#utilities)
+  - [Quick Links](#quick-links)
+- [External Links](#external-links)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 [Back to Home](https://github.com/ProfessorKaos64/RetroRig-ES/wiki) 
 ##### Main Documentation List
 * [Adding Debian software](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)

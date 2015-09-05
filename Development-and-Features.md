@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Table of Contents](#table-of-contents)
+- [Development Cycle](#development-cycle)
+- [Current feature set](#current-feature-set)
+    - [Main features](#main-features)
+- [Next Release Goals](#next-release-goals)
+- [Goals for next release:](#goals-for-next-release)
+- [Upcoming Planned Features](#upcoming-planned-features)
+- [Requesting Features](#requesting-features)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### Table of Contents
 * [Development Cycle](#dev)
 * [Current Feature Set](#current)

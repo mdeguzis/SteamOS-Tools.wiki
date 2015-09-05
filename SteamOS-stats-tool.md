@@ -1,14 +1,13 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [steamos-stats.sh](#steamos-statssh)
 - [About](#about)
 - [What currently works](#what-currently-works)
 - [Usage](#usage)
 - [Additional arguments](#additional-arguments)
 - [Volglperf](#volglperf)
-- [Be Warned:](#be-warned)
+    - [Be Warned:](#be-warned)
 - [Please note](#please-note)
 - [For more information on Voglperf](#for-more-information-on-voglperf)
 

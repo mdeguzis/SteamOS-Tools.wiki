@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Local transfer](#local-transfer)
+- [SSH ROM transfer](#ssh-rom-transfer)
+    - [Prompts](#prompts)
+- [Please note](#please-note)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### About
 This script transfers ROMs / requested files over your local network using the `scp` Linux application.
 
