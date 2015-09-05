@@ -6,7 +6,8 @@
 
 [Back to Home](https://github.com/ProfessorKaos64/RetroRig-ES/wiki) 
 ##### Main Documentation List
-* [Adding Debian software](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
+* [Adding Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
+* [Adding Debian sofware](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Desktop-Software)
 * [Development and Features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features)
 
 ##### Software
