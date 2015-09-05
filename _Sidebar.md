@@ -1,11 +1,11 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+**Table of Contents**
 
-  - [Main Documentation List](#main-documentation-list)
-  - [Software](#software)
+- [Main Documentation List](#main-documentation-list)
+- [Software](#software)
 - [Utilities](#utilities)
-  - [Quick Links](#quick-links)
+- [Quick Links](#quick-links)
 - [External Links](#external-links)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
