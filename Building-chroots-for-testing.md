@@ -19,7 +19,7 @@ Install and run the utility using the script file provided here:
 ```
 git clone https://github.com/ProfessorKaos64/SteamOS-Tools
 cd SteamOS-Tools
-./build-test-chroot.sh
+./build-test-chroot.sh [type] [release]
 ```
 
 ##### Types: 
