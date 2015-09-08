@@ -62,11 +62,14 @@ installs extra softare based on feedback and personal preference
 `emulation`          
 retroarch and associated emulators. (in-progress, debs need built)  
 
-`emulation-src`  
-Installs prerequisite packages for compiling emulation packages from source and then compiles and builds libretro packages from source (will take some time to install). See the [script header](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/master/scriptmodules/emu-from-source.shinc) for the latest test stats on build time.  (basic routines are done, some work left)     
-
 `emulation-src-deps`            
 Packages required for [building](https://wiki.debian.org/CreatePackageFromPPA) Debian packages from emulator source code (e.g. ppa:libretro/stable). (in-progress)  
+
+`games-pkg`           
+Installs a some Linux games that you can then add to Steam via the "add non-Steam game" option.
+
+`gaming-tools`         
+Installs some gaming tools, such as jstest, WINE, and more.
 
 `kodi`  
 Installs the media center software, Kodi (currently broken).
@@ -74,22 +77,19 @@ Installs the media center software, Kodi (currently broken).
 `kodi-src`
 Builds Kodi from source
 
+`plex`      
+Kicks off an automated script to install plexhometheatre  
+
+`retroarch-src`  
+Installs prerequisite packages for compiling emulation packages from source and then compiles and builds libretro packages from source (will take some time to install). See the [script header](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/master/scriptmodules/emu-from-source.shinc) for the latest test stats on build time.  (basic routines are done, some work left)     
 `upnp-dlna`            
 packages required UPnP / DLNA streaming from a mobile device (experimental / in-progres)   
 
 `<pkg_name>`     
-installs package(s) specifified from Alchemist/Wheezy. You can specify any number of space-delimited packages such as "pkg1 pkg2 pkg3".  
+Installs package(s) specifified from Alchemist/Wheezy. You can specify any number of space-delimited packages such as "pkg1 pkg2 pkg3".  
 
-`games-pkg`           
-Installs a some Linux games that you can then add to Steam via the "add non-Steam game" option.
-
-`gaming-tools`         
-Installs some gaming tools, such as jstest, WINE, and more.
-***
-### Extra Types available
-***
-`plex`      
-Kicks off an automated script to install plexhometheatre  
+`webapp`  
+Installs Chrome and configures "web apps" to be used in SteamOS BPM, controlled using a controller
 
 `xbox-bindings`      
 Installs the nice set of controller bindings from [Sharkwouter](https://github.com/sharkwouter) and his [VaporOS 2](https://steamcommunity.com/groups/steamuniverse/discussions/1/612823460253620427/) SteamOS variant
