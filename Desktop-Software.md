@@ -22,12 +22,6 @@ The package install loop checks all packages one by one if they are installed fi
 If any given pkg is not, it then checks for a prefix !broken! in any dynamically called list
 (basic,extra,emulation, and so on). Pkg names marked !broken! are skipped and the rest are attempted to be installed. 
 
-*The installations are attemped in the following order:*
-
-1. Automatic based on /apt/preferences.d/{repo} priority / Alchemist
-2. Wheezy repository
-3. Wheezy-backports repository
-
 ## Usage
 
 You can run the utility using the follwing options:
@@ -74,6 +68,12 @@ Installs prerequisite packages for compiling emulation packages from source and 
 `emulation-src-deps`            
 Packages required for [building](https://wiki.debian.org/CreatePackageFromPPA) Debian packages from emulator source code (e.g. ppa:libretro/stable). (in-progress)  
 
+`kodi`  
+Installs the media center software, Kodi (currently broken).
+
+`kodi-src`
+Builds Kodi from source
+
 `upnp-dlna`            
 packages required UPnP / DLNA streaming from a mobile device (experimental / in-progres)   
 
@@ -91,16 +91,15 @@ Installs some gaming tools, such as jstest, WINE, and more.
 `plex`      
 Kicks off an automated script to install plexhometheatre  
 
-`firefox`      
-sourced from Linux Mint LMDE 2  
-
 `xbox-bindings`      
 Installs the nice set of controller bindings from [Sharkwouter](https://github.com/sharkwouter) and his [VaporOS 2](https://steamcommunity.com/groups/steamuniverse/discussions/1/612823460253620427/) SteamOS variant
 
 ***
-### Warning regarding the emulation-src type
+### Warning regarding the emulation-src type and kodi-src
 ***
 Installing retroarch and the emulators takes a very long time!. Please be aware of this before attempting the installation. Installing prerequisite packages, building Retorarch, and the libretro cores, is time-intensive. The MAME and MESS cores take up most of this time.
+
+The same overall warnings apply to building Kodi from source as well.
 
 ***
 ### Post build instructions for Retroarch
