@@ -74,7 +74,7 @@ Installs some gaming tools, such as jstest, WINE, and more.
 `kodi`  
 Installs the media center software, Kodi (currently broken).
 
-`kodi-src`
+`kodi-src`  
 Builds Kodi from source
 
 `plex`      
