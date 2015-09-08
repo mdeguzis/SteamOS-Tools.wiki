@@ -105,11 +105,11 @@ The same overall warnings apply to building Kodi from source as well.
 ***
 ### Post build instructions for Retroarch
 ***
-After running the emulation-src type, currently you must still perform the following as of 20150427:
+After running the emulation-src type, currently you must still perform the following:
 
 1. Add "Retroarch-Src" as a "non-Steam" game using the "+" icon on the Libary section of SteamOS
-2. Configure your joypad via Retroarch > Settings > Input Settings (use bind all to configure all buttons at once)
-3. Transfer any ROMs you had on your system, into appropriate folder structures under `/home/steam/ROMs`
+2. Configure your joypad via Retroarch > Settings > Input Settings (use bind all to configure all buttons at once). This is only true for non-supported controllers within the script.
+3. Transfer any ROMs you had on your system, into appropriate folder structures under `/home/desktop/ROMs`
 
 Statistics:    
 **Test Build:** - (pre-fetched, build) 57 minutes. Intel Core 2 Quad Q9560, 8 GB DDR2, 7200 RPM HDD, 15 Mb/s WLAN  
