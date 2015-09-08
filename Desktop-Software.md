@@ -78,10 +78,11 @@ Installs the media center software, Kodi (currently broken).
 Builds Kodi from source
 
 `plex`      
-Kicks off an automated script to install plexhometheatre  
+Kicks off an automated script to install Plex Home Theater  
 
 `retroarch-src`  
-Installs prerequisite packages for compiling emulation packages from source and then compiles and builds libretro packages from source (will take some time to install). See the [script header](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/master/scriptmodules/emu-from-source.shinc) for the latest test stats on build time.  (basic routines are done, some work left)     
+Installs prerequisite packages for compiling emulation packages from source and then compiles and builds libretro packages from source (will take some time to install). See the [script header](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/master/scriptmodules/emu-from-source.shinc) for the latest test stats on build time.
+
 `upnp-dlna`            
 packages required UPnP / DLNA streaming from a mobile device (experimental / in-progres)   
 
