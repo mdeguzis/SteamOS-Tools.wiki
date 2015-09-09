@@ -4,10 +4,6 @@
 
 - [Table of Contents](#table-of-contents)
 - [Development Cycle](#development-cycle)
-- [Current feature set](#current-feature-set)
-    - [Main features](#main-features)
-- [Next Release Goals](#next-release-goals)
-- [Goals for next release:](#goals-for-next-release)
 - [Upcoming Planned Features](#upcoming-planned-features)
 - [Requesting Features](#requesting-features)
 
@@ -29,24 +25,14 @@ Generally speaking "unstable" release marks are odd numbers, "stable" release ma
 **Version notation:**    
 [0.0.0], denoting [milestone.subrelease.fixes]
 
-<a name="current"></a>
-***
-### Current feature set
-
-##### Main features
-
-<a name="nextup"></a>
-***
-### Next Release Goals
-
-The current release is:   
-Next release is: 
-
-###Goals for next release:
+### :
 
 <a name="upcoming"></a>
 ***
 ### Upcoming Planned Features
+
+* Repack of Libretro Stable PPA to provide direct deb packages over building Retroarch and Libretro cores from source
+* Script to generate new Retorarch/Libretro deb packages when needed
 
 <a name="requests"></a>
 ***
