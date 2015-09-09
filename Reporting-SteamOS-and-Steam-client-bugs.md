@@ -1,7 +1,7 @@
 It is important that bugs and issues with SteamOS or the Linux client are reported to Valve to be seen and heard. While submitting a bug is important, what is more important, is that you provide a good explanation with proper details. Also important, is *where* you submit this report.
 
 ###### SteamOS issues
-These issues affect the overall experience of SteamOS, but can include issues with the client *only* if it affects SteamOS by itself, and not only with the Steam client. An example of this may be how gamepads detected by SteamOS are presented in the Steam client.
+These issues affect the overall experience of SteamOS, but can include issues with the client *only* if it affects SteamOS by itself, and not only with the Steam client. An example of this may be how gamepads detected by SteamOS are presented in the Steam client. These bugs should be reported to the [SteamOS bug tracker](https://github.com/ValveSoftware/SteamOS/issues)
 
 ###### Steam for Linux client issues
 If you are opted into the Steam Client Beta (Settings > System), and experience a bug after an update or otherwise, you will want to report these issues as a bug discussion thread in the [Steam Client Beta community](steamcommunity.com/app/221410/discussions) group under "Bugs." Keep in mind this is only for Beta client issues. For regular non-beta client issues, see [Steam for Linux](steamcommunity.com/games/221410).
