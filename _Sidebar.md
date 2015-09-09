@@ -9,8 +9,8 @@
 * [Adding Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
 * [Adding Debian sofware](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Desktop-Software)
 * [Development and Features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features)
-* [Reporting SteamOS-Tools bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/issues)
-* [Reporting SteamOS bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Reporting-SteamOS-and-Steam-client-bugs)
+* [Report SteamOS-Tools bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/issues)
+* [Report SteamOS bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Reporting-SteamOS-and-Steam-client-bugs)
 
 ##### Software
 * [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
