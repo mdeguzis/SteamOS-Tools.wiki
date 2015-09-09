@@ -1,5 +1,7 @@
 It is important that bugs and issues with SteamOS or the Linux client are reported to Valve to be seen and heard. While submitting a bug is important, what is more important, is that you provide a good explanation with proper details. Also important, is *where* you submit this report.
 
+Please first see the SteamOS community tracker [README](https://github.com/ValveSoftware/SteamOS/blob/master/README.md)
+
 ###### SteamOS issues
 These issues affect the overall experience of SteamOS, but can include issues with the client *only* if it affects SteamOS by itself, and not only with the Steam client. An example of this may be how gamepads detected by SteamOS are presented in the Steam client. These bugs should be reported to the [SteamOS bug tracker](https://github.com/ValveSoftware/SteamOS/issues)
 
