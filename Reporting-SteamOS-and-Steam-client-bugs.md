@@ -1,5 +1,3 @@
-## Reporting bugs to Valve
-***
 It is important that bugs and issues with SteamOS or the Linux client are reported to Valve to be seen and heard. While submitting a bug is important, what is more important, is that you provide a good explanation with proper details. Also important, is *where* you submit this report.
 
 ###### SteamOS issues
