@@ -49,7 +49,7 @@ This assumes you have enabled mouse control for the web app in question for supp
 
 <a name="gamepad"></a>
 
-# Supported gamepads
+#### Supported gamepads
 * Microsoft Xbox 360 Controller (wired)
 * Microsoft Xbox 360 Controller (wireless)
 * Sony Dualshock 3 Controller (wired)
