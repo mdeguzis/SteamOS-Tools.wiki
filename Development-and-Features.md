@@ -11,8 +11,6 @@
 
 ### Table of Contents
 * [Development Cycle](#dev)
-* [Current Feature Set](#current)
-* [Next Release Goals](#nextup)
 * [Upcoming Planned Features](#upcoming)
 * [Requesting Features](#requests)
 
@@ -24,8 +22,6 @@ Generally speaking "unstable" release marks are odd numbers, "stable" release ma
 
 **Version notation:**    
 [0.0.0], denoting [milestone.subrelease.fixes]
-
-### :
 
 <a name="upcoming"></a>
 ***
