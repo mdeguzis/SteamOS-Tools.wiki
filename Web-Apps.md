@@ -9,7 +9,6 @@
       - [Gamepad](#gamepad)
       - [Keyoard](#keyoard)
 - [Custom Shortcuts](#custom-shortcuts)
-- [Extensions that provide controller support](#extensions-that-provide-controller-support)
 - [Pre-requisites](#pre-requisites)
 - [Installation](#installation)
 - [The Process](#the-process)
@@ -49,7 +48,15 @@ Be advised this is a work in progress. Netflix will launch via `google-chrome-st
 This assumes you have enabled mouse control for the web app in question for supported gamepads listed during the script.
 
 <a name="gamepad"></a>
-####Gamepad 
+
+# Supported gamepads
+* Microsoft Xbox 360 Controller (wired)
+* Microsoft Xbox 360 Controller (wireless)
+* Sony Dualshock 3 Controller (wired)
+* Sony Dualshock 3 Controller (wireless)
+* Sony Dualshock 4 Controller (wired)
+
+#### Gamepad 
 * Left Joystick (Up/Down/Left/Right) - Move mouse cursor
 * Right Joystick (Up/Down/Left/Right) - Scroll wheel
 * A/LB/cross - Mouse left button
@@ -73,13 +80,6 @@ This assumes you have enabled mouse control for the web app in question for supp
 #Custom Shortcuts
 
 The extension [Shortcut Manager](https://chrome.google.com/webstore/detail/shortcut-manager/mgjjeipcdnnjhgodgjpfkffcejoljijf) will allow you to add your own custom shortcuts. Open any `/usr/bin/NAME-Launcher.sh` file and remove the `--kiosk` temporarily. Launch the web app and add this extension. Details for the exetension are in the link. This is beneficial if your air mouse or remote does not have a CTRL key like mine.
-
-<a name="exts"></a>
-#Extensions that provide controller support
-
-Please keep in mind that the majority, if not all, of these extensions are only tested with an official Xbox 360 controller. Please see the extension page documentation for more. These extensions also may not work as intended.
-* [Plex Web](https://chrome.google.com/webstore/detail/gamepad-for-plex-web/haoeganpancihdffhohfeeeejpbahlld)
-* [Netflix](https://chrome.google.com/webstore/detail/netflix-controller-suppor/flakmgbknagcohphpoogebajjbmlmngh)
 
 <a name="pre-reqs"></a>
 #Pre-requisites
