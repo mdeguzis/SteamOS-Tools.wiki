@@ -15,10 +15,8 @@
 - [The Process](#the-process)
 - [Adding launchers to SteamOS](#adding-launchers-to-steamos)
 - [Additional artowork / Steam banner images](#additional-artowork--steam-banner-images)
-- [**Troubleshooting** ](#troubleshooting)
-- [Thanks](#thanks)
 - [Troubleshooting](#troubleshooting)
-- [<a name="issue1"></a>](#a-nameissue1a)
+- [Thanks](#thanks)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
