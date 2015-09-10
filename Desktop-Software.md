@@ -80,6 +80,9 @@ Builds Kodi from source
 `plex`      
 Kicks off an automated script to install Plex Home Theater  
 
+`retroarch`  
+Installs Retroarch and available cores using rebuilt packages from the [Libretro/stable](https://launchpad.net/~libretro/+archive/ubuntu/stable) Ubuntu PPA.
+
 `retroarch-src`  
 Installs prerequisite packages for compiling emulation packages from source and then compiles and builds libretro packages from source (will take some time to install). See the [script header](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/master/scriptmodules/emu-from-source.shinc) for the latest test stats on build time.
 
