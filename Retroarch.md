@@ -59,12 +59,9 @@ The `/home/steam/ROMs` directory is a symlink of the source directory, `/home/de
 
 # Source build information
 ***
-
 Below you can find related information pertaining to building Retroarch/Libretro from source. This will only include items outside the automatic build script invoked by `desktop-software.sh`.
 
-***
 #Testing
-***
 
 ##Testing machine specifications
 
