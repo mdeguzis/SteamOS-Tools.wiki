@@ -27,6 +27,13 @@
 #Usage
 ***
 
+### Installation via rebuilt Ubuntu PPA packages:
+```
+./desktop-software.sh install retroarch
+```
+
+### Building from source code:
+
 Building Retroarch and Libretro cores from source is called from the main `desktop-software` script.
 
 ```
