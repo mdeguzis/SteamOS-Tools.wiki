@@ -5,3 +5,12 @@ SteamOS ships with a decent set of basic software. Most of this software is incl
 ## Do I have to run _everything_ I want to install through desktop-software.sh?
 
 No, not at all! While `desktop-software.sh` can be used to install Debian packages, once the appropriate sources are added via that same script, or `add-debian-repos.sh`, standard Debian software can be installed with typical `apt-get install` commands. Apt package manager pinning helps ensure this is possible. If you run into a conflict, please check with me first via an [issues](https://github.com/ProfessorKaos64/SteamOS-Tools/issues) ticket before notifying Valve of the conflict. While I do my best to ensure proper priority is in place to prevent such a thing, mistakes and unforeseen issues can always occur.
+
+## Script <NAME> doesn't work! Fix it!
+While I have had some great help from people in recent times, there are bound to be mistakes and even unfinished scripts in this repository. If you find one, please [report](https://github.com/ProfessorKaos64/SteamOS-Tools/issues) it. If you know how to fix it, [pull requests](https://github.com/ProfessorKaos64/SteamOS-Tools/pulls) are very welcome. When I have an idea of something I want to do here, it may not be complete yet, but I try to maintain some semblance of balance, stability, and structure. For this reason, the `testing-a` and `testing-b` repository branches exist to server as testing grounds for SteamOS Alchemist, and SteamOS Brewmaster, respectively. 
+
+I do ask that people be patient with me. I have many other distractions to keep me busy, but you're still free to shout at me :)
+
+## Can I take script X for my own?
+While the script content I use and make has come form many places, if the AUTHORS.md file notes a specific person that contributed code, I do ask you take time to review and add that name to your script header to ensure they get fair credit for their work. While is is sometime difficult (see: Google), I do want to highlight community members who have helped me here. This is also why there is no license file. But, in all fairness, take anything form this repository that you wish to use, as long as it is not for world domination (See: Skynet and other dangers to the Galaxy).
+
