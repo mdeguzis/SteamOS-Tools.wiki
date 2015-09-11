@@ -1,0 +1,7 @@
+## What is the purpose of SteamOS-Tools?
+
+SteamOS ships with a decent set of basic software. Most of this software is included only with the intention of supporting what is needed for SteamOS, the Steam client, and supporting software, to run. Some packages not installed are available in the [SteamOS](http://repo.steamstatic.com) package pool, but not much. SteamOS-Tools aims to help supplement, automate, and help along software users may want to augment their experience, test, or experiment with SteamOS. Users are strongly advised to read the disclaimer in the main directory.
+
+## Do I have to run _everything _I want to install through desktop-software.sh?
+
+No, not at all! While `desktop-software.sh` can be used to install Debian packages, once the appropriate sources are added via that same script, or `add-debian-repos.sh`, standard Debian software can be installed with typical `apt-get install` commands. Apt package manager pinning helps ensure this is possible. If you run into a conflict, please check with me first via an [issues](https://github.com/ProfessorKaos64/SteamOS-Tools/issues) ticket before notifying Valve of the conflict. While I do my best to ensure proper priority is in place to prevent such a thing, mistakes and unforeseen issues can always occur.
