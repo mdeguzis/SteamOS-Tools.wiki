@@ -35,6 +35,10 @@ This file drives all key components for installations. While utilities/ and a fe
 10. [Supplemental scripts](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/testing-b/desktop-software.sh#L801) are hooked into the requested software type, if needed.
 11. Packages are cleaned up for those that are not needed any more.
 
+##### Functions
+
+* Function names follow (or try to) the location or purpose they serve. For example, script modules are prefixed with the acronym they follow, such as `rpc_configure_common` that lives with `scriptmodules/retroarch-post-cfgs.shinc`
+
 ##### Repository structure
 
 This section describes what each directory is on a general level.
@@ -45,7 +49,7 @@ This section describes what each directory is on a general level.
 * docs - External installation guides.
 * ext-game-istallers - installer scripts and files for games outside of Steam, or modification of those within it.
 * extra - scripts not intended for general users, such as uploading built packages to libregeek.org
-* scriptmodules - pluggable script modules for use with desktop-software.sh only. This allows all scripts called by desktop-software (as well as sub-scripts) to utilize functions at any time.
+* scriptmodules - pluggable script modules for use with desktop-software.sh only. This allows all scripts called by desktop-software (as well as sub-scripts) to utilize functions at any time. 
 * Supplemental - This directory is not used for much, and may be consolidated into the "extra" directory, or vice-versa. Currently only holds some libraries for Widevine support under Chromium.
 * Utilities - Various tools to supplement desktop-software.sh script types or facilitate other duties, such as building packages, test environments, automation scripts, and more. 
 
