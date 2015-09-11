@@ -140,6 +140,10 @@ Each controller preset, if chosen during the Retroarch post-install sequence, is
 ***
 #Input
 ***
+
+#### Update:
+Please take note that very recently, joypad autoconfigs were added to the source build version, `retroarch-src`, and the below will soon no longer apply.
+
 Below is all available known information for gamepad input and control.
 Please submit suggestions as an issues ticket.
 
@@ -158,7 +162,7 @@ The Sony Dualshock 3 controller is setup in the same fashion as the above Xbox 3
 * Triange is "Y"
 
 ***
-#Shaders
+#Shaders (source build only)
 ***
 
 Shaders are assessed at build time for Retroarch. The pre-requisite pacakge `nvidia-cg-toolkit` is pre-installed before the build kicks off.
@@ -172,11 +176,11 @@ You can find a list of cores tested with games already [here](https://github.com
 #Troubleshoting
 ***
 
-##I Can't find my shader core!
+##I Can't find my shader core! (source build only)
 Some shaders, such as eagle, are of a `.cg` not `.cgp` file extension/type. Loading shader presets only works with a `.cgp` file.
 
 To load cg files, load a cgp shader (i.e. one that you can see), increment the passes by 1 and then go to where it says N/A and navigate to the `.cg` file. Alternatively, you can change the first pass, but I suggest adding another pass to add this cg file.
 
-##My game won't launch from detect core!
+##My game won't launch from detect core! (source build only)
 As it was today, 20150607, there are times when building from and active Git source can be a disadvantageous. For all the benefits it brings, there will be times when things break. In this example a [bad commit](https://github.com/libretro/RetroArch/commit/0eacc9ff30835fc4898b0e25806f96dda150d1b0) broke core detection mechanisms for content loaded. However, you can still load the core, then the content just fine.
 
