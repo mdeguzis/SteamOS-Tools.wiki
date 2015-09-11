@@ -23,7 +23,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-***
 #Usage
 ***
 
@@ -48,16 +47,17 @@ However, if you wish to built a specific core, you can specify the core name as 
 
 For a list of cores, please reference this [libretro-super](https://github.com/libretro/libretro-super/blob/master/libretro-build.sh#L91) file. 
 
-***
-#General
+# General
 ***
 After running the `retroarch-src` or `retroarch` install type, currently you must still perform the following as of 20150814:
 
 1. Add "Retroarch-Src" or "Retroarch" (depending on what you used) as a "non-Steam" game using the "+" icon on the Libary section of SteamOS
-3. Transfer any ROMs you had on your system, into appropriate folder structures under `/home/steam/ROMs`. See the optional [SSH ROM transfer](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster-beta/utilities/ssh-rom-transfer.sh) script.
+3. Transfer any ROMs you had on your system, into appropriate folder structures under `/home/desktop/ROMs`. See the optional [SSH ROM transfer](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster-beta/utilities/ssh-rom-transfer.sh) script.
 
-***
-#Source build information
+***Please note:***    
+The `/home/steam/ROMs` directory is a symlink of the source directory, `/home/desktop/ROMs`
+
+# Source build information
 ***
 
 Below you can find related information pertaining to building Retroarch/Libretro from source. This will only include items outside the automatic build script invoked by `desktop-software.sh`.
