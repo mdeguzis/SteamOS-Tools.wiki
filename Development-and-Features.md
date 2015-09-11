@@ -3,6 +3,7 @@
 * [How it all works](#how-it-works)
 * [Upcoming Planned Features](#upcoming)
 * [Requesting Features](#requests)
+* [Contributing](#contributing)
 
 <a name="dev"></a>
 ***
@@ -63,3 +64,8 @@ This section describes what each directory is on a general level.
 ## Requesting Features
 
 Please understand that working in new features takes time. 
+
+<a name="contributing"></a>
+***
+## Contributing
+Please take time to read the [Testing checklist](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Testing-Checklist), as well as [this](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project) helpful guide.
