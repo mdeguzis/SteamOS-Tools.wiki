@@ -11,6 +11,7 @@
 * [Development and Features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features)
 * [Report SteamOS-Tools bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/issues)
 * [Report SteamOS bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Reporting-SteamOS-and-Steam-client-bugs)
+* [FAQ](https://github.com/ProfessorKaos64/SteamOS-Tools/FAQ)
 
 ##### Software
 * [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
