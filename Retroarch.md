@@ -99,7 +99,6 @@ Pass:
 Cores failed:  
 Already fetched:    
 
-***
 #General
 ***
 Since the "system" directory of Retroarch is pre-configured to `/home/<user>/ROMs`, you'll want to also dump your BIOS files in this location as well.
@@ -114,13 +113,11 @@ Mednafen is very picky about which BIOS to use. The ones that you might need are
 
 Copy this file to the `$HOME/ROMs` directory of the user you are working with. Most commonly this is `/home/steam/ROMs`. If you can't find one of these, just rename the respective scph100x.bin BIOS (such as scph1001.bin) to scph550x.bin (such as scph5501.bin) and it will take it. 
 
-***
 #Disc Images
 ***
 
 Mednafen requires you to load games through CUE sheets. Ensure that the CUE sheet is properly set up in order for the game to run. See the Cue sheet (.cue) for more.
 
-***
 #Input (General)
 ***
 Please take note of the following general modifications:
@@ -134,7 +131,6 @@ Please note: The center button of either the Sony or Microsoft controllers is no
 
 Each controller preset, if chosen during the Retroarch post-install sequence, is preset for 4 players maxiumum. If you wish to configure more, please use the input settings section of Retroarch.
 
-***
 #Input
 ***
 
@@ -158,18 +154,15 @@ The Sony Dualshock 3 controller is setup in the same fashion as the above Xbox 3
 * Square is "X"
 * Triange is "Y"
 
-***
 #Shaders (source build only)
 ***
 
 Shaders are assessed at build time for Retroarch. The pre-requisite pacakge `nvidia-cg-toolkit` is pre-installed before the build kicks off.
 
-***
 #Tested / known working cores
 ***
 You can find a list of cores tested with games already [here](https://github.com/ProfessorKaos64/SteamOS-Tools/edit/testing/docs/Retroarch-Testing-Checklist.md)
 
-***
 #Troubleshoting
 ***
 
