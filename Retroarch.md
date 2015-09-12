@@ -49,10 +49,15 @@ For a list of cores, please reference this [libretro-super](https://github.com/l
 
 # General
 ***
-After running the `retroarch-src` or `retroarch` install type, currently you must still perform the following as of 20150814:
+After running the `retroarch-src` or `retroarch` install type, currently you must still perform the following as of 20150910:
 
-1. Add "Retroarch-Src" or "Retroarch" (depending on what you used) as a "non-Steam" game using the "+" icon on the Libary section of SteamOS
-3. Transfer any ROMs you had on your system, into appropriate folder structures under `/home/desktop/ROMs`. See the optional [SSH ROM transfer](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster-beta/utilities/ssh-rom-transfer.sh) script.
+* Add "Retroarch-Src" or "Retroarch" (depending on what you used) as a "non-Steam" game using the "+" icon on the Libary section of SteamOS
+*  Transfer any ROMs you had on your system, into appropriate folder structures under `/home/desktop/ROMs`. See the optional [SSH ROM transfer](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster-beta/utilities/ssh-rom-transfer.sh) script.
+*  Due to auto-detection now being used for all gamepads, when you start Retroarch, it is suggested to set the following in Settings > Input Hokey Binds:
+ * Save State
+ * Load State
+ * Quit Retroarch
+ * Menu Toggle
 
 ***Please note:***    
 The `/home/steam/ROMs` directory is a symlink of the source directory, `/home/desktop/ROMs`
