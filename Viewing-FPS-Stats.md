@@ -33,4 +33,12 @@ cd SteamOS-Tools/utilities
 ./show-fps.sh
 ```
 
-From then on, the `show-fps` over SSH will toggle on-screen FPS stats.
+From then on, the below command over SSH will toggle on-screen FPS stats.
+```
+show-fps
+```
+
+To update the FPS stats script, rerun the script from SteamOS-Tools/utilities
+```
+./show-fps.sh
+```
