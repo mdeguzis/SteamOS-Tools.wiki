@@ -8,6 +8,8 @@ You can display FPS stats very easily, on screen, with your gamepad. Normally a 
 ./desktop-software install xb360-bindings
 ```
 
+LB+RB+X on the Xbox 360 gamepad will then toggle FPS stats.
+
 ## Manually over SSH
 
 This method involves code from the script `steamos-displayfps.sh`, dumped into `/usr/bin`. While you could manually run this script as the steam user, doing so requires first installing the package, then manually specifying the script with `sudo runuser -l steam -c  '/usr/bin/steamos-displayfps.sh'`. 
