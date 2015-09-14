@@ -28,8 +28,6 @@
 * [SteamOS stats tool](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-stats-tool)
 * [Transferring ROMs to SteamOS](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Transferring-ROMs-to-SteamOS)
 
-##### Quick Links
-
 #### External Links
 * [LibreGeek](http://libregeek.org)
 * [Forums](http://libregeek.org/forum/)
