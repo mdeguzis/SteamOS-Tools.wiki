@@ -19,7 +19,7 @@
 * [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
 
 #### Utilities
-* [chroots for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Building-chroots-for-testing)
+* [Test Environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
 * [Docker containers for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Build-Docker-container-for-testing)
 * [On-screen FPS stats](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Viewing-FPS-Stats)
 * [Pairing PS3 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS3-controllers)
