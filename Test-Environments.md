@@ -1,5 +1,5 @@
 # Using a Debian chroot
-
+***
 ### About
 Builds a Debian Wheezy/Jessie, or SteamOS (brewmaster) chroot for testing. 
 
@@ -22,7 +22,7 @@ Releases (Debian type):       [wheezy | jessie]
 Releases (SteamOS/Beta type): [alchemist | alchemist_beta | brewmaster | brewmaster_beta]
 
 # Using Docker
-
+***
 # build-test-docker-readme.md
 
 ### About
