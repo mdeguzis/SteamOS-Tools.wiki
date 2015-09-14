@@ -10,11 +10,9 @@ You can display FPS stats very easily, on screen, with your gamepad. Normally a 
 
 LB+RB+X on the Xbox 360 gamepad will then toggle FPS stats.
 
-## Manually over SSH
+## Manually run `steamos-displayfps.sh` over SSH
 
-This method involves code from the script `steamos-displayfps.sh`, dumped into `/usr/bin`. While you could manually run this script as the steam user, doing so requires first installing the package, then manually specifying the script with `sudo runuser -l steam -c  '/usr/bin/steamos-displayfps.sh'`. 
-
-Instead of requiring any installation, the `show-fps.sh` script in the utilties/ folder, will copy the appropirate script to `/usr/bin` if it does not exist, and run it. This will behave the same as the first open from VaporOS, but you must call this over SSH for it to be useful while you game. 
+This method involves code from the script `steamos-displayfps.sh`, dumped into `/usr/bin`. While you could manually run this script as the steam user, doing so requires first installing the package specified in the first section above, then manually specifying the script with `sudo runuser -l steam -c  '/usr/bin/steamos-displayfps.sh'`. 
 
 To do so, enable the Linux desktop, by going to Settings > Interface > Enabled Access to the Linux desktop. Once there, open a Terminal window by clicking the top left "Activities" word, and typing "Terminal." 
 
@@ -28,19 +26,12 @@ Install SSH access
 sudo apt-get install openssh-server
 ```
 
-From another computer, run
+From another computer, run:
 ```
 ssh desktop@steamos
-cd SteamOS-Tools/utilities
-./show-fps.sh
 ```
 
-From then on, the below command over SSH will toggle on-screen FPS stats.
+Then, toggle FPS stats
 ```
-show-fps
-```
-
-To update the FPS stats script, rerun the script from SteamOS-Tools/utilities
-```
-./show-fps.sh
+sudo runuser -l steam -c '/usr/bin/steamos-displayfps.sh'
 ```
