@@ -21,7 +21,6 @@
 
 #### Utilities
 * [Test Environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
-* [Docker containers for testing](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Build-Docker-container-for-testing)
 * [On-screen FPS stats](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Viewing-FPS-Stats)
 * [Pairing PS3 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS3-controllers)
 * [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
