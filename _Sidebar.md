@@ -4,7 +4,8 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-[Back to Home](https://github.com/ProfessorKaos64/RetroRig-ES/wiki) 
+<p align=center><img src="https://upload.wikimedia.org/wikipedia/en/4/48/Steam_Icon_2014.png" title="home" width="30" height="30" /><span>[[HOME | Home]]</span></p>
+
 ##### Main Documentation List
 * [Adding Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
 * [Adding Debian sofware](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Desktop-Software)
