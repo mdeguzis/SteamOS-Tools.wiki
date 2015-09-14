@@ -23,7 +23,6 @@ Releases (SteamOS/Beta type): [alchemist | alchemist_beta | brewmaster | brewmas
 
 # Using Docker
 ***
-# build-test-docker-readme.md
 
 ### About
 Builds a test Docker contain, image, or Dockerfile. 
