@@ -56,8 +56,7 @@ This section describes what each directory is on a general level.
 
 ## Upcoming Planned Features
 
-* Repack of Libretro Stable PPA to provide direct deb packages over building Retroarch and Libretro cores from source
-* Script to generate new Retorarch/Libretro deb packages when needed
+* Setup samba shares for Retroarch ROMs and BIOS/System files from other computers.
 
 <a name="requests"></a>
 ***
