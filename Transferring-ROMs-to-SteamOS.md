@@ -29,6 +29,9 @@ Transfer roms either into the ROMs folder (for your games) or the BIOS folder (f
 
 The package `sshfs` should be available in your Linux distributions package repository of your host machine. Otherwise, the manual installation is directly below. You will need the download the [latest package](http://fuse.sourceforge.net/) from sourceforge to a temporary directly.
 
+Please note:  
+This does _not_ persist across reboots of your host machine.
+
 Example for release 2.9.4
 ```
 cd tmp/
