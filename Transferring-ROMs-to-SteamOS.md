@@ -13,34 +13,40 @@
 ### About
 This script transfers ROMs / requested files over your local network using the `scp` Linux application.
 
-### Local transfer
+### Local transfer from your SteamOS installation
 
 Place any roms into /home/desktop/ROMs
 
-### SSH ROM transfer
+### SSH ROM transfer over your local network (preferred)
 
-You can run the utility using the script file provided here:
+SSH should already be setup, and ready for connection. If it is not, you will need to install the `openssh-server` package. Please also make sure you have set the password for the "desktop" user with `passwd`.
+
+Connect to your SteamOS installation
+
 ```
-./ssh-rom-transfer
+ssh desktop@steamos
+
+Transfer roms either into the ROMs folder (for your games) or the BIOS folder (for game console BIOS files). You can easily transfer entire folders using a trailing slash, or append an * after the slash to only copy the contents inside the folder.
+
+Example: Copying the SNES folder into ROMs/
+```
+scp -r SNES/ desktop@steamos:/home/desktop/ROMs
 ```
 
-Alternatively, and ideally, clone the repo for easy updates
+Example: Copying the contents of the SNES folder into ROMs/
 ```
-git clone https://github.com/ProfessorKaos64/SteamOS-Tools
-cd SteamOS-Tools
-./ssh-rom-transfer
+scp -r SNES/* desktop@steamos:/home/desktop/ROMs
 ```
 
-#####Prompts
-You will be asked the following:
+### Using Samba / Graphical file browser
+You should see "SteamOS" under Network > Windows Network > Workgroup from your host machine you are transferring from. This is how some graphical file browsers handle Samba connections, such as Nemo or Nautilus. 
 
-* Your remote username from your remote computer
-* The hostname of the remote computer
-* The remote folder you wish to view and transfer from
-* A folder/file selection to choose from
+Otherwise, this location should resolve to the shares:
+```
+smb://steamos/
+```
 
-After choosing a folder, you will be prompted for the remote computer's user password. Once transferred, the file(s)/folder(s)
-will have their owners and permissions corrected for you.
+Once there, all folders and files are copied over using the desktop user of the remote machine. 
 
 ### Please note
 
