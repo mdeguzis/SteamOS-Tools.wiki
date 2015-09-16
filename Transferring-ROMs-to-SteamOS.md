@@ -22,10 +22,9 @@ Place any roms into /home/desktop/ROMs
 SSH should already be setup, and ready for connection. If it is not, you will need to install the `openssh-server` package. Please also make sure you have set the password for the "desktop" user with `passwd`.
 
 Connect to your SteamOS installation
-
 ```
 ssh desktop@steamos
-
+```
 Transfer roms either into the ROMs folder (for your games) or the BIOS folder (for game console BIOS files). You can easily transfer entire folders using a trailing slash, or append an * after the slash to only copy the contents inside the folder.
 
 Example: Copying the SNES folder into ROMs/
