@@ -54,7 +54,7 @@ You can also use a nifty program called "sshfs" to mount the ROMs or BIOS direct
 
 Example: Mounting the ROMs directory 
 ```
-sshfs steamos: ~/steamos-mount
+sshfs desktop@steamos: ~/steamos-mount
 ```
 
 Example: Umounting the ROMs directory 
