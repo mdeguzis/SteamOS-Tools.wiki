@@ -50,7 +50,7 @@ scp -r SNES/* desktop@steamos:/home/desktop/ROMs
 ```
 
 ### Using sshfs to mount the remote directory on your HOST machine
-You can also use a nifty program called "sshfs" to mount the ROMs or BIOS directory in a folder of your choosing. I is preferred your mountpoint/target directory is empty. 
+You can also use a nifty program called "sshfs" to mount the ROMs or BIOS directory in a folder of your choosing. This makes use of the FUSE file system available for Linux. I is preferred your mountpoint/target directory is empty. 
 
 Example: Mounting the ROMs directory 
 ```
