@@ -29,9 +29,6 @@ Transfer roms either into the ROMs folder (for your games) or the BIOS folder (f
 
 The package `sshfs` should be available in your Linux distributions package repository of your host machine. Otherwise, the manual installation is directly below. You will need the download the [latest package](http://fuse.sourceforge.net/) from sourceforge to a temporary directly.
 
-Please note:  
-This does _not_ persist across reboots of your host machine.
-
 Example for release 2.9.4
 ```
 cd tmp/
@@ -54,6 +51,9 @@ scp -r SNES/* desktop@steamos:/home/desktop/ROMs
 
 ### Using sshfs to mount the remote directory on your HOST machine
 You can also use a nifty program called "sshfs" to mount the ROMs or BIOS directory in a folder of your choosing. This makes use of the FUSE file system available for Linux. I is preferred your mountpoint/target directory is empty. 
+
+Please note:  
+This does **not** persist across reboots of your host machine.
 
 Example: Mounting the ROMs directory 
 ```
