@@ -26,7 +26,7 @@ If any given pkg is not, it then checks for a prefix !broken! in any dynamically
 
 There is now a Debian personal repository hosted at packages.libregeek.org. Be sure to check out the "hosted packages" section below!
 
-[SteamoS-Tools Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/repository)
+[SteamoS-Tools Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository)
 
 ## Usage
 
