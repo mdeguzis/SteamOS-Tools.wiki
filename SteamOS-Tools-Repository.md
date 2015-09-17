@@ -31,8 +31,8 @@ Preferences file location (preferred)
 
 Source list (add as steamos-tools.list)
 ```
-deb http://packages.libregeek.org/SteamOS-Tools/ jessie main
-deb-src http://packages.libregeek.org/SteamOS-Tools/ jessie main
+deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster main
+deb-src http://packages.libregeek.org/SteamOS-Tools/ brewmaster main
 ```
 Preferences pin
 ```
