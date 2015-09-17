@@ -31,6 +31,22 @@
 ./desktop-software.sh install retroarch
 ```
 
+This will install retraroch, all the libretro cores, and samba for public shares access. If you do not want to install all cores, you can skip the routine above and install them separately. Because there are some post configurations
+
+From the main github directory root:
+```
+./add-debian-repos.sh
+sudo apt-get install retroarch
+sudo apt-get install libretro-[CORENAME]
+```
+
+This step is optional but suggested for some pre-setup directories and configurations:
+```
+source scriptmodules/retroarch-post-cfgs.shinc && rpc_configure_common
+```
+
+sudo apt-get install
+
 ### Building from source code:
 
 Building Retroarch and Libretro cores from source is called from the main `desktop-software` script.
