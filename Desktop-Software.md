@@ -22,9 +22,15 @@ The package install loop checks all packages one by one if they are installed fi
 If any given pkg is not, it then checks for a prefix !broken! in any dynamically called list
 (basic,extra,emulation, and so on). Pkg names marked !broken! are skipped and the rest are attempted to be installed. 
 
+## Hosted packages
+
+There is now a Debian personal repository hosted at packages.libregeek.org. Be sure to check out the "hosted packages" section below!
+
+[SteamoS-Tools Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/repository)
+
 ## Usage
 
-You can run the utility using the follwing options:
+You can run the utility using the following options:
 
 ```
 git clone https://github.com/ProfessorKaos64/SteamOS-Tools
