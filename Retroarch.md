@@ -3,6 +3,8 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Usage](#usage)
+    - [Installation via rebuilt Ubuntu PPA packages:](#installation-via-rebuilt-ubuntu-ppa-packages)
+    - [Building from source code:](#building-from-source-code)
 - [General](#general)
 - [Source build information](#source-build-information)
 - [Testing](#testing)
@@ -13,13 +15,14 @@
 - [Disc Images](#disc-images)
 - [Input (General)](#input-general)
 - [Input](#input)
+      - [Update:](#update)
   - [Input (Xbox 360 Controllers)](#input-xbox-360-controllers)
   - [Input (Sony PS3 Controllers)](#input-sony-ps3-controllers)
-- [Shaders](#shaders)
+- [Shaders (source build only)](#shaders-source-build-only)
 - [Tested / known working cores](#tested--known-working-cores)
 - [Troubleshoting](#troubleshoting)
-  - [I Can't find my shader core!](#i-cant-find-my-shader-core)
-  - [My game won't launch from detect core!](#my-game-wont-launch-from-detect-core)
+  - [I Can't find my shader core! (source build only)](#i-cant-find-my-shader-core-source-build-only)
+  - [My game won't launch from detect core! (source build only)](#my-game-wont-launch-from-detect-core-source-build-only)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
