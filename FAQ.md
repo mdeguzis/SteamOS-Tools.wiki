@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [What is the purpose of SteamOS-Tools?](#what-is-the-purpose-of-steamos-tools)
+- [Do I have to run _everything_ I want to install through desktop-software.sh?](#do-i-have-to-run-_everything_-i-want-to-install-through-desktop-softwaresh)
+- [Script [NAME] doesn't work! Fix it!](#script-name-doesnt-work-fix-it)
+- [Can I take script X for my own?](#can-i-take-script-x-for-my-own)
+- [I can't install PlayOnLinux after adding your repositories!](#i-cant-install-playonlinux-after-adding-your-repositories)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## What is the purpose of SteamOS-Tools?
 
 SteamOS ships with a decent set of basic software. Most of this software is included only with the intention of supporting what is needed for SteamOS, the Steam client, and supporting software, to run. Some packages not installed are available in the [SteamOS](http://repo.steamstatic.com) package pool, but not much. SteamOS-Tools aims to help supplement, automate, and help along software users may want to augment their experience, test, or experiment with SteamOS. Users are strongly advised to read the disclaimer in the main directory.
