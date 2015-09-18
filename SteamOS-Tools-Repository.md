@@ -66,8 +66,6 @@ Pin-Priority:150
 
 * google-chrome-stable
 
-More to come!
-
 ## Outdated packages
 ***
 If you or anyone should see a package that is out of date, please let me know. I will try to accomdate updating it in a reasonable amount of time. You can do this by submitting an issues ticket. Most packages that are rebuilt from Ubuntu, are of the Trust release, but this is subject to change.
