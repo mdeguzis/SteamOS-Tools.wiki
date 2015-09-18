@@ -70,6 +70,7 @@ Pin-Priority:150
 **brewmaster_testing**
 
 * google-chrome-stable
+* grive (google drive integratin)
 
 ## Outdated packages
 ***
