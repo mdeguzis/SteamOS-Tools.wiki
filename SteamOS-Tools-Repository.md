@@ -4,6 +4,7 @@
 
 - [About](#about)
 - [Manually adding the SteamOS-Tools repository.](#manually-adding-the-steamos-tools-repository)
+- [Package build origins](#package-build-origins)
 - [Hosted packages](#hosted-packages)
 - [Outdated packages](#outdated-packages)
 
