@@ -54,7 +54,7 @@ Pin-Priority:150
 ## Hosted packages
 ***
 
-**main**
+**brewmaster**
 
 * Antimicro
 * Libretro (All available libretro cores, rebuilt from [libretro/stable](https://launchpad.net/~libretro/+archive/ubuntu/stable))
@@ -62,7 +62,7 @@ Pin-Priority:150
 * Plex Home Theater
 * Retroarch
 
-**testing**
+**brewmaster_testing**
 
 * google-chrome-stable
 
