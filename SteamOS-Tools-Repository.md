@@ -34,6 +34,12 @@ Source list (add as steamos-tools.list)
 deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster main
 deb-src http://packages.libregeek.org/SteamOS-Tools/ brewmaster main
 ```
+
+Package testing (in progress)
+```
+deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster_testing main
+```
+
 Preferences pin
 ```
 Package: *
