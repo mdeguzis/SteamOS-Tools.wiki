@@ -15,6 +15,10 @@ This page offers some details into the hosted Debian package repository at packa
 
 Packages are sourced from hosted sites, Debian, Ubuntu, and more. If you should have any questions about a packages origin, you can either unpack it with `dpkg -x`, or ask on irc. I Typically hang out in the #steamos IRC channel on irc.freenode.net. You can also email webmaster@libregeek.org
 
+## Package build origins
+* For source build configurations, please see [Source rebuilds](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Source-rebuilds)
+* For information regarding package origins for rebuilds, see [Package rebuilds](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Package-rebuilds)
+
 ## Manually adding the SteamOS-Tools repository.
 ***
 It is highly suggested you use the `add-debian-repos.sh` script in the root of this repository. However, if you wish to only add the steamos-tools repository, its information can be found below. The pin preference value is subject to change. I've found that it seems to play nice with `apt-cache policy` and the order of the universe :)
