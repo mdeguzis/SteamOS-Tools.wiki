@@ -43,9 +43,10 @@ Pin-Priority:150
 
 ## Hosted packages
 ***
-* Retroarch
-* All available libretro cores, reuilt from [libretro/stable](https://launchpad.net/~libretro/+archive/ubuntu/stable)
+* Antimicro
+* Libretro (All available libretro cores, rebuilt from [libretro/stable](https://launchpad.net/~libretro/+archive/ubuntu/stable))
 * Lutris
+* Retroarch
 
 More to come!
 
