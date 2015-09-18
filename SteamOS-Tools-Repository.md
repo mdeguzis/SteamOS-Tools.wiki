@@ -35,7 +35,7 @@ deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster main
 deb-src http://packages.libregeek.org/SteamOS-Tools/ brewmaster main
 ```
 
-Package testing (in progress)
+Package testing
 ```
 deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster_testing main
 ```
@@ -49,10 +49,17 @@ Pin-Priority:150
 
 ## Hosted packages
 ***
+
+**main**
+
 * Antimicro
 * Libretro (All available libretro cores, rebuilt from [libretro/stable](https://launchpad.net/~libretro/+archive/ubuntu/stable))
 * Lutris
 * Retroarch
+
+**testing**
+
+* google-chrome-stable
 
 More to come!
 
