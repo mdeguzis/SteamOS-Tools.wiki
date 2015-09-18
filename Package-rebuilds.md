@@ -6,7 +6,7 @@ SteamOS Alchemist
 |   package name   |      release     |     link                                        | Short description | 
 |------------------|------------------|-------------------------------------------------|-------------------|
 
-Built on SteamOS brewmaster
+SteamOS brewmaster
 
 |   package name   |      release     |     link                                        | Short description | 
 |------------------|------------------|-------------------------------------------------|-------------------|
