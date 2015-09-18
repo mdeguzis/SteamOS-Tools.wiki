@@ -37,4 +37,6 @@ sudo apt-get install -f
 sudo apt-get install playonlinux
 ```
 
-This issue is documented on the SteamOS bug tracker [here](https://github.com/ValveSoftware/SteamOS/issues/363) and [here](https://github.com/ValveSoftware/SteamOS/issues/381)
+This issue is documented on the SteamOS bug tracker:
+*[#363](https://github.com/ValveSoftware/SteamOS/issues/363)
+*[#381](https://github.com/ValveSoftware/SteamOS/issues/381)
