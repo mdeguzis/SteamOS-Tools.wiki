@@ -8,7 +8,7 @@ Builds a Debian Wheezy/Jessie, or SteamOS (brewmaster) chroot for testing.
 Install and run the utility using the script file provided here:
 ```
 git clone https://github.com/ProfessorKaos64/SteamOS-Tools
-cd SteamOS-Tools
+cd SteamOS-Tools/utilities/build-scripts
 ./build-test-chroot.sh [type] [release]
 ```
 
@@ -40,7 +40,7 @@ Install and run the utility using the script file provided here:
 Alternatively, and ideally, clone the repo for easy updates
 ```
 git clone https://github.com/ProfessorKaos64/SteamOS-Tools
-cd SteamOS-Tools
+cd SteamOS-Tools/utilities/build-scripts
 ./build-test-docker.sh
 ```
 
