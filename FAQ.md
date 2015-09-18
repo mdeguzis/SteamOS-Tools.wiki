@@ -32,7 +32,7 @@ After using `add-debian-repos.sh`, or `dessktop-software.sh`, you may notice tha
 Remove the change logs and try again
 ```
 sudo rm -f /usr/share/doc/libattr1/changelog.Debian.gz
-https://github.com/ValveSoftware/SteamOS/issues/381
+sudo rm -f /usr/share/doc/libselinux1/changelog.Debian.gz
 sudo apt-get install -f
 sudo apt-get install playonlinux
 ```
