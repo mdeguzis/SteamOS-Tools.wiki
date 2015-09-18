@@ -19,12 +19,12 @@ Packages are sourced from hosted sites, Debian, Ubuntu, and more. If you should 
 ***
 It is highly suggested you use the `add-debian-repos.sh` script in the root of this repository. However, if you wish to only add the steamos-tools repository, its information can be found below. The pin preference value is subject to change. I've found that it seems to play nice with `apt-cache policy` and the order of the universe :)
 
-Source list location (preferred)
+**Source list location (preferred)**
 ```
 /etc/apt/sources.d/steamos-tools
 ```
 
-Preferences file location (preferred)
+**Preferences file location (preferred)**
 ```
 /etc/apt/preferences.d/steamos-tools
 ```
