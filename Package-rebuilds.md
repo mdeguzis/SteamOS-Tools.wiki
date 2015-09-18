@@ -10,7 +10,9 @@ SteamOS brewmaster
 
 |   package name   |      release     |     link                                        | Short description | 
 |------------------|------------------|-------------------------------------------------|-------------------|
-|Plex Home Theater |Trusty            |[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu)   | Plex HT |
+|plexhometheater |Trusty |[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu)   | Plex HT |
+|retroarch |Trusty|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) |RetroArch |
+|libretro-*|Trusty|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
 
 SteamOS brewmaster_testing
 
