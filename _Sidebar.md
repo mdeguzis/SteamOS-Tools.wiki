@@ -12,7 +12,7 @@
 * [Development and Features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features)
 * [Report SteamOS-Tools bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/issues)
 * [Report SteamOS bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Reporting-SteamOS-and-Steam-client-bugs)
-* [SteamOS-Tools package repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository)
+* [Package repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository)
 * [FAQ](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/FAQ)
 
 ##### Software
