@@ -29,18 +29,20 @@ Preferences file location (preferred)
 /etc/apt/preferences.d/steamos-tools
 ```
 
-Source list (add as steamos-tools.list)
+**Source lists**
+
+brewmaster
 ```
 deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster main
 deb-src http://packages.libregeek.org/SteamOS-Tools/ brewmaster main
 ```
 
-Package testing
+brewmaster_testing
 ```
 deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster_testing main
 ```
 
-Preferences pin
+#### Preferences pinning
 ```
 Package: *
 Pin: origin "steamos-tools"
