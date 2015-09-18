@@ -42,7 +42,9 @@ brewmaster_testing
 deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster_testing main
 ```
 
-#### Preferences pinning
+**Preferences pinning**
+
+pinned by origin
 ```
 Package: *
 Pin: origin "steamos-tools"
