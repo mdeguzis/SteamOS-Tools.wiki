@@ -6,7 +6,7 @@
 - [Do I have to run _everything_ I want to install through desktop-software.sh?](#do-i-have-to-run-_everything_-i-want-to-install-through-desktop-softwaresh)
 - [Script [NAME] doesn't work! Fix it!](#script-name-doesnt-work-fix-it)
 - [Can I take script X for my own?](#can-i-take-script-x-for-my-own)
-- [I can't install PlayOnLinux after adding your repositories!](#i-cant-install-playonlinux-after-adding-the-extra-repositories)
+- [I can't install PlayOnLinux after adding the extra repositories!](#i-cant-install-playonlinux-after-adding-the-extra-repositories)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
