@@ -59,6 +59,7 @@ Pin-Priority:150
 * Antimicro
 * Libretro (All available libretro cores, rebuilt from [libretro/stable](https://launchpad.net/~libretro/+archive/ubuntu/stable))
 * Lutris
+* Plex Home Theater
 * Retroarch
 
 **testing**
