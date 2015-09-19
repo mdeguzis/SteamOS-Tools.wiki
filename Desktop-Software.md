@@ -102,7 +102,7 @@ Installs Chrome and configures "web apps" to be used in SteamOS BPM, controlled 
 `xbox-bindings`      
 Installs the nice set of controller bindings from [Sharkwouter](https://github.com/sharkwouter) and his [VaporOS 2](https://steamcommunity.com/groups/steamuniverse/discussions/1/612823460253620427/) SteamOS variant
 
-#Warning regarding the retroarch-src type and kodi-src
+# Warning regarding the retroarch-src type and kodi-src
 ***
 Installing retroarch and the emulators takes a very long time!. Please be aware of this before attempting the installation. Installing prerequisite packages, building Retorarch, and the libretro cores, is time-intensive. The MAME and MESS cores take up most of this time.
 
@@ -113,7 +113,7 @@ The same overall warnings apply to building Kodi from source as well.
 
 Please see the [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch) wiki page.
 
-### Please note
+# Please note
 ***
 
 Submit all questions, comments, and pull requests to the issues and pull requests area of this git repository here. `sudo` access is required for package installations. All code is available for review.
