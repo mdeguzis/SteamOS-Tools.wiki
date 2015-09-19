@@ -1,15 +1,13 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-  - [About](#about)
+- [About](#about)
+- [Hosted packages](#hosted-packages)
 - [Usage](#usage)
-  - [Options](#options)
-  - [Types](#types)
-  - [Extra Types available](#extra-types-available)
-  - [Warning regarding the emulation-src type](#warning-regarding-the-emulation-src-type)
-  - [Post build instructions for Retroarch](#post-build-instructions-for-retroarch)
-  - [Please note](#please-note)
+    - [Warning regarding the emulation-src type and kodi-src](#warning-regarding-the-emulation-src-type-and-kodi-src)
+- [Post build instructions for Retroarch](#post-build-instructions-for-retroarch)
+    - [Please note](#please-note)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
