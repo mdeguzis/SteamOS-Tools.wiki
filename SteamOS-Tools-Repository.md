@@ -61,6 +61,7 @@ Pin-Priority:150
 For more detailed information, please see the package build origins section above.
 
 **brewmaster**
+
 |   package name   |            Description           | 
 |------------------|----------------------------------|
 |  plexhometheater | Plex Home Theater                |
@@ -70,6 +71,7 @@ For more detailed information, please see the package build origins section abov
 |  lutris          | Lutris open gaming platform      |
 
 **brewmaster_testing**
+
 |   package name        |            Description           | 
 |-----------------------|----------------------------------|
 |  google-chrome-stable | Google Chrome Stable             |
