@@ -5,8 +5,10 @@
 - [About](#about)
 - [Hosted packages](#hosted-packages)
 - [Usage](#usage)
-    - [Warning regarding the emulation-src type and kodi-src](#warning-regarding-the-emulation-src-type-and-kodi-src)
-- [Post build instructions for Retroarch](#post-build-instructions-for-retroarch)
+  - [Options](#options)
+  - [Types](#types)
+- [Warning regarding the retroarch-src type and kodi-src](#warning-regarding-the-retroarch-src-type-and-kodi-src)
+  - [Post build instructions for Retroarch](#post-build-instructions-for-retroarch)
     - [Please note](#please-note)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
