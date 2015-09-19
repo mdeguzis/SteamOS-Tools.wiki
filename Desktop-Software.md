@@ -13,7 +13,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-### About
+# About
 ***
 This script aids in installing basic, extra, emulation,or custom 
 sets of Debian software to SteamOS. 
@@ -22,13 +22,13 @@ The package install loop checks all packages one by one if they are installed fi
 If any given pkg is not, it then checks for a prefix !broken! in any dynamically called list
 (basic,extra,emulation, and so on). Pkg names marked !broken! are skipped and the rest are attempted to be installed. 
 
-## Hosted packages
+# Hosted packages
 
 There is now a Debian personal repository hosted at packages.libregeek.org. Be sure to check out the "hosted packages" section below! The wiki entry also contains repository information if you should wish to add the repository manually.
 
 [SteamoS-Tools Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository)
 
-## Usage
+# Usage
 
 You can run the utility using the following options:
 
@@ -39,7 +39,7 @@ cd SteamOS-Tools
 ```
 
 ***
-### Options
+**Options**
 ***
 `install`     
 installs software based on type desired 
@@ -57,7 +57,7 @@ perform a dry-run installation of package(s)
 Run quick check on package(s)  
 
 ***
-### Types
+**Types**
 ***
 `basic`    
 installs basic Debian software (based on [Distrowatch](http://distrowatch.com/table.php?distribution=debian))  
@@ -112,7 +112,7 @@ Installing retroarch and the emulators takes a very long time!. Please be aware 
 The same overall warnings apply to building Kodi from source as well.
 
 ***
-### Post build instructions for Retroarch
+# Post build instructions for Retroarch
 ***
 
 Please see the [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch) wiki page.
