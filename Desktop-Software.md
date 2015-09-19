@@ -81,7 +81,7 @@ Installs some gaming tools, such as jstest, WINE, and more.
 Installs the media center software, Kodi (currently broken).
 
 `kodi-src`  
-Builds Kodi from source
+Builds Kodi from source. Please reference the [Kodi wiki page](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi-from-source)
 
 `plex`      
 Kicks off an automated script to install Plex Home Theater  
