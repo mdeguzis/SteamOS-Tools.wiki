@@ -36,8 +36,7 @@ cd SteamOS-Tools
 ./desktop-software.sh [option] [type]
 ```
 
-***
-**Options**
+## Options
 ***
 `install`     
 installs software based on type desired 
@@ -54,8 +53,7 @@ perform a dry-run installation of package(s)
 `check`         
 Run quick check on package(s)  
 
-***
-**Types**
+## Types
 ***
 `basic`    
 installs basic Debian software (based on [Distrowatch](http://distrowatch.com/table.php?distribution=debian))  
@@ -102,18 +100,17 @@ Installs Chrome and configures "web apps" to be used in SteamOS BPM, controlled 
 `xbox-bindings`      
 Installs the nice set of controller bindings from [Sharkwouter](https://github.com/sharkwouter) and his [VaporOS 2](https://steamcommunity.com/groups/steamuniverse/discussions/1/612823460253620427/) SteamOS variant
 
-***
-### Warning regarding the emulation-src type and kodi-src
+#Warning regarding the retroarch-src type and kodi-src
 ***
 Installing retroarch and the emulators takes a very long time!. Please be aware of this before attempting the installation. Installing prerequisite packages, building Retorarch, and the libretro cores, is time-intensive. The MAME and MESS cores take up most of this time.
 
 The same overall warnings apply to building Kodi from source as well.
 
-***
-# Post build instructions for Retroarch
+## Post build instructions for Retroarch
 ***
 
 Please see the [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch) wiki page.
+
 ### Please note
 ***
 
