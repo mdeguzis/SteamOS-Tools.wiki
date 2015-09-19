@@ -58,7 +58,7 @@ Pin-Priority:150
 
 ## Hosted packages
 ***
-For more detailed information, please see the package build origins section above.
+For more detailed information, please see the [Package build origins](#package-build-origins) section above.
 
 **brewmaster**
 
