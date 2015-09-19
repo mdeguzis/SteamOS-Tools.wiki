@@ -1,8 +1,9 @@
 # About
+***
 This page describes using the `kodi-src` desktop-software.sh install type, as well as the `utilities/build-scripts/build-kodi-from-src.sh` build script.
 
 # Usage
-
+***
 ##From the root github directory
 ```
 ./desktop-software.sh install kodi-src [argument]
