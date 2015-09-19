@@ -1,5 +1,4 @@
-## Based off of Ubuntu PPA
-
+# Based off of Ubuntu PPA
 
 SteamOS Alchemist
 
@@ -20,7 +19,7 @@ SteamOS brewmaster_testing
 |------------------|------------------|-------------------------------------------------|-------------------|
 |grive             | trusty           |[Launchpad](https://launchpad.net/~nilarimogard/+archive/ubuntu/webupd8)| Google drive integration (grive2)
 
-## Notes regarding Ubuntu vs. Debian releases
+# Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
  
 From 11.10 up to 15.04:
