@@ -58,19 +58,23 @@ Pin-Priority:150
 
 ## Hosted packages
 ***
+For more detailed information, please see the package build origins section above.
 
 **brewmaster**
-
-* Antimicro
-* Libretro (All available libretro cores, rebuilt from [libretro/stable](https://launchpad.net/~libretro/+archive/ubuntu/stable))
-* Lutris
-* Plex Home Theater
-* Retroarch
+|   package name   |            Description           | 
+|------------------|----------------------------------|
+|  plexhometheater | Plex Home Theater                |
+|  antimicro       | Antimicro remapping software     |
+|  retroarch       | RetroArch client frontend        |
+|  libretro-*      | Libretro cores                   |
+|  lutris          | Lutris open gaming platform      |
 
 **brewmaster_testing**
+|   package name        |            Description           | 
+|-----------------------|----------------------------------|
+|  google-chrome-stable | Google Chrome Stable             |
+| grive                 | (google drive integration)       |
 
-* google-chrome-stable
-* grive (google drive integratin)
 
 ## Outdated packages
 ***
