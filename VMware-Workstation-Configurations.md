@@ -1,3 +1,9 @@
+# Software details
+In my testing, the following was used:
+* VMWare Workstation 11
+* Version: 11.1.2 build-2780323
+* Host OS: Arch Linux
+
 # Options for SteamOS Alchemist
 ***
 
