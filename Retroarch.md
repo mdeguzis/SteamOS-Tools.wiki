@@ -4,7 +4,7 @@
 
 - [Usage](#usage)
   - [Installation via rebuilt Ubuntu PPA packages:](#installation-via-rebuilt-ubuntu-ppa-packages)
-    - [Building from source code:](#building-from-source-code)
+  - [Building from source code:](#building-from-source-code)
 - [General](#general)
 - [Source build information](#source-build-information)
 - [Demonstration video](#demonstration-video)
