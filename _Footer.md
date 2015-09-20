@@ -1,1 +1,1 @@
-<p align=center><img src="https://upload.wikimedia.org/wikipedia/en/4/48/Steam_Icon_2014.png" title="home" width="70" height="70" /><span>[[HOME | Home]]</span></p>
+<p align=center><img src="https://upload.wikimedia.org/wikipedia/en/4/48/Steam_Icon_2014.png" title="home" width="70" height="70" /><span></span></p>
