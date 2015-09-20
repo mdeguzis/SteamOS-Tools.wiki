@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Software details](#software-details)
+- [Options for SteamOS Alchemist](#options-for-steamos-alchemist)
+  - [Creation](#creation)
+- [Options for SteamOS Brewmaster](#options-for-steamos-brewmaster)
+  - [Creation](#creation-1)
+  - [Post-SteamOS installation instructions](#post-steamos-installation-instructions)
+- [Installing VMware Tools](#installing-vmware-tools)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Software details
 In my testing, the following was used:
 * VMWare Workstation 11
