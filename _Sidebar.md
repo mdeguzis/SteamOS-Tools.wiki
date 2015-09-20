@@ -6,7 +6,7 @@
 
 <p align=center><img src="https://upload.wikimedia.org/wikipedia/en/4/48/Steam_Icon_2014.png" title="home" width="30" height="30" /><span>[[HOME | Home]]</span></p>
 
-##### Main Documentation List
+##### Main documentation List
 * [Adding Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
 * [Adding Debian sofware](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Desktop-Software)
 * [Development and Features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features)
