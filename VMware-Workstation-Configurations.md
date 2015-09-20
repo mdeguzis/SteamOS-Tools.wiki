@@ -15,4 +15,4 @@ Options
 * Advanced > Boot with EFI instead of BIOS [enabled]
 
 ## Post-SteamOS installation instructions
-* TODO
+* [Installing VMware tools](http://www.debianadmin.com/install-vmware-tools-on-debian-wheezy.html)
