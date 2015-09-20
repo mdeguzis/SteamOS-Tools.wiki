@@ -29,7 +29,7 @@
 #Usage
 ***
 
-### Installation via rebuilt Ubuntu PPA packages:
+## Installation via rebuilt Ubuntu PPA packages:
 ```
 ./desktop-software.sh install retroarch
 ```
@@ -84,6 +84,11 @@ The `/home/steam/ROMs` directory is a symlink of the source directory, `/home/de
 # Source build information
 ***
 Below you can find related information pertaining to building Retroarch/Libretro from source. This will only include items outside the automatic build script invoked by `desktop-software.sh`.
+
+# Demonstration video
+This video comes courtesy of Ryochan7, Thanks!
+[![ScreenShot](http://i.imgur.com/4m3CP2R.png)](https://www.youtube.com/watch?v=4wcIWG-WsXY)
+(**Click to Play**)
 
 #Testing
 
@@ -158,7 +163,7 @@ Each controller preset, if chosen during the Retroarch post-install sequence, is
 #Input
 ***
 
-#### Update:
+## Update:
 Please take note that very recently, joypad autoconfigs were added to the source build version, `retroarch-src`, and the below will soon no longer apply.
 
 Below is all available known information for gamepad input and control.
