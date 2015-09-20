@@ -11,6 +11,10 @@ In my testing, the following was used:
 ***
 
 ## Creation
+OS
+* Standard
+* Linux
+* Debian 64 bit
 
 Hardware
 * Memory: 2 GB
