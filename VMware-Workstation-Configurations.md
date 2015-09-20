@@ -1,7 +1,7 @@
-# Options for alchemist
+# Options for SteamOS Alchemist
 ***
 
-# Options for brewmaster
+# Options for SteamOS Brewmaster
 ***
 
 ## Creation
