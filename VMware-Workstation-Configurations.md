@@ -9,6 +9,7 @@
   - [Creation](#creation-1)
   - [Post-SteamOS installation instructions](#post-steamos-installation-instructions)
 - [Installing VMware Tools](#installing-vmware-tools)
+- [Accessing your installation over SSH](#accessing-your-installation-over-ssh)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
