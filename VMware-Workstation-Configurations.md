@@ -30,7 +30,7 @@ Options
 * Activities (top left) > Terminal
 * Set desktop user password with `passwd`
 * Insert the guest additions CD-ROM in VMware Workstation
-* See [Installing VMware Tools](onstalling-vmware-tools] below for the rest of these instructions.
+* See [Installing VMware Tools](installing-vmware-tools) below for the rest of these instructions.
 
 # Installing VMware Tools
 ```
