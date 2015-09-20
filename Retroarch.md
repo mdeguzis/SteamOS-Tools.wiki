@@ -51,7 +51,7 @@ source scriptmodules/retroarch-post-cfgs.shinc && rpc_configure_common
 
 sudo apt-get install
 
-### Building from source code:
+## Building from source code:
 
 Building Retroarch and Libretro cores from source is called from the main `desktop-software` script.
 
