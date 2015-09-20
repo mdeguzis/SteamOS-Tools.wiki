@@ -6,6 +6,16 @@ In my testing, the following was used:
 
 # Options for SteamOS Alchemist
 ***
+## Creation
+OS
+* Standard
+* Linux
+* Debian 64 bit
+
+Hardware
+* Memory: 2 GB
+* Processors: 4
+* Display: Accelerate 3D graphics
 
 # Options for SteamOS Brewmaster
 ***
@@ -20,9 +30,6 @@ Hardware
 * Memory: 2 GB
 * Processors: 4
 * Display: Accelerate 3D graphics
-
-Options
-* Advanced > Boot with EFI instead of BIOS [enabled]
 
 ## Post-SteamOS installation instructions
 * Settings > Interface > Enabled access to the Linux desktop
