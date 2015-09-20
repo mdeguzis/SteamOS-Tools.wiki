@@ -25,4 +25,21 @@ Options
 * Advanced > Boot with EFI instead of BIOS [enabled]
 
 ## Post-SteamOS installation instructions
-* [Installing VMware tools](http://www.debianadmin.com/install-vmware-tools-on-debian-wheezy.html)
+* Settings > Interface > Enabled access to the Linux desktop
+* Exit > Switch to Desktop Mode
+* Activities (top left) > Terminal
+* Set desktop user password with `passwd`
+* Insert the guest additions CD-ROM in VMware Workstation
+* See [Installing VMware Tools](onstalling-vmware-tools] below for the rest of these instructions.
+
+# Installing VMware Tools
+```
+cd /media/cdrom0
+cp VMWareTools*.tar.gz
+cp /home/desktop
+tar -xzvf VMWareTools*.tar.gz
+cd vmware-tools-distrib
+sudo ./vmware-install.pl
+```
+
+Accept all defaults for installation
