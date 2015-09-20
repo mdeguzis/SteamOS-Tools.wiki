@@ -3,10 +3,11 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Usage](#usage)
-    - [Installation via rebuilt Ubuntu PPA packages:](#installation-via-rebuilt-ubuntu-ppa-packages)
+  - [Installation via rebuilt Ubuntu PPA packages:](#installation-via-rebuilt-ubuntu-ppa-packages)
     - [Building from source code:](#building-from-source-code)
 - [General](#general)
 - [Source build information](#source-build-information)
+- [Demonstration video](#demonstration-video)
 - [Testing](#testing)
   - [Testing machine specifications](#testing-machine-specifications)
   - [Latest Testing Results](#latest-testing-results)
@@ -15,7 +16,7 @@
 - [Disc Images](#disc-images)
 - [Input (General)](#input-general)
 - [Input](#input)
-      - [Update:](#update)
+  - [Update:](#update)
   - [Input (Xbox 360 Controllers)](#input-xbox-360-controllers)
   - [Input (Sony PS3 Controllers)](#input-sony-ps3-controllers)
 - [Shaders (source build only)](#shaders-source-build-only)
