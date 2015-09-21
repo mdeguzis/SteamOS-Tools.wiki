@@ -1,4 +1,4 @@
-# Based off of Ubuntu PPA
+# Based off of a Ubuntu PPA
 
 SteamOS Alchemist
 
