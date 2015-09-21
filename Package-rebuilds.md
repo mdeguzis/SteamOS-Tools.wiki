@@ -1,11 +1,11 @@
 # Based off of Ubuntu PPA
 
-SteamOS Alchemist
+**SteamOS Alchemist**
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
 
-SteamOS brewmaster
+**SteamOS brewmaster**
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
@@ -13,7 +13,7 @@ SteamOS brewmaster
 |retroarch |Trusty|1.2.2|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) |RetroArch |
 |libretro-*|Trusty|multiple|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
 
-SteamOS brewmaster_testing
+**SteamOS brewmaster_testing**
 
 |   package name   |      release     |  version |         link                       | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
