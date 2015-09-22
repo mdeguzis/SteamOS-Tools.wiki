@@ -21,7 +21,7 @@ Generally speaking "unstable" release marks are odd numbers, "stable" release ma
 
 This section notes how this repository is setup to give you a better idea of where objects come from, how to improve upon them, and make suggestions, corrections, or report issues.
 
-##### The big cheese - desktop-software.sh
+## The big cheese - desktop-software.sh
 This file drives all key components for installations. While utilities/ and a few other directories contain some standalone scripts, `desktop-software.sh` drives all of this. Below is a general account of the flow the script.
 
 1. User requests a [software type](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/testing-b/desktop-software.sh#L410) to be installed
@@ -36,11 +36,11 @@ This file drives all key components for installations. While utilities/ and a fe
 10. [Supplemental scripts](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/testing-b/desktop-software.sh#L801) are hooked into the requested software type, if needed.
 11. Packages are cleaned up for those that are not needed any more.
 
-##### Functions
+## Functions
 
 * Function names follow (or try to) the location or purpose they serve. For example, script modules are prefixed with the acronym they follow, such as `rpc_configure_common` that lives with `scriptmodules/retroarch-post-cfgs.shinc`
 
-##### Repository structure
+## Repository structure
 
 This section describes what each directory is on a general level.
 
