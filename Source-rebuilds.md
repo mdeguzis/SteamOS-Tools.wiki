@@ -1,8 +1,8 @@
-## Antimicro (2.1.4)
+## Antimicro (NOT USED AT THE MOMENT)
 Maintainer: [ ProfessorKaos64 ]  
 Summary:  [ Rebuild of Antimicro (Git) 20150922 for SteamOS brewmaster ]  
 Name: [ antimicro ]  
-Version: [ 2.19.2+git20150602-SteamOS ]   
+Version: [ 2.19.2+git20150922-SteamOS ]   
 Release: [ 1 ]   
 License: [ GPL ]   
 Group: [ utils ]  
