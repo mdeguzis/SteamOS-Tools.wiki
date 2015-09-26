@@ -3,7 +3,7 @@ brewmaster repository
 
 |   Package name   |      Release     |    Version    |           Link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
-|Kodi|Isengard|15.2.0~git20150926|[GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
+|Kodi|Isengard|15.2~git20150926|[GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
 
 brewmaster_testing repository
 
