@@ -2,11 +2,14 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [How do I mount a Samba share to SteamOS?](#how-do-i-mount-a-samba-share-to-steamos)
 - [What is the purpose of SteamOS-Tools?](#what-is-the-purpose-of-steamos-tools)
 - [Do I have to run _everything_ I want to install through desktop-software.sh?](#do-i-have-to-run-_everything_-i-want-to-install-through-desktop-softwaresh)
 - [Script [NAME] doesn't work! Fix it!](#script-name-doesnt-work-fix-it)
 - [Can I take script X for my own?](#can-i-take-script-x-for-my-own)
 - [I can't install PlayOnLinux after adding the extra repositories!](#i-cant-install-playonlinux-after-adding-the-extra-repositories)
+- [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
+
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # How do I mount a Samba share to SteamOS?
