@@ -17,5 +17,8 @@ If you are interested in any information related to that website or this project
 ####IRC
 I typically hang out in the #steamos and #steamlug IRC channels, among others. Feel free to ping/msg me. I don't see the need in maintaining a separate IRC channel.
 
+####Contributing
+Have a cool idea, useful script, software package or other useful wizardry? Feel free to contact me via an issues ticket, IRC, or the Libregeek website. As more packages enter the packages.libregeek.org pool, maintaining them will be more of a priority. Thank you for any help and consideration in assisting this project. Donations to support hosting and development efforts can be made to the [Patreon](https://www.patreon.com/user?u=60834&ty=h&u=60834) page..
+
 Thank you!  
 **-pk**
