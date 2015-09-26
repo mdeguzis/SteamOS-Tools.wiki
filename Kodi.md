@@ -11,7 +11,7 @@
 #About
 This page details information for Kodi installation and usage on SteamOS. Currently, the Libregeek brewmaster repository hosts the latest Kodi 15 "Isengard" release from upstream Git, with the Kodi 16 "Jarvis" release residing in the Libregeek brewmaster_testing repository.
 
-Please see [Development and features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features) for more detailed information.
+Please see [Development and features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features), and the [Package Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository) wiki pages. for more detailed information.
 
 #Usage
 ***
