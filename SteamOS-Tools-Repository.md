@@ -2,11 +2,12 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [About](#about)
-- [Manually adding the SteamOS-Tools repository.](#manually-adding-the-steamos-tools-repository)
-- [Package build origins](#package-build-origins)
-- [Hosted packages](#hosted-packages)
-- [Outdated packages](#outdated-packages)
+  - [About](#about)
+- [Stable vs testing Libregek repositories](#stable-vs-testing-libregek-repositories)
+  - [Package build origins](#package-build-origins)
+  - [Manually adding the SteamOS-Tools repository.](#manually-adding-the-steamos-tools-repository)
+  - [Hosted packages](#hosted-packages)
+  - [Outdated packages](#outdated-packages)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
