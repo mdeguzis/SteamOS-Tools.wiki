@@ -74,8 +74,7 @@ For more detailed information, please see the [Package build origins](#package-b
 
 |   package name        |            Description           | 
 |-----------------------|----------------------------------|
-|  google-chrome-stable | Google Chrome Stable             |
-| grive                 | (google drive integration)       |
+|  kodi                 | Kodi Media Center                |
 
 
 ## Outdated packages
