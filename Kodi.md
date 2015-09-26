@@ -3,6 +3,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [About](#about)
 - [Usage](#usage)
   - [Installation via packaged source build](#installation-via-packaged-source-build)
   - [Building from source code:](#building-from-source-code)
