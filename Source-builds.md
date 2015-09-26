@@ -1,4 +1,8 @@
-# Source builds
+# About
+This page lists package information for source builds and rebuilds.
+
+# Package listing
+
 brewmaster repository
 
 |   Package   |      Release     |    Version    |           Link             | Short description | 
