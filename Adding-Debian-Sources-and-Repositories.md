@@ -12,32 +12,28 @@
 # add-debian-repos-readme.md
 
 ### About
-This script automatically adds or removes the Debian repositories from SteamOS.
+This script automatically adds or removes the Debian and Libreek repositories from SteamOS. Existing source and preferences files are backed up each time the script is ran. Omitting `--enable-testing` will revert you back to the stable Libregeek repository sources.
  
 ### Usage
 
 Install and run the utility using the script file provided here:
 ```
- ./add-debian-repos.sh [Install|Uninstall]
+ ./add-debian-repos.sh [install|uninstall|--enable-testing]
 ```
 
 Alternatively, and ideally, clone the repo for easy updates
 ```
 git clone https://github.com/ProfessorKaos64/SteamOS-Tools
 cd SteamOS-Tools
-./add-debian-repos.sh [install|uninstall]
+./add-debian-repos.sh [install|uninstall|--enable-testing]
 ```
 
-### Please note
+### packages.libregeek.org
+Libregeek now hosts a package repository. The repository currently hosts software for the following releases:
+* brewmaster
 
-Per: [Valve on Github](https://github.com/ValveSoftware/SteamOS/wiki/Installing-Applications-From-The-Jessie-Repo-In-SteamOS)
+There is also a testing branch for software
+* brewmaster_testing
 
-```
-Unfortunately the add/remove packages GUI pre-installed won't let you see any of the packages 
-from the Debian repo. It would work if we set the pin priority to 110, but -10 safer.
-
-N.B. Valve issued updates in January 2014 which means there is no need 
-to use apt-pinning for Jessie repo. 
-```
 
 Submit all questions, comments, and pull requests to the issues and pull requests area of this git repository.
