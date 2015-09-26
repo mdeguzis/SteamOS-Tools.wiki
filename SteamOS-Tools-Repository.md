@@ -17,7 +17,7 @@ This page offers some details into the hosted Debian package repository at [pack
 
 Packages are sourced from hosted sites, Debian, Ubuntu, and more. If you should have any questions about a packages origin, you can either unpack it with `dpkg -x`, or ask on irc. I Typically hang out in the #steamos IRC channel on irc.freenode.net. You can also email webmaster@libregeek.org
 
-# Stable vs testing Libregek repositories
+# Libregeek repository structure and release schedule
 Currently, the brewmaster Libregeek repository contains a stable (brewmaster), and unstable (brewmaster_testing) dist release. Once some of the packaging efforts stabilize here and a regular schedule of rebuilding / testing is established, the overall flow will be:
 
 1. Review any packaging requests and updated package versions
