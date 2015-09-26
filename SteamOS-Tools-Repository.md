@@ -16,6 +16,16 @@ This page offers some details into the hosted Debian package repository at [pack
 
 Packages are sourced from hosted sites, Debian, Ubuntu, and more. If you should have any questions about a packages origin, you can either unpack it with `dpkg -x`, or ask on irc. I Typically hang out in the #steamos IRC channel on irc.freenode.net. You can also email webmaster@libregeek.org
 
+# Stable vs testing Libregek repositories
+Currently, the brewmaster Libregeek repository contains a stable (brewmaster), and unstable (brewmaster_testing) dist release. Once some of the packaging efforts stabilize here and a regular schedule of rebuilding / testing is established, the overall flow will be:
+
+1. Review any packaging requests and updated package versions
+2. Package software for brewmaster_testing for a period of 2 weeks
+3. Move brewmaster_testing software to brewmaster (if deemed stable enough).
+4. Evaluation of remaining software or future plans
+
+Eventually some kind of monthly check will take place at the start of each month to validate package versions and if they can be updated. This is barring other duties and responsibilities that require more attention. Help is very appreciated here. 
+
 ## Package build origins
 * For source build configurations, please see [Source builds](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Source-builds)
 * For information regarding package origins for rebuilds, see [Package rebuilds](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Package-rebuilds)
