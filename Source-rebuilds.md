@@ -1,29 +1,4 @@
-## Antimicro (NOT USED AT THE MOMENT)
-Maintainer: [ ProfessorKaos64 ]  
-Summary:  [ Rebuild of Antimicro (Git) 20150922 for SteamOS brewmaster ]  
-Name: [ antimicro ]  
-Version: [ 2.19.2+git20150922-SteamOS ]   
-Release: [ 1 ]   
-License: [ GPL ]   
-Group: [ utils ]  
-Architecture: [ amd64 ]  
-Source location: [ build ]  
-Alternate source location: [/tmp]  
-Requires [ ]  
-Provides: [ antimicro ]  
-
-## Kodi (pending)
-Maintainer: [ ProfessorKaos64 <professorkaos64@linux.com> ]
-Summary: [ Rebuild of Kodi Media Center for SteamOS 2.0/brewmaster from git/xbmc ]
-Name:    [ kodi ]
-Version: [ 16 ]
-Release: [ steamos2 ]
-License: [ GPL ]
-Group:   [ video ]
-Architecture: [ amd64 ]
-Source location: [ kodi ]
-Alternate source location: [ /tmp ]
-Requires: [ mesa-utils x11-utils fonts-dejavu-core fonts-roboto libjs-jquery libjs-iscroll python-imaging ]
-Provides: [ kodi ]
-Conflicts: [  ]
-Replaces: [ kodi ]
+# Source builds
+|   Package name   |      Release     |    Version    |           Link             | Short description | 
+|------------------|------------------|---------------|----------------------------|-------------------|
+|Kodi|16 (Jarvis)|16.0~git20150925|https://github.com/xbmc/xbmc| Kodi Media Center|
