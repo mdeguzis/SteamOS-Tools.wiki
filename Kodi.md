@@ -6,12 +6,10 @@
 - [Usage](#usage)
   - [Installation via packaged source build](#installation-via-packaged-source-build)
   - [Building from source code:](#building-from-source-code)
-
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 #Usage
 ***
-Please ensure you have this github repository cloned and Debian/Libreek [sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories) are added.
+Please ensure you have this GitHub repository [cloned](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/README.md) and Debian/Libregeek [sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories) are added.
 
 ## Installation via packaged source build
 This packaged version is currently only available via the brewmaster_testing dist release of the Libregeek package repository. Please see the [package repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository) wiki page for more.
