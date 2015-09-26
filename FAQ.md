@@ -9,6 +9,9 @@
 - [I can't install PlayOnLinux after adding the extra repositories!](#i-cant-install-playonlinux-after-adding-the-extra-repositories)
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+# How do I mount a Samba share to SteamOS?
+Mounting a samba share is immensely useful for adding files such as your music collection on another machine. For more details, please reference the [Connecting to Samba shares](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Connecting-to-Samba-shares) wiki entry.
+
 # What is the purpose of SteamOS-Tools?
 
 SteamOS ships with a decent set of basic software. Most of this software is included only with the intention of supporting what is needed for SteamOS, the Steam client, and supporting software, to run. Some packages not installed are available in the [SteamOS](http://repo.steamstatic.com) package pool, but not much. SteamOS-Tools aims to help supplement, automate, and help along software users may want to augment their experience, test, or experiment with SteamOS. Users are strongly advised to read the disclaimer in the main directory.
