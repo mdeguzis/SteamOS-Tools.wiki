@@ -21,7 +21,7 @@ sudo apt-get install kodi
 ## Building from source code:
 
 ```
-./desktop-software.sh install kodi-src [argument]
+./desktop-software.sh install kodi-src [optional argument]
 ```
 **Available [argument] types:**  
 
