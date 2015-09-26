@@ -20,8 +20,19 @@ sudo apt-get install kodi
 
 ## Building from source code:
 
-Building the latest Kodi software packages from source is called from the main `desktop-software` script.
+```
+./desktop-software.sh install kodi-src [argument]
+```
+**Available [argument] types:**  
 
+`--cores #n`, where #n is the number of concurrent threads/core threads you wish to use. Typically use 2 for dual-core CPUs, or 4 for quad-core CPUs.
+
+You do not need to specify [extra_opts] or [#cores].
+
+##From the `utilities/build-scripts/build-kodi-from-src
 ```
-./desktop-software.sh install kodi-src
+./build-kodi-from-src.sh [argument]
 ```
+
+**Available [argument] types:**  
+`--cores #n`, where #n is the number of concurrent threads/core threads you wish to use. Typically use 2 for dual-core CPUs, or 4 for quad-core CPUs.
