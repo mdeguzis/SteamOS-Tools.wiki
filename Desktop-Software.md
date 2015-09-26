@@ -3,6 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
+- [Enabling Debian and Libregeek sources](#enabling-debian-and-libregeek-sources)
 - [Hosted packages](#hosted-packages)
 - [Usage](#usage)
   - [Options](#options)
