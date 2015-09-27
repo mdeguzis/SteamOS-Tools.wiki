@@ -28,7 +28,7 @@ Currently, the brewmaster Libregeek repository contains a stable (brewmaster), a
 Eventually some kind of monthly check will take place at the start of each month to validate package versions and if they can be updated. This is barring other duties and responsibilities that require more attention. Help is very appreciated here. 
 
 ## Package build origins
-* For complete details regarding origin, release, and more, please see the [Packaging Information](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information) wiki page. Otherwise, the "Hosted packages" section below offers a basic view of what's available. This list may not be up to date. If anything appears to be missing, be sure to report it.
+For complete details regarding origin, release, and more, please see the [Packaging Information](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information) wiki page. Otherwise, the "Hosted packages" section below offers a basic view of what's available. This list may not be up to date. If anything appears to be missing, be sure to report it.
 
 ## Manually adding the SteamOS-Tools repository.
 ***
