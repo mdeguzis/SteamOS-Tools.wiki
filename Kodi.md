@@ -47,4 +47,4 @@ You do not need to specify [extra_opts] or [#cores].
 # Troubleshooting
 
 ## Netflixbmc will not launch movies?
-You will need Chrome installed. This still seems a bit buggy, and movies will not seem to launch. This is being looked into.
+You will need Chrome installed. This still seems a bit buggy, and movies will not seem to launch. This is being looked into. More than likely, the Chrome window is not being presented front and center, a previous issue with the "Web apps" this repository also offers.
