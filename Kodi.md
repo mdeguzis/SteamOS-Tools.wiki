@@ -7,6 +7,8 @@
 - [Usage](#usage)
   - [Installation via packaged source build](#installation-via-packaged-source-build)
   - [Building from source code:](#building-from-source-code)
+- [Extra software and addons](#extra-software-and-addons)
+- [Tips and tricks](#tips-and-tricks)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 #About
