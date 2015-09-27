@@ -39,7 +39,7 @@
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
-|stepmania|Vivid|5.0~beta3|[deb-src](deb-src http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
+|stepmania|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
 
 ## SteamOS brewmaster_testing
 ***
