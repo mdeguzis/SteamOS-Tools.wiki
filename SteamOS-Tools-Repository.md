@@ -75,17 +75,19 @@ For more detailed information, please see the [Package build origins](#package-b
 
 |   package name   |            Description           | 
 |------------------|----------------------------------|
+|  kodi 15 "Isengard"  |   Kodi Media Center          |
 |  plexhometheater | Plex Home Theater                |
 |  antimicro       | Antimicro remapping software     |
 |  retroarch       | RetroArch client frontend        |
 |  libretro-*      | Libretro cores                   |
 |  lutris          | Lutris open gaming platform      |
+|  stepmania       | DDR-Like arcade game             |
 
 **brewmaster_testing**
 
 |   package name        |            Description           | 
 |-----------------------|----------------------------------|
-|  kodi                 | Kodi Media Center                |
+|  kodi 16 "Jarvis"     | Kodi Media Center                |
 
 
 ## Outdated packages
