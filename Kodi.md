@@ -38,3 +38,6 @@ You do not need to specify [extra_opts] or [#cores].
 
 # Extra software and addons
 * [Super Repo for XBMC/Kodi](https://superrepo.org/kodi/addon/plugin.video.netflixbmc/) (Netflix and other software).
+
+# Tips and troubleshooting
+* [Adding virtual sources to Kodi](http://www.instructables.com/id/Cutting-Cable-With-a-Streaming-Media-Box-XBMCKodi/step8/Add-an-External-File-Source-for-3rd-Party-Addons/)
