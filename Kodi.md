@@ -35,3 +35,6 @@ sudo apt-get install kodi
 Specify #n is the number of concurrent threads/core threads you wish to use. Typically use 2 for dual-core CPUs, or 4 for quad-core CPUs.
 
 You do not need to specify [extra_opts] or [#cores].
+
+# Extra software and addons
+* [Super Repo for XBMC/Kodi](https://superrepo.org/kodi/addon/plugin.video.netflixbmc/) (Netflix and other software).
