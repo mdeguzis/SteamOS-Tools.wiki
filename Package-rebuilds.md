@@ -1,11 +1,13 @@
 # Based off of a Ubuntu PPA
 
-SteamOS Alchemist
+## SteamOS Alchemist
+***
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
 
-SteamOS brewmaster
+## SteamOS brewmaster main
+***
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
@@ -19,11 +21,19 @@ SteamOS brewmaster
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
 |tablib |Vivid|1.9.1-2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 
-SteamOS brewmaster_testing
+## SteamOS brewmaster games
+***
+
+|   package name   |      release     |    version    |           link             | Short description | 
+|------------------|------------------|---------------|----------------------------|-------------------|
+|stepmania|Vivid|5.0~beta3|[deb-src](deb-src http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
+
+## SteamOS brewmaster_testing
+***
 
 |   package name   |      release     |  version |         link                       | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
-| grive | vivid | 0.4.0-1 | [Launchpad](https://launchpad.net/~nilarimogard/+archive/ubuntu/webupd8)| Google drive integration
+| Kodi | vivid | 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
