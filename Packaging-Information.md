@@ -24,6 +24,7 @@
 |------------------|------------------|---------------|----------------------------|-------------------|
 |antimicro|Vivid|2.19.2-1|[Launchpad](https://launchpad.net/~ryochan7/+archive/ubuntu/antimicro)|Antimicro|
 |afpfs-ng|Vivid| 0.8.1-5|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|Apple protocol|
+|Kodi|Isengard|15.2~git20150926|[GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
 |libretro-*|Trusty|multiple|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
@@ -38,6 +39,7 @@
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
 |sm-ssc|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
+|dolphin-emu|Vivid|5.0~rc-27-7~9|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin Emulator|
 
 # SteamOS brewmaster_testing
 ***
