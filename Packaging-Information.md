@@ -11,15 +11,13 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Based off of a Ubuntu PPA
-
-## SteamOS Alchemist
+# SteamOS Alchemist
 ***
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
 
-## SteamOS brewmaster main
+# SteamOS brewmaster main
 ***
 
 |   package name   |      release     |    version    |           link             | Short description | 
@@ -34,14 +32,14 @@
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
 |tablib |Vivid|1.9.1-2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 
-## SteamOS brewmaster games
+# SteamOS brewmaster games
 ***
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
 |stepmania|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
 
-## SteamOS brewmaster_testing
+# SteamOS brewmaster_testing
 ***
 
 |   package name   |      release     |  version |         link                       | Short description | 
