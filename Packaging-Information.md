@@ -10,6 +10,10 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+# About
+This page will hold detailed information on builds for source code, deb packages, and PPA packages.
+Packages last checked for updates: 20150926
+
 # SteamOS Alchemist
 ***
 
