@@ -27,6 +27,10 @@ Currently, the brewmaster Libregeek repository contains a stable (brewmaster), a
 
 Eventually some kind of monthly check will take place at the start of each month to validate package versions and if they can be updated. This is barring other duties and responsibilities that require more attention. Help is very appreciated here. 
 
+If you should want to, you could add the public release schedule with the links below.
+* [ICAL](https://www.google.com/calendar/ical/5efmctbpkcsq97lgbboia0ud9k%40group.calendar.google.com/public/basic.ics)
+* [HTML](https://www.google.com/calendar/embed?src=5efmctbpkcsq97lgbboia0ud9k%40group.calendar.google.com&ctz=America/New_York)
+
 ## Package build origins
 For complete details regarding origin, release, and more, please see the [Packaging Information](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information) wiki page. Otherwise, the "Hosted packages" section below offers a basic view of what's available. This list may not be up to date. If anything appears to be missing, be sure to report it.
 
