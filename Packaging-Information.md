@@ -2,11 +2,10 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Based off of a Ubuntu PPA](#based-off-of-a-ubuntu-ppa)
-  - [SteamOS Alchemist](#steamos-alchemist)
-  - [SteamOS brewmaster main](#steamos-brewmaster-main)
-  - [SteamOS brewmaster games](#steamos-brewmaster-games)
-  - [SteamOS brewmaster_testing](#steamos-brewmaster_testing)
+- [SteamOS Alchemist](#steamos-alchemist)
+- [SteamOS brewmaster main](#steamos-brewmaster-main)
+- [SteamOS brewmaster games](#steamos-brewmaster-games)
+- [SteamOS brewmaster_testing](#steamos-brewmaster_testing)
 - [Notes regarding Ubuntu vs. Debian releases](#notes-regarding-ubuntu-vs-debian-releases)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
