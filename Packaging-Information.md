@@ -40,6 +40,7 @@
 |------------------|------------------|---------------|----------------------------|-------------------|
 |sm-ssc|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
 |dolphin-emu|Vivid|5.0~rc-27-7~9|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin Emulator|
+|ppsspp-qt|Vivid|1.0.1+r45|[Launchpad](https://launchpad.net/~ppsspp/+archive/ubuntu/stable)|PPSSPP Emulator|
 
 # SteamOS brewmaster_testing
 ***
