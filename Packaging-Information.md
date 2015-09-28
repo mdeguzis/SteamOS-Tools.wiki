@@ -23,7 +23,7 @@
 |------------------|------------------|---------------|----------------------------|-------------------|
 |antimicro|Vivid|2.19.2-1|[Launchpad](https://launchpad.net/~ryochan7/+archive/ubuntu/antimicro)|Antimicro|
 |afpfs-ng|Vivid| 0.8.1-5|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|Apple protocol|
-|Kodi|Vivid|15.2 "Isengard"|[GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
+|Kodi|N/A|15.2 "Isengard"|[GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
 |libretro-*|Vivid|multiple|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
@@ -46,7 +46,7 @@
 
 |   package name   |      release     |  version |         link                       | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
-| Kodi | vivid | 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
+| Kodi | N/A | 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
