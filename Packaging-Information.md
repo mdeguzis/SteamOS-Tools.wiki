@@ -51,8 +51,9 @@ Packages last checked for updates: 20150926
 
 |   package name   |      release     |  version |         link                          | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
-| Kodi | N/A | 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
 | chromium-dev | TODO | TODO  | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| Chromium Dev|
+| Kodi | N/A | 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
+| native-client | TODO | TODO  | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| Chromium Dev|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
