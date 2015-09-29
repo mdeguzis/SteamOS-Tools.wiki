@@ -51,13 +51,13 @@ It is highly suggested you use the `add-debian-repos.sh` script in the root of t
 
 brewmaster
 ```
-deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster main
-deb-src http://packages.libregeek.org/SteamOS-Tools/ brewmaster main
+deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster main games
+deb-src http://packages.libregeek.org/SteamOS-Tools/ brewmaster main games
 ```
 
 brewmaster_testing
 ```
-deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster_testing main
+deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster_testing main games
 ```
 
 **Preferences pinning**
