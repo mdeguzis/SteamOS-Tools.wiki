@@ -31,7 +31,7 @@ If you should want to, you could add the public release schedule with the links 
 * [ICAL](https://www.google.com/calendar/ical/5efmctbpkcsq97lgbboia0ud9k%40group.calendar.google.com/public/basic.ics)
 * [HTML](https://www.google.com/calendar/embed?src=5efmctbpkcsq97lgbboia0ud9k%40group.calendar.google.com&ctz=America/New_York)
 
-## Package build origins
+## Hosted packages on Libregeek
 For complete details regarding origin, release, and more, please see the [Packaging Information](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information) wiki page. Otherwise, the "Hosted packages" section below offers a basic view of what's available. This list may not be up to date. If anything appears to be missing, be sure to report it.
 
 ## Manually adding the SteamOS-Tools repository.
@@ -69,29 +69,6 @@ Package: *
 Pin: origin "steamos-tools"
 Pin-Priority:150
 ```
-
-## Hosted packages
-***
-For more detailed information, please see the [Package build origins](#package-build-origins) section above.
-
-**brewmaster**
-
-|   package name   |            Description           | 
-|------------------|----------------------------------|
-|  kodi 15 "Isengard"  |   Kodi Media Center          |
-|  plexhometheater | Plex Home Theater                |
-|  antimicro       | Antimicro remapping software     |
-|  retroarch       | RetroArch client frontend        |
-|  libretro-*      | Libretro cores                   |
-|  lutris          | Lutris open gaming platform      |
-|  stepmania       | DDR-Like arcade game             |
-
-**brewmaster_testing**
-
-|   package name        |            Description           | 
-|-----------------------|----------------------------------|
-|  kodi 16 "Jarvis"     | Kodi Media Center                |
-
 
 ## Outdated packages
 ***
