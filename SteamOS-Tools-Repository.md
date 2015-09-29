@@ -3,10 +3,9 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
   - [About](#about)
-- [Stable vs testing Libregek repositories](#stable-vs-testing-libregek-repositories)
-  - [Package build origins](#package-build-origins)
+- [Libregeek repository structure and release schedule](#libregeek-repository-structure-and-release-schedule)
+  - [Hosted packages on Libregeek](#hosted-packages-on-libregeek)
   - [Manually adding the SteamOS-Tools repository.](#manually-adding-the-steamos-tools-repository)
-  - [Hosted packages](#hosted-packages)
   - [Outdated packages](#outdated-packages)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
