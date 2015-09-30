@@ -39,7 +39,7 @@ It is highly suggested you use the `add-debian-repos.sh` script in the root of t
 
 **Source list location (preferred)**
 ```
-/etc/apt/sources.d/steamos-tools
+/etc/apt/sources.list.d/steamos-tools.list
 ```
 
 **Preferences file location (preferred)**
@@ -67,6 +67,13 @@ pinned by origin
 Package: *
 Pin: origin "steamos-tools"
 Pin-Priority:150
+```
+
+**Import GPG key**
+```
+gpg --keyserver pool.sks-keyservers.net --recv-keys 8106E72834C589A7
+gpg -a --export 8106E72834C589A7 | sudo apt-key add -
+sudo apt-key update
 ```
 
 ## Outdated packages
