@@ -49,6 +49,7 @@ Packages last checked for updates: 20150926
 |------------------|------------------|---------------|----------------------------|-------------------|
 |dolphin-emu|Vivid|5.0~rc-27-7~9|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin Emulator|
 |libretro-*|Vivid|multiple|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
+|pcsx2|Vivid|3:1.3.1~git20150810|[Launchpad](https://launchpad.net/~gregory-hainaut/+archive/ubuntu/pcsx2.official.ppa)|PS2 Emulator|
 |ppsspp-qt|Vivid|1.0.1+r45|[Launchpad](https://launchpad.net/~ppsspp/+archive/ubuntu/stable)|PPSSPP Emulator|
 |retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |RetroArch |
 |sm-ssc|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)<sup>2</sup>|Stepmania|
