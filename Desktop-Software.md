@@ -80,9 +80,6 @@ Installs a some Linux games that you can then add to Steam via the "add non-Stea
 `gaming-tools`         
 Installs some gaming tools, such as jstest, WINE, and more.
 
-`kodi`  
-Installs the media center software, Kodi (currently broken).
-
 `kodi-src`  
 Builds Kodi from source. Please reference the [Kodi wiki page](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi-from-source)
 
@@ -90,7 +87,7 @@ Builds Kodi from source. Please reference the [Kodi wiki page](https://github.co
 Kicks off an automated script to install Plex Home Theater  
 
 `retroarch`  
-Installs Retroarch and available cores using rebuilt packages from the [Libretro/stable](https://launchpad.net/~libretro/+archive/ubuntu/stable) Ubuntu PPA.
+Installs Retroarch and available cores using rebuilt packages from the [Libretro/stable](https://launchpad.net/~libretro/+archive/ubuntu/stable) Ubuntu PPA with post installation configuration attached.
 
 `retroarch-src`  
 Installs prerequisite packages for compiling emulation packages from source and then compiles and builds libretro packages from source (will take some time to install). See the [script header](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/master/scriptmodules/emu-from-source.shinc) for the latest test stats on build time.
