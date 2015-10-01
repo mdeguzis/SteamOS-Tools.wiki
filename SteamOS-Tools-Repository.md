@@ -19,12 +19,13 @@ Packages are sourced from hosted sites, Debian, Ubuntu, and more. If you should 
 # Libregeek repository structure and release schedule
 Currently, the brewmaster Libregeek repository contains a stable (brewmaster), and unstable (brewmaster_testing) dist release. Once some of the packaging efforts stabilize here and a regular schedule of rebuilding / testing is established, the overall flow will be:
 
-1. Review any packaging requests and updated package versions
-2. Package software for brewmaster_testing for a period of 2 weeks
-3. Move brewmaster_testing software to brewmaster (if deemed stable enough).
-4. Evaluation of remaining software or future plans
+**[First week of the month]**  
+Previous month builds / rebuilds from brewmaster_testing (if available) are moved to brewmaster (stable) after
 
-Eventually some kind of monthly check will take place at the start of each month to validate package versions and if they can be updated. This is barring other duties and responsibilities that require more attention. Help is very appreciated here. 
+**[Second week of the month]**  
+Latest versions (if available) of builds/rebuilds pacakged for brewmaster_testing
+
+The goal is to use the 3rd and 4th weeks of the month to handle if a bad package got through, and implement any fixes or revisions. This is barring other duties and responsibilities that require more attention. Help is very appreciated here. 
 
 If you should want to, you could add the public release schedule with the links below.
 * [ICAL](https://www.google.com/calendar/ical/5efmctbpkcsq97lgbboia0ud9k%40group.calendar.google.com/public/basic.ics)
