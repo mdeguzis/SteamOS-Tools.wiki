@@ -70,6 +70,13 @@ From 11.10 up to 15.04:
 * 12.04  precise    wheezy / sid
 * 11.10  oneiric    wheezy / sid
 
+# Known external deb-src URLs and GPG key strings
+
+## Ubuntu packages
+Ubuntu packages are not "PPA's" so example deb-src lines are:
+* deb-src http://archive.ubuntu.com/ubuntu vivid main restricted universe multiverse
+* GPG-key(s): 437D05B5, C0B21F32
+
 # Annotations
 
 1. [GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
