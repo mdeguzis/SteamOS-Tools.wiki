@@ -33,6 +33,7 @@ Packages last checked for updates: 20150926
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
 |platform |Vivid|1.0.10-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
+|python-speedtest-cli|Vivid|0.3.4-1|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb apps)<sup>1</sup> | Libretro cores |
 |tablib |Vivid|1.9.1-2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 
 # SteamOS brewmaster games
@@ -44,7 +45,7 @@ Packages last checked for updates: 20150926
 |libretro-*|Vivid|multiple|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
 |ppsspp-qt|Vivid|1.0.1+r45|[Launchpad](https://launchpad.net/~ppsspp/+archive/ubuntu/stable)|PPSSPP Emulator|
 |retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |RetroArch |
-|sm-ssc|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
+|sm-ssc|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)<sup>1</sup>|Stepmania|
 
 # SteamOS brewmaster_testing
 ***
@@ -68,3 +69,6 @@ From 11.10 up to 15.04:
 * 12.04  precise    wheezy / sid
 * 11.10  oneiric    wheezy / sid
 
+# Annotations
+
+1. [GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
