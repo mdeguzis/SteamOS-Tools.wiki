@@ -37,8 +37,8 @@ Packages last checked for updates: 20150926
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
 |platform |Vivid|1.0.10-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
-|skype|Vivid|4.3.0.37|[deb-src](http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
-|speedtest-cli|Vivid|0.3.4-1|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb apps)<sup>1</sup> | Network speed test |
+|skype|Vivid|4.3.0.37|[deb-src](http://archive.canonical.com/ubuntu/vivid partner)<sup>1</sup>| Skype VOIP software |
+|speedtest-cli|Vivid|0.3.4-1|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb apps)<sup>2</sup> | Network speed test |
 |tablib |Vivid|1.9.1-2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 
 # SteamOS brewmaster games
@@ -83,4 +83,5 @@ Ubuntu packages are not "PPA's" so example deb-src lines are:
 
 # Annotations
 
-1. [GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
+1. While the source code of the main Skype client is available for rebuild, the core package "skype-bin" is not.
+2. [GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
