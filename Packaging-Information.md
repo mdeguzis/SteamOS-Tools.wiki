@@ -37,6 +37,7 @@ Packages last checked for updates: 20150926
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
 |platform |Vivid|1.0.10-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
+|simplescreenrecorder|Vivid|0.3.3-1|[Launchpad](https://launchpad.net/~maarten-baert/+archive/ubuntu/simplescreenrecorder) | Simple Screen Recorder |
 |skype|Vivid|4.3.0.37|[deb-src](http://archive.canonical.com/ubuntu/vivid partner)<sup>1</sup>| Skype VOIP software |
 |speedtest-cli|Vivid|0.3.4-1|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb apps)<sup>2</sup> | Network speed test |
 |tablib |Vivid|1.9.1-2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
