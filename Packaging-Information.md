@@ -32,6 +32,7 @@ Packages last checked for updates: 20150926
 |------------------|------------------|---------------|----------------------------|-------------------|
 |antimicro|Vivid|2.19.2-1|[Launchpad](https://launchpad.net/~ryochan7/+archive/ubuntu/antimicro)|Antimicro|
 |afpfs-ng|Vivid| 0.8.1-5|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|Apple protocol|
+|ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 |Kodi|N/A|15.2 "Isengard"|[GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
