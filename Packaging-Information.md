@@ -10,6 +10,8 @@
 - [Notes regarding Ubuntu vs. Debian releases](#notes-regarding-ubuntu-vs-debian-releases)
 - [Known external deb-src URLs and GPG key strings](#known-external-deb-src-urls-and-gpg-key-strings)
   - [Ubuntu packages](#ubuntu-packages)
+  - [Binary-only packages](#binary-only-packages)
+    - [Spotify](#spotify)
 - [Annotations](#annotations)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
