@@ -42,6 +42,7 @@ Packages last checked for updates: 20150926
 |simplescreenrecorder|Vivid|0.3.3-1|[Launchpad](https://launchpad.net/~maarten-baert/+archive/ubuntu/simplescreenrecorder) | Simple Screen Recorder |
 |skype|Vivid|4.3.0.37|[deb-src](http://archive.canonical.com/ubuntu/vivid partner)<sup>1</sup>| Skype VOIP software |
 |speedtest-cli|Vivid|0.3.4-1|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb apps)<sup>2</sup> | Network speed test |
+|spotify-client|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)<sup>2</sup> | Network speed test |
 |tablib |Vivid|1.9.1-2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 
 # SteamOS brewmaster games
@@ -85,7 +86,12 @@ Ubuntu packages are not "PPA's" so example deb-src lines are:
 * deb-src http://archive.ubuntu.com/ubuntu vivid main restricted universe multiverse
 * GPG-key(s): 437D05B5, C0B21F32
 
+## Spotify
+* deb http://repository.spotify.com/ stable non-free
+* GPG-keys(s): 94558F59
+
 # Annotations
 
 1. While the source code of the main Skype client is available for rebuild, the core package "skype-bin" is not.
 2. [GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
+3. Binary only package, no source code available
