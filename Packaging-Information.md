@@ -86,7 +86,9 @@ Ubuntu packages are not "PPA's" so example deb-src lines are:
 * deb-src http://archive.ubuntu.com/ubuntu vivid main restricted universe multiverse
 * GPG-key(s): 437D05B5, C0B21F32
 
-## Spotify
+## Binary-only packages
+
+### Spotify
 * deb http://repository.spotify.com/ stable non-free
 * GPG-keys(s): 94558F59
 
