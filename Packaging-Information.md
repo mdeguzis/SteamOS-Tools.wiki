@@ -67,6 +67,7 @@ Packages last checked for updates: 20150926
 | chromium-browser| Vivid | 47.0.2516.0 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
 | Kodi | N/A | 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
 | native-client| Vivid|20150828+gitb873d9c|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
+|pcsx2 (pending upload)|N/A|1.3.1+r134814|[git](https://github.com/PCSX2/pcsx2)|PS2 Emulator (git snapshot)|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
