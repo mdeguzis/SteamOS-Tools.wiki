@@ -8,6 +8,7 @@
 - [Script [NAME] doesn't work! Fix it!](#script-name-doesnt-work-fix-it)
 - [Can I take script X for my own?](#can-i-take-script-x-for-my-own)
 - [I can't install PlayOnLinux after adding the extra repositories!](#i-cant-install-playonlinux-after-adding-the-extra-repositories)
+- [I can't install [PACKAGE_NAME] after adding the extra repositories!](#i-cant-install-package_name-after-adding-the-extra-repositories)
 - [Gnome-terminal does not launch on SteamOS Brewmaster!](#gnome-terminal-does-not-launch-on-steamos-brewmaster)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
