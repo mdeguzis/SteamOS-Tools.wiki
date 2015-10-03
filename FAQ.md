@@ -41,6 +41,14 @@ sudo rm -f /usr/share/doc/libselinux1/changelog.Debian.gz
 sudo apt-get install -f
 sudo apt-get install playonlinux
 ```
+# I can't install [PACKAGE_NAME] after adding the extra repositories!
+The same issue that often affects i386 packages needed for applications like PlayOnLinux and PCSX2 require that you remove the changelog files manually for now.
+
+Packages that seem to have this issue:
+* libatttr1:i386
+* libselinux1:i386
+
+The changelog usually lives at `/usr/share/doc/PACKAGE/changelog.Debian.gz`
 
 This issue is documented on the SteamOS bug tracker:
 * [#363](https://github.com/ValveSoftware/SteamOS/issues/363)
