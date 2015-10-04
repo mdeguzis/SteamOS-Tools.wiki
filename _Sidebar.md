@@ -10,10 +10,11 @@
 * [Adding Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
 * [Adding Debian sofware](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Desktop-Software)
 * [Development and Features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features)
+* [FAQ](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/FAQ)
+* [Package repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository)
 * [Report SteamOS-Tools bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/issues)
 * [Report SteamOS bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Reporting-SteamOS-and-Steam-client-bugs)
-* [Package repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository)
-* [FAQ](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/FAQ)
+* [Video Tutorials](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Videos-and-Tutorials)
 * [VMWare](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
 
 ##### Software
