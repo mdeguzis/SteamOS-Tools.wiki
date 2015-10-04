@@ -1,26 +1,4 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-  - [Table of Contents](#table-of-contents)
-- [Development Cycle](#development-cycle)
-- [How it all works](#how-it-all-works)
-  - [The big cheese - desktop-software.sh](#the-big-cheese---desktop-softwaresh)
-- [Functions](#functions)
-- [Repository structure](#repository-structure)
-- [Upcoming Planned Features](#upcoming-planned-features)
-- [Requesting Features](#requesting-features)
-- [Contributing](#contributing)
-  - [Merge conflicts](#merge-conflicts)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-## Table of Contents
-* [Development Cycle](#dev)
-* [How it all works](#how-it-works)
-* [Upcoming Planned Features](#upcoming)
-* [Requesting Features](#requests)
-* [Contributing](#contributing)
 
 <a name="dev"></a>
 ***
