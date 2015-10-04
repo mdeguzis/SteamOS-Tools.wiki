@@ -1,4 +1,4 @@
-### Table of Contents
+## Table of Contents
 * [Development Cycle](#dev)
 * [How it all works](#how-it-works)
 * [Upcoming Planned Features](#upcoming)
@@ -7,7 +7,7 @@
 
 <a name="dev"></a>
 ***
-## Development Cycle
+# Development Cycle
 
 Generally speaking "unstable" release marks are odd numbers, "stable" release marks are well...stable. The master branch is considered the most stable, but beta versions that feel "comfortable" can have these version numbers too. Sometimes, an "rc", aka a "release candidate" may show up, where I feel things are fairly good, but still need some verification.
 
@@ -17,7 +17,7 @@ Generally speaking "unstable" release marks are odd numbers, "stable" release ma
 
 <a name="how-it-works"></a>
 ***
-## How it all works
+# How it all works
 
 This section notes how this repository is setup to give you a better idea of where objects come from, how to improve upon them, and make suggestions, corrections, or report issues.
 
@@ -36,11 +36,11 @@ This file drives all key components for installations. While utilities/ and a fe
 10. [Supplemental scripts](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/testing-b/desktop-software.sh#L801) are hooked into the requested software type, if needed.
 11. Packages are cleaned up for those that are not needed any more.
 
-## Functions
+# Functions
 
 * Function names follow (or try to) the location or purpose they serve. For example, script modules are prefixed with the acronym they follow, such as `rpc_configure_common` that lives with `scriptmodules/retroarch-post-cfgs.shinc`
 
-## Repository structure
+# Repository structure
 
 This section describes what each directory is on a general level.
 
@@ -54,17 +54,20 @@ This section describes what each directory is on a general level.
 * Supplemental - This directory is not used for much, and may be consolidated into the "extra" directory, or vice-versa. Currently only holds some libraries for Widevine support under Chromium.
 * Utilities - Various tools to supplement desktop-software.sh script types or facilitate other duties, such as building packages, test environments, automation scripts, and more. 
 
-## Upcoming Planned Features
+# Upcoming Planned Features
 
 * Setup samba shares for Retroarch ROMs and BIOS/System files from other computers.
 
 <a name="requests"></a>
 ***
-## Requesting Features
+# Requesting Features
 
 Please understand that working in new features takes time. 
 
 <a name="contributing"></a>
 ***
-## Contributing
+# Contributing
 Please take time to read the [Testing checklist](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Testing-Checklist), as well as [this](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project) helpful guide.
+
+## Merge conflicts
+If you are contributing code, and merging upstream commits against your own, a useful practice is to setup a 'mergetool' like kdiff3. For more, please see the [gitguys](http://www.gitguys.com/topics/merging-with-a-gui/) tutorial.
