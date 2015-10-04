@@ -1,4 +1,6 @@
 # SteamOS-Tools tutorials
+* [SteamOS-Tools introductory video](https://youtu.be/h-gdPWjZlb4)
 
 # Software tutorials
+* [OBS (Open Broadcaster Software)](https://youtu.be/u5B5Snks6ac)
 * [Retroarch demonstration video (courtesy of Ryochan7)](https://www.youtube.com/watch?v=4wcIWG-WsXY)
