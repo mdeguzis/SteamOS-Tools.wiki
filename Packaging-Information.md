@@ -65,11 +65,11 @@ Packages last checked for updates: 20150926
 |   package name   |      release     |  version |         link                          | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
 | chromium-browser| Vivid | 47.0.2516.0 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
-|ffmpeg|N/A|PENDING|[git](https://github.com/FFmpeg/FFmpeg)|ffmpeg + libraries (git snapshot)|
+|ffmpeg|N/A|PENDING|[git](https://github.com/FFmpeg/FFmpeg)|ffmpeg + libraries|
 | Kodi | N/A | 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
 | native-client| Vivid|20150828+gitb873d9c|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
-|obs-studio|N/A|20151005+git|[git](https://github.com/jp9000/obs-studio)<sup>4</sup>|obs-studio(git snapshot)|
-|pcsx2-unstable|N/A|1.3.1+r134814|[git](https://github.com/PCSX2/pcsx2)|PCSX2 (git snapshot)|
+|obs-studio|N/A|20151005+git|[git](https://github.com/jp9000/obs-studio)<sup>4</sup>|obs-studio|
+|pcsx2-unstable|N/A|1.3.1+r134814|[git](https://github.com/PCSX2/pcsx2)|PCSX2|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
