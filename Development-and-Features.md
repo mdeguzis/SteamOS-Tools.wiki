@@ -69,6 +69,7 @@ This section describes what each directory is on a general level.
 
 * Test and verify git snapshots of obs-studio and ffmpeg
 * Start conversion of Lauchpad sources for packages to use upstream sources instead
+* A lot of code cleanup for bash code
 
 <a name="requests"></a>
 ***
