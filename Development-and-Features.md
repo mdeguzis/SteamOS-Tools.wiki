@@ -67,7 +67,8 @@ This section describes what each directory is on a general level.
 
 # Upcoming Planned Features
 
-* Setup samba shares for Retroarch ROMs and BIOS/System files from other computers.
+* Test and verify git snapshots of obs-studio and ffmpeg
+* Start conversion of Lauchpad sources for packages to use upstream sources instead
 
 <a name="requests"></a>
 ***
