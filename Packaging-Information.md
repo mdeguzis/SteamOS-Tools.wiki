@@ -67,6 +67,7 @@ Packages last checked for updates: 20150926
 | chromium-browser| Vivid | 47.0.2516.0 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
 | Kodi | N/A | 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
 | native-client| Vivid|20150828+gitb873d9c|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
+|obs-studio|N/A|20151005+git|[git](https://github.com/jp9000/obs-studio)|obs-studio(git snapshot)|
 |pcsx2-unstable|N/A|1.3.1+r134814|[git](https://github.com/PCSX2/pcsx2)|PCSX2 (git snapshot)|
 
 # Notes regarding Ubuntu vs. Debian releases
