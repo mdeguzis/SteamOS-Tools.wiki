@@ -65,7 +65,6 @@ Packages last checked for updates: 20150926
 |   package name   |      release     |  version |         link                          | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
 | chromium-browser| Vivid | 47.0.2516.0 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
-|ffmpeg|N/A|PENDING|[git](https://github.com/FFmpeg/FFmpeg)|ffmpeg + libraries|
 | Kodi | N/A | 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
 | native-client| Vivid|20150828+gitb873d9c|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |obs-studio|N/A|20151005+git|[git](https://github.com/jp9000/obs-studio)<sup>4</sup>|obs-studio|
