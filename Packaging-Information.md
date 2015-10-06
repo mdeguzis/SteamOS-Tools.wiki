@@ -38,7 +38,7 @@ Packages last checked for updates: 20150926
 |Kodi|N/A|15.2 "Isengard"|[GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
-|obs-studio|Vivid|0.12.0-285|[Launchpad](https://launchpad.net/~obsproject/+archive/ubuntu/obs-studio)|Video broadcasting software|
+|obs-studio|N/A|20151005+git|[git](https://github.com/jp9000/obs-studio)|Video broadcasting software|
 |platform |Vivid|1.0.10-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
 |simplescreenrecorder|Vivid|0.3.3-1|[Launchpad](https://launchpad.net/~maarten-baert/+archive/ubuntu/simplescreenrecorder) | Simple Screen Recorder |
