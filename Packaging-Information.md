@@ -42,9 +42,9 @@ Packages last checked for updates: 20150926
 |platform |Vivid|1.0.10-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
 |simplescreenrecorder|Vivid|0.3.3-1|[Launchpad](https://launchpad.net/~maarten-baert/+archive/ubuntu/simplescreenrecorder) | Simple Screen Recorder |
-|skype|Vivid|4.3.0.37|[deb-src](http://archive.canonical.com/ubuntu/vivid partner)<sup>1</sup>| Skype VOIP software |
-|speedtest-cli|Vivid|0.3.4-1|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb apps)<sup>2</sup> | Network speed test |
-|spotify-client|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)<sup>2</sup> | Network speed test |
+|skype<sup>1</sup>|Vivid|4.3.0.37|[deb-src](http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
+|speedtest-cli<sup>2</sup>|Vivid|0.3.4-1|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb apps)| Network speed test |
+|spotify-client<sup>2</sup>|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)| Network speed test |
 |tablib |Vivid|1.9.1-2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 
 # SteamOS brewmaster games
@@ -57,7 +57,7 @@ Packages last checked for updates: 20150926
 |pcsx2|Vivid|3:1.3.1~git20150810|[Launchpad](https://launchpad.net/~gregory-hainaut/+archive/ubuntu/pcsx2.official.ppa)|PS2 Emulator|
 |ppsspp-qt|Vivid|1.0.1+r45|[Launchpad](https://launchpad.net/~ppsspp/+archive/ubuntu/stable)|PPSSPP Emulator|
 |retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |RetroArch |
-|sm-ssc|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)<sup>2</sup>|Stepmania|
+|sm-ssc<sup>2</sup>|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
 
 # SteamOS brewmaster_testing
 ***
@@ -67,7 +67,7 @@ Packages last checked for updates: 20150926
 | chromium-browser| Vivid | 47.0.2516.0 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
 | Kodi | N/A | 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
 | native-client| Vivid|20150828+gitb873d9c|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
-|obs-studio|N/A|20151005+git|[git](https://github.com/jp9000/obs-studio)<sup>4</sup>|obs-studio|
+|obs-studio<sup>4</sup>|N/A|20151005+git|[git](https://github.com/jp9000/obs-studio)|obs-studio|
 |pcsx2-unstable|N/A|1.3.1+r134814|[git](https://github.com/PCSX2/pcsx2)|PCSX2|
 
 # Notes regarding Ubuntu vs. Debian releases
@@ -101,4 +101,4 @@ Ubuntu packages are not "PPA's" so example deb-src lines are:
 1. While the source code of the main Skype client is available for rebuild, the core package "skype-bin" is not.
 2. [GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
 3. Binary only package, no source code available
-4. Requires FFMPEG
+4. Requires FFMPEG to build from source
