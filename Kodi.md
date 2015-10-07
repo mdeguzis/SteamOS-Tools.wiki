@@ -29,7 +29,8 @@ sudo apt-get install kodi
 ## Building from source code:
 
 ```
-./desktop-software.sh install kodi-src [optional argument]
+cd SteamOS-Tools/utilities/build-scripts
+./build-kodi.sh [optional argument]
 ```
 **Available [argument] types:**  
 
