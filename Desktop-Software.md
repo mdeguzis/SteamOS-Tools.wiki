@@ -81,7 +81,7 @@ Installs a some Linux games that you can then add to Steam via the "add non-Stea
 Installs some gaming tools, such as jstest, WINE, and more.
 
 `kodi-src`  
-Builds Kodi from source. Please reference the [Kodi wiki page](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi-from-source)
+Builds Kodi from source. Please reference the [Kodi wiki page](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi)
 
 `plex`      
 Kicks off an automated script to install Plex Home Theater  
