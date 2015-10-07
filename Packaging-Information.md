@@ -32,13 +32,13 @@ Packages last checked for updates: 20150926
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
-|antimicro|source|20151006+git|[git](https://github.com/Ryochan7/antimicro)|Antimicro|
+|antimicro|source|20151006+git|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
 |afpfs-ng|Vivid| 0.8.1-5|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|Apple protocol|
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 |Kodi|source|15.2 "Isengard"|[GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
-|obs-studio|source|20151005+git|[git](https://github.com/jp9000/obs-studio)|Video broadcasting software|
+|obs-studio|source|20151005+git|[GitHub](https://github.com/jp9000/obs-studio)|Video broadcasting software|
 |platform |Vivid|1.0.10-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
 |simplescreenrecorder|Vivid|0.3.3-1|[Launchpad](https://launchpad.net/~maarten-baert/+archive/ubuntu/simplescreenrecorder) | Simple Screen Recorder |
@@ -65,10 +65,10 @@ Packages last checked for updates: 20150926
 |   package name   |      release     |  version |         link                          | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
 | chromium-browser| Vivid | 47.0.2516.0 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
-| Kodi | source| 16.0 "Jarvis" | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
+| Kodi | source| 16.0 "Jarvis" | [GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
 | native-client| Vivid|20150828+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
-|obs-studio<sup>4</sup>|source|20151005+git|[git](https://github.com/jp9000/obs-studio)|obs-studio|
-|pcsx2-unstable|source|1.3.1+r134814|[git](https://github.com/PCSX2/pcsx2)|PCSX2|
+|obs-studio<sup>4</sup>|source|20151005+git|[GitHub](https://github.com/jp9000/obs-studio)|obs-studio|
+|pcsx2-unstable|source|1.3.1+r134814|[GitHub](https://github.com/PCSX2/pcsx2)|PCSX2|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
