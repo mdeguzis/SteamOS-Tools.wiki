@@ -21,7 +21,13 @@ This page will hold detailed information on builds for source code, deb packages
 
 Packages last checked for updates: 20150926
 
-# SteamOS Alchemist
+# SteamOS alchemist
+***
+
+|   package name   |      release     |    version    |           link             | Short description | 
+|------------------|------------------|---------------|----------------------------|-------------------|
+
+# SteamOS alchemist_testing
 ***
 
 |   package name   |      release     |    version    |           link             | Short description | 
