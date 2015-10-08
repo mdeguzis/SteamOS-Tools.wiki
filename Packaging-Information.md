@@ -3,7 +3,8 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
-- [SteamOS Alchemist](#steamos-alchemist)
+- [SteamOS alchemist](#steamos-alchemist)
+- [SteamOS alchemist_testing](#steamos-alchemist_testing)
 - [SteamOS brewmaster main](#steamos-brewmaster-main)
 - [SteamOS brewmaster games](#steamos-brewmaster-games)
 - [SteamOS brewmaster_testing](#steamos-brewmaster_testing)
