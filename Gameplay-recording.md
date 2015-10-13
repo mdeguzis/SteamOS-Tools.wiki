@@ -11,27 +11,34 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Web Apps
-
-**Summary**
+# Summary
 ===
+Allows you to capture gameplay, with audio on SteamOS, under BPM/steamcompmgr
 
-**Pre-requisites**
+# Pre-requisites
 ===
 * Some Linux knowledge
 * Access to desktop mode of SteamOS (Settings > Interface)
 * Password for the `desktop` user set. (Fire up a terminal window and enter `passwd` to gain access to sudo
 
-**To install**
+# To install
 ===
     sudo apt-get install git
     git clone https://github.com/ProfessorKaos64/SteamOS-Tools
     cd SteamOS-Tools
     ./desktop-software.sh install gameplay-recording
 
-**Troubleshooting** 
+# Toiuse
+===
+Note: you must execute this as the 'steam' user. Ensure the password is set (see: `passwd`)for the steam user in order to use the below commands.
+```
+su - steam
+recording-start.sh &
+recording-stop.sh
+```
+# Troubleshooting
 ===
 
-**Summary**
+# Summary
 ===
 
