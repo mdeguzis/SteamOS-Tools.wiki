@@ -31,6 +31,14 @@ Allows you to capture gameplay, with audio on SteamOS, under BPM/steamcompmgr
 # Toiuse
 ===
 Note: you must execute this as the 'steam' user. Ensure the password is set (see: `passwd`)for the steam user in order to use the below commands.
+
+Settings the user passwords (as the desktop user)
+```
+passwd
+sudo passwd steam
+```
+
+To start/stop recording over SSH
 ```
 su - steam
 recording-start.sh &
