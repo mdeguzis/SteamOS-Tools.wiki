@@ -24,10 +24,10 @@ Allows you to capture gameplay, with audio on SteamOS, under BPM/steamcompmgr
 
 # To install
 ```
-    sudo apt-get install git
-    git clone https://github.com/ProfessorKaos64/SteamOS-Tools
-    cd SteamOS-Tools
-    ./desktop-software.sh install gameplay-recording
+sudo apt-get install git
+git clone https://github.com/ProfessorKaos64/SteamOS-Tools
+cd SteamOS-Tools
+./desktop-software.sh install gameplay-recording
 ```
 
 # To use
