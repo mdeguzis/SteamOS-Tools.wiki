@@ -18,6 +18,7 @@
 * [VMWare](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
 
 ##### Software
+* [All software pages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Software-Wiki)
 * [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
 * [Kodi Media Center](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi)
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
