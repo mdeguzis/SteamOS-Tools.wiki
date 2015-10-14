@@ -60,3 +60,6 @@ avconv -i infile.mp4 -c:a copy -c:v copy outfile.avi
 # Summary
 ***
 
+# Links
+* [Ubuntu - Recording using anconv](http://www.tecmint.com/record-ubuntu-desktop-screen-using-avconv/)
+
