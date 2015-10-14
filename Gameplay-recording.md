@@ -15,7 +15,7 @@
 
 # Summary
 ***
-Allows you to capture gameplay, with audio on SteamOS, under BPM/steamcompmgr
+Allows you to capture gameplay using `anconv`, with audio on SteamOS. Works for all video under BPM/steamcompmgr sessions.
 
 # Pre-requisites
 ***
