@@ -44,6 +44,13 @@ su - steam
 recording-start.sh &
 recording-stop.sh
 ```
+
+# Converting video clips
+Converting the video clip to work in other programs can be done using the same application used to record in the script:
+```
+avconv -i infile.mp4 -c:a copy -c:v copy outfile.avi
+```
+
 # Troubleshooting
 ===
 
