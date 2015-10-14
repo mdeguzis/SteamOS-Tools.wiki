@@ -18,20 +18,7 @@
 * [VMWare](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
 
 ##### Software
-* [All software pages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Software-Wiki)
-* [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
-* [Kodi Media Center](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi)
-* [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
-* [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
-
-#### Utilities
-* [Test Environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
-* [On-screen FPS stats](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Viewing-FPS-Stats)
-* [Pairing PS3 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS3-controllers)
-* [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
-* [SteamOS Mega Downloader](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Mega-Downloader)
-* [SteamOS stats tool](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-stats-tool)
-* [Transferring ROMs to SteamOS](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Transferring-ROMs-to-SteamOS)
+* [Software Wiki](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Software-Wiki)
 
 #### External Links
 * [LibreGeek](http://libregeek.org)
