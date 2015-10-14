@@ -9,6 +9,7 @@
 - [Converting video clips](#converting-video-clips)
 - [Troubleshooting](#troubleshooting)
 - [Summary](#summary-1)
+- [Links](#links)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
