@@ -3,17 +3,11 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Summary](#summary)
-- [# Summary](##-summary)
-- [# Pre-requisites](##-pre-requisites)
 - [Pre-requisites](#pre-requisites)
 - [To install](#to-install)
-- [# To install](##-to-install)
-- [Toiuse](#toiuse)
-- [# Toiuse](##-toiuse)
+- [To use](#to-use)
 - [Converting video clips](#converting-video-clips)
 - [Troubleshooting](#troubleshooting)
-- [# Troubleshooting](##-troubleshooting)
-- [# Summary](##-summary-1)
 - [Summary](#summary-1)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
