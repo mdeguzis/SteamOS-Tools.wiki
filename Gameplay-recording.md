@@ -44,7 +44,7 @@ sudo passwd steam
 To start recording over SSH
 ```
 su - steam
-recording-start.sh &
+steamos-record.sh
 ```
 
 To stop the recording:
@@ -52,9 +52,10 @@ To stop the recording:
 CTRL+C
 ```
 
+You will be asked for the desired FPS (30 is default), and name ("recording" is default)
 The file in `/home/steam/Videos` produced will read (# being the number of the same recording)
 
-"recording#__YYYYMMDD.avi"
+"NAME-#_YYYYMMDD.avi"
 
 # Converting video clips
 ***
