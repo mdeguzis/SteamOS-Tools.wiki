@@ -31,6 +31,10 @@ cd SteamOS-Tools
 ./desktop-software.sh install gameplay-recording
 ```
 
+The file in `/home/steam/Videos` produced will read (# being the number of the same recording)
+
+"recording#__YYYYMMDD.avi"
+
 # To use
 ***
 Note: you must execute this as the 'steam' user. Ensure the password is set (see: `passwd`)for the steam user in order to use the below commands.
@@ -41,11 +45,15 @@ passwd
 sudo passwd steam
 ```
 
-To start/stop recording over SSH
+To start recording over SSH
 ```
 su - steam
 recording-start.sh &
-recording-stop.sh
+```
+
+To stop the recording:
+```
+CTRL+C
 ```
 
 # Converting video clips
