@@ -15,6 +15,11 @@ Below is a listing of pages in the wiki which correspond with how to install, us
 * [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
 * [Samba Shares](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Connecting-to-Samba-shares)
 
+## Miscellaneous
+* [Using testing environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
+* [Videos and tutorials](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Videos-and-Tutorials)
+* [VMware setup notes](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
+
 ## Utilities
 
 * [Test Environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
