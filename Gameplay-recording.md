@@ -31,10 +31,6 @@ cd SteamOS-Tools
 ./desktop-software.sh install gameplay-recording
 ```
 
-The file in `/home/steam/Videos` produced will read (# being the number of the same recording)
-
-"recording#__YYYYMMDD.avi"
-
 # To use
 ***
 Note: you must execute this as the 'steam' user. Ensure the password is set (see: `passwd`)for the steam user in order to use the below commands.
@@ -55,6 +51,10 @@ To stop the recording:
 ```
 CTRL+C
 ```
+
+The file in `/home/steam/Videos` produced will read (# being the number of the same recording)
+
+"recording#__YYYYMMDD.avi"
 
 # Converting video clips
 ***
