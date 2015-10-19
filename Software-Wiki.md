@@ -5,6 +5,7 @@ Below is a listing of pages in the wiki which correspond with how to install, us
 
 ## Main
 * [Adding Debian software](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
+* [List of packages hosted on LibreGeek](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information)
 
 ## Games / Gaming
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
