@@ -67,9 +67,9 @@ This section describes what each directory is on a general level.
 
 # Upcoming Planned Features
 
-* Test and verify git snapshots of obs-studio and ffmpeg
 * Start conversion of Lauchpad sources for packages to use upstream sources instead
 * A lot of code cleanup for bash code
+* Display rate tool for Steam session (steamcompmgr)? Possibly some sort of `xrandr --output DVI-I-1 --mode 1920x1080 --rate 144` script.
 
 <a name="requests"></a>
 ***
