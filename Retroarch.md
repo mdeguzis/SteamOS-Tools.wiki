@@ -27,6 +27,9 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+# Warning
+Please ensure you have the Debian repositories added. You can reference the main README.md file for complete details.
+
 #Usage
 ***
 
