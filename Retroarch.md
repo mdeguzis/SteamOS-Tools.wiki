@@ -38,11 +38,9 @@ Please ensure you have the Debian repositories added. You can reference the main
 ./desktop-software.sh install retroarch
 ```
 
-This will install retraroch, all the libretro cores, and samba for public shares access. If you do not want to install all cores, you can skip the routine above and install them separately. Because there are some post configurations
+This will install retraroch, all the libretro cores, and samba for public shares access. If you do not want to install all cores, you can skip the routine above and install them separately. Because there are some post configurations. Instead of [CORENAME], you can use an asterisk ("*") to install all cores.
 
-From the main github directory root:
 ```
-./add-debian-repos.sh
 sudo apt-get install retroarch
 sudo apt-get install libretro-[CORENAME]
 ```
