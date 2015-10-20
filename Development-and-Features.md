@@ -70,6 +70,7 @@ This section describes what each directory is on a general level.
 * Start conversion of Lauchpad sources for packages to use upstream sources instead
 * A lot of code cleanup for bash code
 * Display rate tool for Steam session (steamcompmgr)? Possibly some sort of `xrandr --output DVI-I-1 --mode 1920x1080 --rate 144` script.
+* Add method to map Steam Controller to common keyboard/web functions in Desktop Mode.
 
 <a name="requests"></a>
 ***
