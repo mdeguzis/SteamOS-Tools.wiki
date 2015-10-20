@@ -19,24 +19,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Web Apps
-
-### Table of Contents
-* [Summary](#summary)
-* [Controls](#controls)
-  * [Gamepad](#gamepad)
-  * [Keyboard](#keyboard)
-* [Custom Shortcuts](#customshortcuts)
-* [Extensions that provide controller support](#exts)
-* [Pre-requisites](#pre-reqs)
-* [Installation](#install)
-* [The Process](#process)
-* [Adding launchers to SteamOS](#launchers)
-* [Artwork](#artwork)
-* [Thanks](#thanks)
-* [Troubleshooting](#troubleshooting)
-  * [Issue 1: Window sizing](#issue1)
-
 # Notice!
 As of 20151020, in the latest Steam Client beta, and SteamOS beta itself, Netflix and other DRM-protected content (e.g. Amazon video) now work in the native SteamOS browser! You can reference this [short video](https://www.youtube.com/upload) I put together.
 
