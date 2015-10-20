@@ -37,6 +37,11 @@
 * [Troubleshooting](#troubleshooting)
   * [Issue 1: Window sizing](#issue1)
 
+# Notice!
+As of 20151020, in the latest Steam Client beta, and SteamOS beta itself, Netflix and other DRM-protected content (e.g. Amazon video) now work in the native SteamOS browser! You can reference this [short video](https://www.youtube.com/upload) I put together.
+
+Hereafter, "Web Apps," will no longer be worked, on, but will stay for some time for anyone else that wishes to use it (if it still works with the current Chrome version).
+
 <a name="summary"></a>
 #Summary
 
