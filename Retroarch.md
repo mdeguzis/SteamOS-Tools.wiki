@@ -82,6 +82,7 @@ After running the `retroarch-src` or `retroarch` install type, currently you mus
 
 ***Please note:***    
 The `/home/steam/ROMs` directory is a symlink of the source directory, `/home/desktop/ROMs`
+If you **did not** use the `desktop-software.sh` installation method, this symlink will not exist.
 
 # Source build information
 ***
@@ -113,22 +114,6 @@ This video comes courtesy of Ryochan7, Thanks!
 * RAM: 16 GB DDR3
 * HDD: Intel SSD
 * GPU: Nvidia GTX 550 Ti
-
-##Latest Testing Results
-
-**Host: SteamOS-Test**  
-Date: 20150429  
-Runtime: 86.25 minutes  
-Pass: 48, Fail: 1  
-Cores failed: gw  
-Already fetched: [no]  
-
-**Host: SteamOS**  
-Date: 20150429    
-Runtime:   
-Pass:   
-Cores failed:  
-Already fetched:    
 
 #General
 ***
