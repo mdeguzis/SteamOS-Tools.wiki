@@ -19,6 +19,7 @@
 
 ##### Software
 * [Software Wiki](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Software-Wiki)
+* [Full list of hosted software](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information)
 
 #### External Links
 * [LibreGeek](http://libregeek.org)
