@@ -76,6 +76,7 @@ Packages last checked for updates: 20150926
 | native-client| Vivid|20150828+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |obs-studio<sup>4</sup>|source|20151005+git|[GitHub](https://github.com/jp9000/obs-studio)|obs-studio|
 |pcsx2-unstable|source|1.3.1+r134814|[GitHub](https://github.com/PCSX2/pcsx2)|PCSX2|
+|qt-everywhere-oss|source|5.6-alpha|[GitHub](http://doc.qt.io/qt-5/build-sources.html)|QT (used for PlexMediaPlayer)|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
