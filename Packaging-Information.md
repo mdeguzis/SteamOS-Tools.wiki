@@ -45,6 +45,8 @@ Packages last checked for updates: 20150926
 |Kodi|source|15.1~git20151007|[GitHub](https://github.com/xbmc/xbmc)| Kodi 15.1 "Isengard"|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
+|mpv|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|CLI Media Player|
+|mpv-build-deps|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|Build deps for mpv|
 |obs-studio|source|20151005+git|[GitHub](https://github.com/jp9000/obs-studio)|Video broadcasting software|
 |platform |Vivid|1.0.10-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
@@ -76,7 +78,6 @@ Packages last checked for updates: 20150926
 | native-client| Vivid|20150828+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |obs-studio<sup>4</sup>|source|20151005+git|[GitHub](https://github.com/jp9000/obs-studio)|obs-studio|
 |pcsx2-unstable|source|1.3.1+r134814|[GitHub](https://github.com/PCSX2/pcsx2)|PCSX2|
-|qt-everywhere-oss|source|5.6-alpha|[GitHub](http://doc.qt.io/qt-5/build-sources.html)|QT (used for PlexMediaPlayer)|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
