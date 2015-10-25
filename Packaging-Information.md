@@ -75,6 +75,7 @@ Packages last checked for updates: 20150926
 |   package name   |      release     |  version |         link                          | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
 | chromium-browser| Vivid | 47.0.2516.0 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
+| cmake | source| 20151025+git | [git](https://cmake.org/cmake.git)| cmake (mainly for PlexMediaPlayer build)|
 | Kodi | source| 16.0 "Jarvis" | [GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
 | native-client| Vivid|20150828+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |obs-studio<sup>4</sup>|source|20151005+git|[GitHub](https://github.com/jp9000/obs-studio)|obs-studio|
