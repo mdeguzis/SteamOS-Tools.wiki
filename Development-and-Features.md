@@ -25,6 +25,8 @@ Generally speaking "unstable" release marks are odd numbers, "stable" release ma
 **Version notation:**    
 [0.0.0], denoting [milestone.subrelease.fixes]
 
+# Libregeek Repository cycle
+Please see the [SteamOS Tools Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository) wiki page.
 
 <a name="how-it-works"></a>
 ***
