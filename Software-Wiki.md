@@ -13,7 +13,7 @@ Below is a listing of pages in the wiki which correspond with how to install, us
 ## Media
 * [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
 * [Kodi Media Center](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi)
-* [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
+* [Web Apps (decommissioned)](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
 * [Samba Shares](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Connecting-to-Samba-shares)
 
 ## Miscellaneous
