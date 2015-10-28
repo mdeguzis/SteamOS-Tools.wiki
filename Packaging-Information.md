@@ -42,7 +42,7 @@ Packages last checked for updates: 20150926
 |antimicro|source|20151006+git|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
 |afpfs-ng|Vivid| 0.8.1-5|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|Apple protocol|
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
-|Kodi|source|15.1~git20151007|[GitHub](https://github.com/xbmc/xbmc)| Kodi 15.1 "Isengard"|
+|Kodi|source|15.1|[GitHub](https://github.com/xbmc/xbmc)| Kodi 15.1 "Isengard"|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
 |mpv|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|CLI Media Player|
