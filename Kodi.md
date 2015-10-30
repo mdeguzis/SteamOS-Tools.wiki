@@ -48,4 +48,8 @@ You do not need to specify [extra_opts] or [#cores].
 # Troubleshooting
 
 ## Netflixbmc will not launch movies?
+
+Note: The SteamOS beta channel as recently (as of about 20151021) added the ability to watch many protected/DRM content in the native BPM browser. I am unsure how to work this into Kodi, or if I even could.
+
+Prior info:  
 You will need Chrome installed. This still seems a bit buggy, and movies will not seem to launch. This is being looked into. More than likely, the Chrome window is not being presented front and center, a previous issue with the "Web apps" this repository also offers.
