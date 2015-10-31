@@ -67,7 +67,7 @@ Packages last checked for updates: 20150926
 |libretro-*|Vivid|multiple|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
 |pcsx2|Vivid|3:1.3.1~git20150810|[Launchpad](https://launchpad.net/~gregory-hainaut/+archive/ubuntu/pcsx2.official.ppa)|PS2 Emulator|
 |ppsspp-qt|Vivid|1.0.1+r45|[Launchpad](https://launchpad.net/~ppsspp/+archive/ubuntu/stable)|PPSSPP Emulator|
-|retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |RetroArch |
+|retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) |RetroArch |
 |sm-ssc<sup>2</sup>|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
 
 # SteamOS brewmaster_testing
