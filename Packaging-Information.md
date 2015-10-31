@@ -52,7 +52,7 @@ Packages last checked for updates: 20150926
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
 |simplescreenrecorder|Vivid|0.3.3-1|[Launchpad](https://launchpad.net/~maarten-baert/+archive/ubuntu/simplescreenrecorder) | Simple Screen Recorder |
-|skype<sup>1</sup>|Vivid|4.3.0.37|[deb-src](http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
+|skype<sup>1</sup>|Vivid|4.3.0.37|[deb-src](deb-src http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
 |python-speedtest-cli|source|20151006+git|[git](https://github.com/sivel/speedtest-cli)| Network speed test |
 |spotify-client<sup>2</sup>|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)| Network speed test |
 |tablib |Vivid|1.9.1-2.2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
@@ -62,7 +62,8 @@ Packages last checked for updates: 20150926
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
-|dolphin-emu|Vivid|5.0~rc-27-7~9|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin Emulator|
+|dolphin-emu|Vivid|5.0~rc-34-9~13|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin Emulator (stable)|
+|dolphin-emu-master|Vivid|4.0+git+r70~10|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin (daily build)|
 |emulationstation|source|20151025+git|[git](https://github.com/Aloshi/EmulationStation)|Emulator front-end|
 |libretro-*|Vivid|multiple|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
 |pcsx2|Vivid|3:1.3.1~git20150810|[Launchpad](https://launchpad.net/~gregory-hainaut/+archive/ubuntu/pcsx2.official.ppa)|PS2 Emulator|
