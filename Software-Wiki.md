@@ -14,7 +14,9 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Summary
-Below is a listing of pages in the wiki which correspond with how to install, use, and otherwise find out information on, items for SteamOS-Tools. Please use the "Pages" drop down for all wiki articles. This list does not include utilities and misc. items.
+Below is a listing of pages in the wiki which correspond with how to install, use, and otherwise find out information on, items for SteamOS-Tools. 
+
+Please use the "Pages" drop down for all wiki articles. This list does not include miscellaneous items or a complete list of games packages at this time..
 
 # Upgrading
 Upgrading packages is quite simple. When a new release is put into a given channel (e.g. brewmaster), perform the following from a Terminal window:
