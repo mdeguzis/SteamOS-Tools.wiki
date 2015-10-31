@@ -1,6 +1,14 @@
 # Summary
 Below is a listing of pages in the wiki which correspond with how to install, use, and otherwise find out information on, items for SteamOS-Tools. Please use the "Pages" drop down for all wiki articles. This list does not include utilities and misc. items.
 
+# Upgrading
+Upgrading packages is quite simple. When a new release is put into a given channel (e.g. brewmaster), perform the following from a Terminal window:
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+__Please__ pay special attention to any package upgrades that seem out of the ordinary. If one of them is from Libregeek, please submit an issues ticket if you believe it to be suspect.
+
 # Software wiki pages
 
 ## Main
