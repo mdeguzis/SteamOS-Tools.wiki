@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Summary](#summary)
+- [Upgrading](#upgrading)
+- [Software wiki pages](#software-wiki-pages)
+  - [Main](#main)
+  - [Games / Gaming](#games--gaming)
+  - [Media](#media)
+  - [Miscellaneous](#miscellaneous)
+  - [Utilities](#utilities)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Summary
 Below is a listing of pages in the wiki which correspond with how to install, use, and otherwise find out information on, items for SteamOS-Tools. Please use the "Pages" drop down for all wiki articles. This list does not include utilities and misc. items.
 
