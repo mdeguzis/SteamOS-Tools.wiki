@@ -47,7 +47,7 @@ Packages last checked for updates: 20150926
 |libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
 |mpv|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|CLI Media Player|
 |mpv-build-deps|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|Build deps for mpv|
-|obs-studio|source|20151005+git|[GitHub](https://github.com/jp9000/obs-studio)|Video broadcasting software|
+|obs-studio|source|20151031+git|[GitHub](https://github.com/jp9000/obs-studio)|Video broadcasting software|
 |platform |Vivid|1.0.10-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
