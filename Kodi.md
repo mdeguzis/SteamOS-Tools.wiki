@@ -45,6 +45,11 @@ You do not need to specify [extra_opts] or [#cores].
 # Tips and tricks
 * [Adding virtual sources to Kodi](http://www.instructables.com/id/Cutting-Cable-With-a-Streaming-Media-Box-XBMCKodi/step8/Add-an-External-File-Source-for-3rd-Party-Addons/)
 
+# Controls and Navigation
+
+* [Gamepad controls](http://kodi.wiki/view/Xbox_360_Wireless_Controller)
+* [Keyboard controls](http://kodi.wiki/view/Keyboard_controls)
+
 # Troubleshooting
 
 ## Netflixbmc will not launch movies?
