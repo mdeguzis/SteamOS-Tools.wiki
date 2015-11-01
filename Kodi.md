@@ -9,6 +9,9 @@
   - [Building from source code:](#building-from-source-code)
 - [Extra software and addons](#extra-software-and-addons)
 - [Tips and tricks](#tips-and-tricks)
+- [Controls and Navigation](#controls-and-navigation)
+- [Troubleshooting](#troubleshooting)
+  - [Netflixbmc will not launch movies?](#netflixbmc-will-not-launch-movies)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 #About
