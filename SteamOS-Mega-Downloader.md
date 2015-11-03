@@ -23,7 +23,6 @@ ISO images can also be chosen to be burned to an available optical drive.
 * Stephensons Rocket (Brewmaster repsin)
 * VaporOS (Alchemist, Legacy ISO)
 * VaporOS (Alchemist, Stephenson's Rocket Mod)
-* VaporOS (Brewmaster, Stephenson's Rocket Mod)
 
 ### Usage
 
