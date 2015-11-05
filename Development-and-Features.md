@@ -91,7 +91,7 @@ Please understand that working in new features takes time.
 Please take time to read the [Testing checklist](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Testing-Checklist), as well as [this](https://git-scm.com/book/en/v2/Distributed-Git-Contributing-to-a-Project) helpful guide.
 
 # Backporting packages
-[Here](https://wiki.debian.org/SimpleBackportCreation) is an example of the package mame, from which we want to install a newer release available in sid/experimental. If the package you're looking for not available in Sid, but in a Ubuntu PPA, you can have a look at [CreatePackageFromPPA](https://wiki.debian.org/CreatePackageFromPPA).
+Backporting a newer Debian package is not out of the questin. [Here](https://wiki.debian.org/SimpleBackportCreation) is an example for mame, detailed in the Debain wiki. release available in sid/experimental. If the package you're looking for not available in Sid, but in a Ubuntu PPA, you can have a look at [CreatePackageFromPPA](https://wiki.debian.org/CreatePackageFromPPA).
 
 There are also available [build scripts](https://github.com/ProfessorKaos64/SteamOS-Tools/tree/brewmaster/utilities/build-scripts) for building from src, PPA, or by using  a template.
 
