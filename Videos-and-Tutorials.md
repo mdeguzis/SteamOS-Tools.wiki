@@ -4,3 +4,4 @@
 # Software tutorials
 * [OBS (Open Broadcaster Software)](https://youtu.be/u5B5Snks6ac)
 * [Retroarch demonstration video (courtesy of Ryochan7)](https://www.youtube.com/watch?v=4wcIWG-WsXY)
+* [Pairing PS4 / Dualshock 4 controllers](https://www.youtube.com/watch?v=LKBiznMLFj4)
