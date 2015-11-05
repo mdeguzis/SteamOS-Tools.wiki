@@ -14,8 +14,7 @@ This script installs the necessary packages for pairing Sony Dualshcok 3 PS3 Con
 and subsequently attempts to pair them.
  
 ### Prerequisites
-You will need to properly have added the Debian sources to your system, and properly pinned them for priority
-underneath the SteamOS Alchemist repository. You can use the `add-debian-repos.sh` script in the main
+You will need to properly have added the Debian sources to your system. You can use the `add-debian-repos.sh` script in the main
 SteamOS-Tools repository to add this automatically. You will need a support bluetooth receiver, a generic listing
 of which can be found [here](http://elinux.org/RPi_USB_Bluetooth_adapters). You will also need a USB A-Male to Mini-B 
 cable for your PS3 controller to pair it to the bluetooth receiver ([example](http://amzn.com/B00NH11N5A)).
