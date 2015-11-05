@@ -26,6 +26,9 @@ sudo apt-get upgrade
 ```
 __Please__ pay special attention to any package upgrades that seem out of the ordinary. If one of them is from Libregeek, please submit an issues ticket if you believe it to be suspect.
 
+# Artwork for sofotware
+Steam banners / Artwork exists in the appropriate folder [here](https://github.com/ProfessorKaos64/SteamOS-Tools/tree/brewmaster/artwork). If you request the Artwork be removed or altered, due to copyright/trademark, I will gladly honor requests. Artwork is typically made in GIMP, scaled, or modified with images. I try my best to use Create Commons work or those marked for non-commercial reuse. Given the existance of [/r/steamgrid](http://reddit.com/r/steamgrid), I did not see an issue with trying to help users of this repository out. I will gladly mark works appropriately in the AUTHORS file.
+
 # Software wiki pages
 
 ## Main
