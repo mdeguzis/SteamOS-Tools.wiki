@@ -93,7 +93,13 @@ Please take time to read the [Testing checklist](https://github.com/ProfessorKao
 # Backporting packages
 Backporting a newer Debian package is not out of the questin. [Here](https://wiki.debian.org/SimpleBackportCreation) is an example for mame, detailed in the Debain wiki. release available in sid/experimental. If the package you're looking for not available in Sid, but in a Ubuntu PPA, you can have a look at [CreatePackageFromPPA](https://wiki.debian.org/CreatePackageFromPPA).
 
-There are also available [build scripts](https://github.com/ProfessorKaos64/SteamOS-Tools/tree/brewmaster/utilities/build-scripts) for building from src, PPA, or by using  a template.
+See "Creating Packages" for more information.
+
+# Creating packages
+There are available [build scripts](https://github.com/ProfessorKaos64/SteamOS-Tools/tree/brewmaster/utilities/build-scripts) for building from src, PPA, or by using  a template.
+* [Templates](https://github.com/ProfessorKaos64/SteamOS-Tools/tree/brewmaster/utilities/build-scripts/templates)
+* build-deb-from-ppa.sh
+* build-deb-from-src.sh
 
 ## Merge conflicts
 If you are contributing code, and merging upstream commits against your own, a useful practice is to setup a 'mergetool' like kdiff3. For more, please see the [gitguys](http://www.gitguys.com/topics/merging-with-a-gui/) tutorial.
