@@ -14,7 +14,7 @@
 * [Package repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository)
 * [Report SteamOS-Tools bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/issues)
 * [Report SteamOS bugs](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Reporting-SteamOS-and-Steam-client-bugs)
-* [Video Tutorials](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Videos-and-Tutorials)
+* [Video Tutorials and Demos](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Videos-and-Tutorials)
 * [VMWare](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
 
 ##### Software
