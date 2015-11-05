@@ -51,6 +51,7 @@ __Please__ pay special attention to any package upgrades that seem out of the or
 * [Test Environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
 * [On-screen FPS stats](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Viewing-FPS-Stats)
 * [Pairing PS3 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS3-controllers)
+* [Pairing PS4 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS4-controllers)
 * [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
 * [SteamOS Mega Downloader](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Mega-Downloader)
 * [SteamOS stats tool](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-stats-tool)
