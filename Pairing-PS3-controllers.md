@@ -30,7 +30,7 @@ Install and run the script using the following command:
 Alternatively, and ideally, clone the repo for easy updates
 ```
 git clone https://github.com/ProfessorKaos64/SteamOS-Tools
-cd SteamOS-Tools
+cd SteamOS-Tools/utilties
 ./pair-ps3-bluetooth.sh
 ```
 
