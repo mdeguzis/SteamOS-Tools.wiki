@@ -12,7 +12,7 @@ LB+RB+X on the Xbox 360 gamepad will then toggle FPS stats.
 
 ## Manually run `steamos-displayfps.sh` over SSH
 
-This method involves code from the script `steamos-displayfps.sh`, dumped into `/usr/bin`. While you could manually run this script as the steam user, doing so requires first installing the package specified in the first section above, then manually specifying the script with `sudo runuser -l steam -c  '/usr/bin/steamos-displayfps.sh'`. 
+This method involves code from the script `steamos-displayfps.sh`, dumped into `/usr/bin`. While you could manually run this script as the steam user, doing so requires first installing the package specified in the first section above.
 
 To do so, enable the Linux desktop, by going to Settings > Interface > Enabled Access to the Linux desktop. Once there, open a Terminal window by clicking the top left "Activities" word, and typing "Terminal." 
 
@@ -29,6 +29,12 @@ sudo apt-get install openssh-server
 From another computer, run:
 ```
 ssh desktop@steamos
+```
+
+Install the VaporOS bindings package
+
+```
+./desktop-software install xb360-bindings
 ```
 
 Then, toggle FPS stats
