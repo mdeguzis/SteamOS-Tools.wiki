@@ -81,7 +81,7 @@ sudo pkill steam
 ```
 
 # WHY is this controller shaped so funny and feels odd to hold? The buttons suck! I don't like it!
-I made a [video](https://www.youtube.com/watch?v=yrF3vgTzO6k) detailing some of the common complaints and what I feel about them. Keep in mind this is merely my opinion from usages since the Steam Controller was released to preorder purchasers.
+I made a [video](https://www.youtube.com/watch?v=yrF3vgTzO6k) detailing some of the common complaints and what I feel about them. Keep in mind this is merely my opinion from usage, since the Steam Controller was released to preorder purchasers.
 
 Additionally, a comment on that video by [8BitCerberus](https://www.youtube.com/user/8BitCerberus) sums things up well:
 
