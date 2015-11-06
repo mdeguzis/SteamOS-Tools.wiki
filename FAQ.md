@@ -14,6 +14,10 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+# What SteamOS is and What it is not
+
+Please reference this [Reddit post](https://www.reddit.com/r/pcmasterrace/comments/2yfx1l/psa_what_steamos_is_and_is_not/). It contains some well written points about SteamOS.
+
 # How do I mount a Samba share to SteamOS?
 Mounting a samba share is immensely useful for adding files such as your music collection on another machine. For more details, please reference the [Connecting to Samba shares](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Connecting-to-Samba-shares) wiki entry.
 
