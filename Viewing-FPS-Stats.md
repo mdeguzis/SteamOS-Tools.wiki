@@ -1,16 +1,11 @@
 # Viewing FPS stats on SteamOS
 Viewing FPS stats on SteamOS is not straightforward at the moment. This is also true for Big Picture Mode users. You may have tried enabling FPS stats in the desktop client in the ordinary Steam for Linux client, only to find that doesn't show up in BPM. You have some options with the custom compositor in SteamOS. One of the following below _should_ work for you.
 
-## VaporOS Xbox 360 binds via an Xbox 360 gamepad (SteamOS Alchemist only!)
+## Using your Xbox 360 gamepad
 
-You can display FPS stats very easily, on screen, with your gamepad. Normally a part of VaprOS, or VaporOS-mod, this package can be installed from SteamOS-Tools by running:
-```
-./desktop-software install xb360-bindings
-```
+Previously, FPS stats could be toggled via an Xbox 360 gamepad. However, due to major changes with SteamOS Brewmaster, the previous udev rules in SteamOS Alchemist no longer work. The developer of VaporOS is currently looking into solutions for Brewmaster
 
-LB+RB+X on the Xbox 360 gamepad will then toggle FPS stats.
-
-## Manually run `steamos-displayfps.sh` over SSH
+## Manually running `steamos-displayfps.sh` over SSH
 
 This method involves code from the script `steamos-displayfps.sh`, dumped into `/usr/bin`. While you could manually run this script as the steam user, doing so requires first installing the package specified in the first section above.
 
