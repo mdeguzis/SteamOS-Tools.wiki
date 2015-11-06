@@ -7,9 +7,7 @@ Previously, FPS stats could be toggled via an Xbox 360 gamepad. However, due to 
 
 ## Manually running `steamos-displayfps.sh` over SSH
 
-This method involves code from the script `steamos-displayfps.sh`, dumped into `/usr/bin`. While you could manually run this script as the steam user, doing so requires first installing the package specified in the first section above.
-
-To do so, enable the Linux desktop, by going to Settings > Interface > Enabled Access to the Linux desktop. Once there, open a Terminal window by clicking the top left "Activities" word, and typing "Terminal." 
+This method involves code from the script `steamos-displayfps.sh`, dumped into `/usr/bin`. You will first have to enable access to the Linux desktop by going to Settings > Interface > Enable Access to the Linux desktop. Once there, open a Terminal window by clicking the top left "Activities" word, and typing "Terminal." 
 
 Set the user password
 ```
