@@ -16,7 +16,7 @@
 
 # Please take note! Getting SteamOS help
 
-For all SteamOS-specific help, How-To's, and more, please see the [SteamOS Wiki](https://github.com/ValveSoftware/SteamOS/wiki)
+For all typical (non-SteamOS tools focused) SteamOS-specific help, How-To's, and more, please see the [SteamOS Wiki](https://github.com/ValveSoftware/SteamOS/wiki)
 
 # What SteamOS is and What it is not
 
