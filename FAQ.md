@@ -14,6 +14,10 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+# Please take note! Getting SteamOS help
+
+For all SteamOS-specific help, How-To's, and more, please see the [SteamOS Wiki](https://github.com/ValveSoftware/SteamOS/wiki)
+
 # What SteamOS is and What it is not
 
 Please reference this [Reddit post](https://www.reddit.com/r/pcmasterrace/comments/2yfx1l/psa_what_steamos_is_and_is_not/). It contains some well written points about SteamOS.
