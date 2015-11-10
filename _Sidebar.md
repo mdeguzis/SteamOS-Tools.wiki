@@ -17,7 +17,11 @@
 * [Video Tutorials and Demos](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Videos-and-Tutorials)
 * [VMWare](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
 
-##### Software
+#### Hardware
+* [SteamOS Hardware Wiki](https://github.com/ValveSoftware/SteamOS/wiki/Hardware-Wiki)
+* [Capture devices](https://github.com/ValveSoftware/SteamOS/wiki/Capture-devices)
+
+#### Software
 * [Software Wiki](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Software-Wiki)
 * [Full list of hosted software](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information)
 
