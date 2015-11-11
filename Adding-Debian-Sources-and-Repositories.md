@@ -9,8 +9,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# add-debian-repos-readme.md
-
 # About
 This script automatically adds or removes the Debian and Libreek repositories from SteamOS. Existing source and preferences files are backed up each time the script is ran. Omitting `--enable-testing` will revert you back to the stable Libregeek repository sources.
  
