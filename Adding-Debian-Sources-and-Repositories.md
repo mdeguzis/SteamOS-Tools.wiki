@@ -2,19 +2,19 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [add-debian-repos-readme.md](#add-debian-repos-readmemd)
-    - [About](#about)
-    - [Usage](#usage)
-    - [packages.libregeek.org](#packageslibregeekorg)
+
+- [About](#about)
+- [Usage](#usage)
+- [packages.libregeek.org](#packageslibregeekorg)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # add-debian-repos-readme.md
 
-### About
+# About
 This script automatically adds or removes the Debian and Libreek repositories from SteamOS. Existing source and preferences files are backed up each time the script is ran. Omitting `--enable-testing` will revert you back to the stable Libregeek repository sources.
  
-### Usage
+# Usage
 
 Install and run the utility using the script file provided here:
 ```
@@ -28,7 +28,7 @@ cd SteamOS-Tools
 ./add-debian-repos.sh [install|uninstall|--enable-testing]
 ```
 
-### packages.libregeek.org
+# packages.libregeek.org
 Libregeek now hosts a package repository. The repository currently hosts software for the following releases:
 * brewmaster
 
