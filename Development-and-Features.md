@@ -1,7 +1,6 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+#Table of contents
 
+- [Build scripts](#build-scripts)
 - [Development Cycle](#development-cycle)
 - [How it all works](#how-it-all-works)
   - [The big cheese - desktop-software.sh](#the-big-cheese---desktop-softwaresh)
@@ -12,9 +11,8 @@
 - [Contributing](#contributing)
   - [Merge conflicts](#merge-conflicts)
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-
+# Build scripts
+Builds scripts are now located at https://github.com/ProfessorKaos64/SteamOS-Tools-Packaging
 
 <a name="dev"></a>
 ***
