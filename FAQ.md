@@ -2,11 +2,14 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [Please take note! Getting SteamOS help](#please-take-note-getting-steamos-help)
+- [What is the purpose of SteamOS-Tools?](#what-is-the-purpose-of-steamos-tools)
 - [Do I have to run _everything_ I want to install through desktop-software.sh?](#do-i-have-to-run-_everything_-i-want-to-install-through-desktop-softwaresh)
 - [Script [NAME] doesn't work! Fix it!](#script-name-doesnt-work-fix-it)
 - [Can I take script X for my own?](#can-i-take-script-x-for-my-own)
 - [I can't install PlayOnLinux after adding the extra repositories!](#i-cant-install-playonlinux-after-adding-the-extra-repositories)
 - [I can't install [PACKAGE_NAME] after adding the extra repositories!](#i-cant-install-package_name-after-adding-the-extra-repositories)
+- [Kodi crashes frequently for me!](#kodi-crashes-frequently-for-me)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
