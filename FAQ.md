@@ -52,3 +52,6 @@ The changelog usually lives at `/usr/share/doc/PACKAGE/changelog.Debian.gz`
 This issue is documented on the SteamOS bug tracker:
 * [#363](https://github.com/ValveSoftware/SteamOS/issues/363)
 * [#381](https://github.com/ValveSoftware/SteamOS/issues/381)
+
+# Kodi crashes frequently for me!
+Please see [issue #91](https://github.com/ProfessorKaos64/SteamOS-Tools/issues/91) for this matter. This commonly is reported by users with AMD hardware utilizing FGLRX proprietary drivers. While Kodi can* work to a degree, FGLRX (the default drive used under SteamOS) is [not supported](https://github.com/ProfessorKaos64/SteamOS-Tools/issues/91#issuecomment-156790202).
