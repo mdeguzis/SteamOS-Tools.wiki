@@ -42,6 +42,36 @@ Specify #n is the number of concurrent threads/core threads you wish to use. Typ
 
 You do not need to specify [extra_opts] or [#cores].
 
+# Kodi PVR Addons
+You can install the Kodi PVR addons via `apt-get` like so:
+```
+sudo apt-get install kodi-pvr-addon
+```
+
+Replace "addon" with any of the available addons listed below
+
+* kodi-pvr-dev
+* kodi-pvr-tvheadend-ht
+* kodi-pvr-argustv
+* kodi-pvr-demo
+* kodi-pvr-dev
+* kodi-pvr-dvblink
+* kodi-pvr-dvbviewer
+* kodi-pvr-filmon
+* kodi-pvr-hts
+* kodi-pvr-iptvsimple
+* kodi-pvr-mediaportal-tvserver
+* kodi-pvr-mythtv
+* kodi-pvr-nextpvr
+* kodi-pvr-njoy
+* kodi-pvr-pctv
+* kodi-pvr-stalker
+* kodi-pvr-tvheadend-hts
+* kodi-pvr-vbox
+* kodi-pvr-vdr-vnsi
+* kodi-pvr-vuplus
+* kodi-pvr-wmc
+
 # Extra software and addons
 * [Super Repo for XBMC/Kodi](https://superrepo.org/kodi/addon/plugin.video.netflixbmc/) (Netflix and other software).
 
