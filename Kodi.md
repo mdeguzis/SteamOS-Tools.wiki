@@ -16,6 +16,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 #About
+***
 This page details information for Kodi installation and usage on SteamOS. Currently, the Libregeek brewmaster repository hosts the latest Kodi 15 "Isengard" release from upstream Git, with the Kodi 16 "Jarvis" release residing in the Libregeek brewmaster_testing repository.
 
 Please see [Development and features](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Development-and-Features), and the [Package Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository) wiki pages. for more detailed information.
@@ -31,7 +32,7 @@ sudo apt-get install kodi
 ```
 
 ## Building from source code:
-
+***
 ```
 cd SteamOS-Tools/utilities/build-scripts
 ./build-kodi.sh [optional argument]
@@ -44,6 +45,7 @@ Specify #n is the number of concurrent threads/core threads you wish to use. Typ
 You do not need to specify [extra_opts] or [#cores].
 
 # Kodi PVR Addons
+***
 You can install the Kodi PVR addons via `apt-get` like so:
 ```
 sudo apt-get install [addon]
@@ -74,17 +76,20 @@ Replace "[addon]" with any of the available addons listed below
 * kodi-pvr-wmc
 
 # Extra software and addons
+***
 * [Super Repo for XBMC/Kodi](https://superrepo.org/kodi/addon/plugin.video.netflixbmc/) (Netflix and other software).
 
 # Tips and tricks
+***
 * [Adding virtual sources to Kodi](http://www.instructables.com/id/Cutting-Cable-With-a-Streaming-Media-Box-XBMCKodi/step8/Add-an-External-File-Source-for-3rd-Party-Addons/)
 
 # Controls and Navigation
-
+***
 * [Gamepad controls](http://kodi.wiki/view/Xbox_360_Wireless_Controller)
 * [Keyboard controls](http://kodi.wiki/view/Keyboard_controls)
 
 # Troubleshooting
+***
 
 ## Netflixbmc will not launch movies?
 
