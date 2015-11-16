@@ -66,6 +66,7 @@ This section describes what each directory is on a general level.
 
 # Upcoming Planned Features
 
+* Add docker images for SteamOS brewmaster. See [here](https://docs.docker.com/engine/articles/baseimages/)
 * Start conversion of Launchpad sources for packages to use upstream sources instead
 * A lot of code cleanup for bash code
 * Create a workable script helper for EmulationStation to allow custom emulators to be used within SteamOS (vs. using Retroarch). 
