@@ -45,10 +45,10 @@ You do not need to specify [extra_opts] or [#cores].
 # Kodi PVR Addons
 You can install the Kodi PVR addons via `apt-get` like so:
 ```
-sudo apt-get install kodi-pvr-addon
+sudo apt-get install [addon]
 ```
 
-Replace "addon" with any of the available addons listed below
+Replace "[addon]" with any of the available addons listed below
 
 * kodi-pvr-dev
 * kodi-pvr-tvheadend-ht
