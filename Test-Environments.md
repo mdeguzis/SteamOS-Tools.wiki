@@ -1,7 +1,7 @@
 # Using a Debian chroot
 ***
 ### About
-Builds a Debian Wheezy/Jessie, or SteamOS (brewmaster) chroot for testing. 
+Builds a Debian Wheezy/Jessie, or SteamOS (brewmaster) chroot for testing. Currently _only_ available for use on Debian-based Linux distributions.
 
 ### Usage
 
