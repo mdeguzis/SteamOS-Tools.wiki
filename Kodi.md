@@ -34,7 +34,8 @@ sudo apt-get install kodi
 ## Building from source code:
 ***
 ```
-cd SteamOS-Tools/utilities/build-scripts
+git clone https://github.com/ProfessorKaos64/SteamOS-Tools-Packaging
+cd SteamOS-Tools-Packaging/kodi
 ./build-kodi.sh [optional argument]
 ```
 **Available [argument] types:**  
