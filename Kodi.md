@@ -7,6 +7,7 @@
 - [Usage](#usage)
   - [Installation via packaged source build](#installation-via-packaged-source-build)
   - [Building from source code:](#building-from-source-code)
+- [Kodi PVR Addons](#kodi-pvr-addons)
 - [Extra software and addons](#extra-software-and-addons)
 - [Tips and tricks](#tips-and-tricks)
 - [Controls and Navigation](#controls-and-navigation)
