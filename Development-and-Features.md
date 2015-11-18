@@ -90,6 +90,9 @@ Please take time to read the [Testing checklist](https://github.com/ProfessorKao
 # Backporting packages
 Backporting a newer Debian package is not out of the questin. [Here](https://wiki.debian.org/SimpleBackportCreation) is an example for mame, detailed in the Debain wiki. release available in sid/experimental. If the package you're looking for not available in Sid, but in a Ubuntu PPA, you can have a look at [CreatePackageFromPPA](https://wiki.debian.org/CreatePackageFromPPA).
 
+# Debian packaging help and links:
+* [Basics of the Debian package management system](https://www.debian.org/doc/manuals/debian-faq/ch-pkg_basics.en.html)
+
 See "Creating Packages" for more information.
 
 # Creating packages
