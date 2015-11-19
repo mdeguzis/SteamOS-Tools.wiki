@@ -68,7 +68,6 @@ cd SteamOS-Tools
 
 #Uninstalling 
 
-Issue:
 ```
 ./desktop-software.sh uninstall webapp
 ```
