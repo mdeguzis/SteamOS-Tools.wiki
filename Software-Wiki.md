@@ -42,7 +42,7 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 ## Media
 * [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
 * [Kodi Media Center](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi)
-* [Web Apps (decommissioned)](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
+* [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
 * [Samba Shares](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Connecting-to-Samba-shares)
 
 ## Miscellaneous
@@ -51,7 +51,6 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 * [VMware setup notes](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
 
 ## Utilities
-
 * [Test Environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
 * [On-screen FPS stats](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Viewing-FPS-Stats)
 * [Pairing PS3 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS3-controllers)
