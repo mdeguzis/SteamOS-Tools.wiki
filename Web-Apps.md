@@ -3,12 +3,11 @@
 
 As of 20151020, in the latest Steam Client beta, and SteamOS beta itself, Netflix and other DRM-protected content (e.g. Amazon video) now work in the native SteamOS browser! You can reference this [short video](https://www.youtube.com/upload) I put together.
 
-Due to issues with Chrome presenting itself in the SteamOS session, Chromium will be used until a more permanent fix can be found. I have tried hooking in widevine-support, but that has not yet worked for me in testing.
+Due to issues with Chrome presenting itself in the SteamOS session, Chromium will soon be used until a more permanent fix can be found. I have tried hooking in widevine-support, but that has not yet worked for me in testing. 
 
 
 <a name="summary"></a>
 #Summary
-
 Web apps will launch via `google-chrome-stable` and connect to the website in `--kiosk` mode. A default users config directory for Google chrome is copied over, so that the "unexpected shutdown" message is avoided.
 
 <a name="controls"></a>
