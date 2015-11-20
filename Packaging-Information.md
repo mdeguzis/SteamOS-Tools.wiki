@@ -44,11 +44,12 @@ Packages last checked for updates: 20150926
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 |Kodi|source|15.2|[GitHub](https://github.com/xbmc/xbmc)| Kodi 15.2 "Isengard"|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
-|libcec|Vivid| 3.0.1-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|library|
+|libcec|source| 3.0.1+git|[git](https://github.com/Pulse-Eight/libcec)|library|
 |mpv|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|CLI Media Player|
 |mpv-build-deps|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|Build deps for mpv|
-|obs-studio|source|20151031+git|[GitHub](https://github.com/jp9000/obs-studio)|Video broadcasting software|
-|platform |Vivid|1.0.10-1|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa) |library |
+|obs-studio|source|20151031+git|[git](https://github.com/jp9000/obs-studio)|Video broadcasting software|
+|libplatform |source|1 1.0.10+git|[git](https://github.com/Pulse-Eight/platform/) |library |
+|libkodiplatform |source|16.0.0+git|[git](https://github.com/xbmc/kodi-platform |library |
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
 |simplescreenrecorder|Vivid|0.3.3-1|[Launchpad](https://launchpad.net/~maarten-baert/+archive/ubuntu/simplescreenrecorder) | Simple Screen Recorder |
