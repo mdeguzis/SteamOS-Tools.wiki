@@ -41,6 +41,7 @@ Packages last checked for updates: 20150926
 |------------------|------------------|---------------|----------------------------|-------------------|
 |antimicro|source|20151006+git|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
 |afpfs-ng|Vivid| 0.8.1-5|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|Apple protocol|
+| chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 |Kodi|source|15.2|[GitHub](https://github.com/xbmc/xbmc)| Kodi 15.2 "Isengard"|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
@@ -50,6 +51,9 @@ Packages last checked for updates: 20150926
 |obs-studio|source|20151031+git|[git](https://github.com/jp9000/obs-studio)|Video broadcasting software|
 |libplatform |source|1 1.0.10+git|[git](https://github.com/Pulse-Eight/platform/) |library |
 |libkodiplatform |source|16.0.0+git|[git](https://github.com/xbmc/kodi-platform) |library |
+| cmake | source| 20151025+git | [git](https://cmake.org/cmake.git)| cmake (mainly for PlexMediaPlayer build)|
+| Kodi | source| 16.0 "Jarvis" | [GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
+| native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
 |simplescreenrecorder|Vivid|0.3.3-1|[Launchpad](https://launchpad.net/~maarten-baert/+archive/ubuntu/simplescreenrecorder) | Simple Screen Recorder |
@@ -77,10 +81,10 @@ Packages last checked for updates: 20150926
 
 |   package name   |      release     |  version |         link                          | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
-| chromium-browser| Vivid | 47.0.2516.0 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
+| chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
 | cmake | source| 20151025+git | [git](https://cmake.org/cmake.git)| cmake (mainly for PlexMediaPlayer build)|
 | Kodi | source| 16.0 "Jarvis" | [GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
-| native-client| Vivid|20150828+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
+| native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |obs-studio<sup>4</sup>|source|20151005+git|[GitHub](https://github.com/jp9000/obs-studio)|obs-studio|
 |pcsx2-unstable|source|1.3.1+r134814|[GitHub](https://github.com/PCSX2/pcsx2)|PCSX2|
 
