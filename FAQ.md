@@ -34,7 +34,7 @@ I do ask that people be patient with me. I have many other distractions to keep 
 While the script content I use and make has come form many places, if the AUTHORS.md file notes a specific person that contributed code, I do ask you take time to review and add that name to your script header to ensure they get fair credit for their work. While is is sometime difficult (see: Google), I do want to highlight community members who have helped me here. This is also why there is no license file. But, in all fairness, take anything form this repository that you wish to use, as long as it is not for world domination (See: Skynet and other dangers to the Galaxy).
 
 # I can't install PlayOnLinux after adding the extra repositories!
-After using `add-debian-repos.sh`, or `dessktop-software.sh`, you may notice that processing the `libattr:i386`, and `libselinux:i386` packages fail when you attempt to install `playonlinux`. Issuing `apt-get install -f` does not fix this. You will need to remove the change logs until Valve fixes this.
+After using `add-debian-repos.sh`, or `dessktop-software.sh`, you may notice that processing the `libattr:i386` package fails when you attempt to install `playonlinux`. Issuing `apt-get install -f` does not fix this. You will need to remove the change logs until Valve fixes this.
 
 Remove the change logs and try again
 ```
@@ -43,6 +43,9 @@ sudo rm -f /usr/share/doc/libselinux1/changelog.Debian.gz
 sudo apt-get install -f
 sudo apt-get install playonlinux
 ```
+
+Since the time of writing, the [libselinux1:i386](https://github.com/ValveSoftware/SteamOS/issues/381) conflict has been resolved. [libattr:i386](https://github.com/ValveSoftware/SteamOS/issues/363) is still an issue.
+
 # I can't install [PACKAGE_NAME] after adding the extra repositories!
 The same issue that often affects i386 packages needed for applications like PlayOnLinux and PCSX2 require that you remove the changelog files manually for now.
 
