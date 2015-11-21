@@ -28,7 +28,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Warning
-Please ensure you have the Debian repositories added. You can reference the main README.md file for complete details.
+Please ensure you have the Debian and Libregeek repositories added. You can reference the main README.md file for complete details.
 
 #Usage
 ***
@@ -38,16 +38,15 @@ Please ensure you have the Debian repositories added. You can reference the main
 ./desktop-software.sh install retroarch
 ```
 
-This will install retraroch, all the libretro cores, and samba for public shares access. If you do not want to install all cores, you can skip the routine above and install them separately. Because there are some post configurations. Instead of [CORENAME], you can use an asterisk ("*") to install all cores.
+This will install retraroch, all the libretro cores, and samba for public shares access, as well as do post-configuration actions such as:
+* Set directories for ease of use when handling ROMs, save files, and more.
+* Setup a public samba share for network access
+
+If you do not want to install all cores, you can skip the routine above and install them separately. Instead of [CORENAME], you can use an asterisk ("*") to install all cores. 
 
 ```
 sudo apt-get install retroarch retroarch-joypad-autoconfig
 sudo apt-get install libretro-[CORENAME]
-```
-
-This step is optional but suggested for some pre-setup directories and configurations:
-```
-source scriptmodules/retroarch-post-cfgs.shinc && rpc_configure_common
 ```
 
 sudo apt-get install
