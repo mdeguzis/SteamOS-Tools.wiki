@@ -38,7 +38,7 @@ Please ensure you have the Debian and Libregeek repositories added. You can refe
 ./desktop-software.sh install retroarch
 ```
 
-This will install retraroch, all the libretro cores, and samba for public shares access, as well as do post-configuration actions such as:
+This will install all retroroch packages, all the libretro cores, and install samba for public shares access. It will also perform post-configuration actions such as:
 * Set directories for ease of use when handling ROMs, save files, and more.
 * Setup a public samba share for network access
 
