@@ -22,8 +22,9 @@ and subsequently attempts to pair them.
 Pairing using the included bluez package is below.
 
 ## Prerequisites
+* SteamOS Brewmaster with Kernel 4.1 or higher
 * bluez (should be installed by default in SteamOS brewmaster)
-* A compatible bluetooth receiver
+* A compatible Bluetooth receiver
 
 ## Pairing
 * Plug in your bluetooth receiver
