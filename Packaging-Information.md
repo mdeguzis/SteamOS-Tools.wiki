@@ -48,10 +48,10 @@ Packages last checked for updates: 20150926
 |libcec|source| 3.0.1+git|[git](https://github.com/Pulse-Eight/libcec)|library|
 |mpv|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|CLI Media Player|
 |mpv-build-deps|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|Build deps for mpv|
-|obs-studio|source|0.12.2+git|[git](https://github.com/jp9000/obs-studio)|Video broadcasting software|
+|obs-studio|source|0.12.2+git|[git](https://github.com/jp9000/obs-studio)|Broadcasting program|
 |libplatform |source|1 1.0.10+git|[git](https://github.com/Pulse-Eight/platform/) |library |
 |libkodiplatform |source|16.0.0+git|[git](https://github.com/xbmc/kodi-platform) |library |
-| cmake | source| 20151025+git | [git](https://cmake.org/cmake.git)| cmake (mainly for PlexMediaPlayer build)|
+| cmake | source| 20151025+git | [git](https://cmake.org/cmake.git)| cmake (For PMP builds)|
 | Kodi | source| 16.0 "Jarvis" | [GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
 | native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
