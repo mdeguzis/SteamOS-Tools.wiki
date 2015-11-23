@@ -56,7 +56,8 @@ Packages last checked for updates: 20150926
 | native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
-|simplescreenrecorder|Vivid|0.3.3-1|[Launchpad](https://launchpad.net/~maarten-baert/+archive/ubuntu/simplescreenrecorder) | Simple Screen Recorder |
+|simplescreenrecorder|source|0.3.6+git+SteamOS2|[Launchpad](hhttps://github.com/MaartenBaert/ssr) | Simple Screen Recorder |
+|simplescreenrecorder-lib|source|0.3.6+git+SteamOS2|[Launchpad](hhttps://github.com/MaartenBaert/ssr) | SSR lib |
 |skype<sup>1</sup>|Vivid|4.3.0.37|[deb-src](deb-src http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
 |python-speedtest-cli|source|20151006+git|[git](https://github.com/sivel/speedtest-cli)| Network speed test |
 |spotify-client<sup>2</sup>|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)| Network speed test |
