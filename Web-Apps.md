@@ -99,6 +99,7 @@ There are rare occasions where antimicro does not release its process when you a
 Thanks to Shark, Ryochan7, and Dubigrasu of the Steam Universe forums for the launcher help.
 
 <a name="troubleshooting"></a>
+
 #Troubleshooting
 
 This section will cover common known issues, how to possibly deal with them, etc. If you have any questions, comments, or criticisms, please submit an issues ticket on GitHub. Most issues will be stored within the issues section, not in this location.
