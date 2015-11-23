@@ -19,6 +19,7 @@ This script installs the necessary packages for pairing Sony Dualshcok 3 PS3 Con
 and subsequently attempts to pair them.
 
 # BlueZ method
+***
 Pairing using the included bluez package is below.
 
 ## Prerequisites
@@ -37,7 +38,7 @@ Pairing using the included bluez package is below.
 * In my case, I had to reboot in order for Steam to see the controller and utilize it properly.
 
 # ds4drv method
-
+***
 ## Prerequisites
 You will need to properly have added the Debian and Libregeek sources added to your system, You can use the `add-debian-repos.sh` script in the main SteamOS-Tools repository to add these automatically. You will need a supported bluetooth receiver, a generic listing of which can be found [here](http://elinux.org/RPi_USB_Bluetooth_adapters). You will also need a micro-USB cable for your PS3 controller to pair it to the bluetooth receiver, commonly used with mobile phones ([example](http://cdn.instructables.com/FGN/DYBR/GAPV7ZJX/FGNDYBRGAPV7ZJX.MEDIUM.jpg)).
  
