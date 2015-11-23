@@ -18,7 +18,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # About
-This page will hold detailed information on builds for source code, deb packages, and PPA packages.
+This page will hold detailed information on builds for source code, deb packages, and PPA packages. New packages that are built will start to follow the `bsos` for "Brewmaster SteamOS" to keep names shorter.
 
 Packages last checked for updates: 20150926
 
@@ -42,6 +42,7 @@ Packages last checked for updates: 20150926
 |antimicro|source|20151006+git|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
 |afpfs-ng|Vivid| 0.8.1-5|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|Apple protocol|
 | chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
+|crossguid|source|20151123+git+bsos|[git](https://github.com/graeme-hill/crossguid)|CXX C++ GUID/UUID library|
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 |Kodi|source|15.2|[GitHub](https://github.com/xbmc/xbmc)| Kodi 15.2 "Isengard"|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
