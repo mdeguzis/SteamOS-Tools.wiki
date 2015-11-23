@@ -20,7 +20,7 @@
 # About
 This page will hold detailed information on builds for source code, deb packages, and PPA packages. New packages that are built will start to follow the `bsos` for "Brewmaster SteamOS" to keep names shorter.
 
-Packages last checked for updates: 20150926
+Packages last checked for updates: 20151001
 
 # SteamOS alchemist
 ***
