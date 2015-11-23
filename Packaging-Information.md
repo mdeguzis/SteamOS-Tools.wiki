@@ -87,6 +87,7 @@ Packages last checked for updates: 20150926
 | native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |obs-studio<sup>4</sup>|source|20151005+git|[GitHub](https://github.com/jp9000/obs-studio)|obs-studio|
 |pcsx2-unstable|source|1.3.1+r134814|[GitHub](https://github.com/PCSX2/pcsx2)|PCSX2|
+|snis|source|20151122+git+SteamOS2|[GitHub](https://github.com/smcameron/space-nerds-in-space)|Space Nerds In Space|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
