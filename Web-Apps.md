@@ -78,7 +78,7 @@ Return to Steam Big Picture Mode and click on your library. Choose the "+" sign 
 
 <a name="artwork"></a>
 #Additional artwork / Steam banner images
-
+***
 If you wish to add images / banners for your own custom URLs or web apps you add, you can checkout these resources:
 
 * [/r/Steamgrid](http://www.reddit.com/r/steamgrid)
@@ -88,13 +88,12 @@ If you wish to add images / banners for your own custom URLs or web apps you add
 <a name="troubleshooting"></a>
 
 #Troubleshooting
-
+***
 This section will cover common known issues, how to possibly deal with them, etc. If you have any questions, comments, or criticisms, please submit an issues ticket on GitHub. Most issues will be stored within the issues section, not in this location.
 
 <a name="issue1"></a>
-***
-# Issue 1: The Google Chrome window for the web app does not cover the entire screen.
-
+## Issue 1: The Google Chrome window for the web app does not cover the entire screen.
+===
 *Solution:*    
 If you start Chrome in desktop mode and its window is adjusted to fit between a left and top bar, the next time is started in Xephyr it will use exactly that size and not fill the screen. Perform the following in a terminal window session:
 
@@ -106,7 +105,7 @@ google-chrome
 Resize Chrome to be really full screen (so to cover everything) using F11 on your keyboard, then close it with Ctrl+W. Return to Steam, and try it again in Xephyr to see if that is still the case (or even try smaller window sizes to see if it remembers them).
 
 ## Issue 2: Exiting Web Apps does not seem to work
-***
+===
 There are rare occasions where antimicro does not release its process when you are done with a web app. If cases such as this, use the center button on your gamepad to select the "Exit Game" option from the Steam overlay. If extreme cases, a reboot will do the trick if all else fails.
 
 <a name="thanks"></a>
