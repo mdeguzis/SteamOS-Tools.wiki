@@ -37,6 +37,8 @@ Pairing using the included bluez package is below.
 * Click on the device to pair it
 * In my case, I had to reboot in order for Steam to see the controller and utilize it properly.
 
+A video tutorial can be found at the [[Videos-and-Tutorials]] wiki page.
+
 # ds4drv method
 ***
 ## Prerequisites
