@@ -75,6 +75,7 @@ Packages last checked for updates: 20150926
 |ppsspp-qt|Vivid|1.0.1+r45|[Launchpad](https://launchpad.net/~ppsspp/+archive/ubuntu/stable)|PPSSPP Emulator|
 |retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) |RetroArch |
 |sm-ssc<sup>2</sup>|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
+|snis|source|20151122+git+SteamOS2|[GitHub](https://github.com/smcameron/space-nerds-in-space)|Space Nerds In Space|
 
 # SteamOS brewmaster_testing
 ***
@@ -82,12 +83,11 @@ Packages last checked for updates: 20150926
 |   package name   |      release     |  version |         link                          | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
 | chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
-| cmake | source| 20151025+git | [git](https://cmake.org/cmake.git)| cmake (mainly for PlexMediaPlayer build)|
+| cmake | source| 20151025+git | [git](https://cmake.org/cmake.git)| cmake (for PMP build)|
 | Kodi | source| 16.0 "Jarvis" | [GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
 | native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |obs-studio<sup>4</sup>|source|20151005+git|[GitHub](https://github.com/jp9000/obs-studio)|obs-studio|
 |pcsx2-unstable|source|1.3.1+r134814|[GitHub](https://github.com/PCSX2/pcsx2)|PCSX2|
-|snis|source|20151122+git+SteamOS2|[GitHub](https://github.com/smcameron/space-nerds-in-space)|Space Nerds In Space|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
