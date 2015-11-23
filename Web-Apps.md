@@ -4,11 +4,12 @@ As of 20151020, in the latest Steam Client beta, and SteamOS beta itself, Netfli
 
 <a name="summary"></a>
 #Summary
+***
 Web apps will launch via `google-chrome-stable` and connect to the website in `--kiosk` mode. A default users config directory for Google chrome is copied over, so that the "unexpected shutdown" message is avoided.
 
 <a name="customshortcuts"></a>
 #Custom Shortcuts
-
+***
 The extension [Shortcut Manager](https://chrome.google.com/webstore/detail/shortcut-manager/mgjjeipcdnnjhgodgjpfkffcejoljijf) will allow you to add your own custom shortcuts. Open any `/usr/bin/NAME-Launcher.sh` file and remove the `--kiosk` temporarily. Launch the web app and add this extension. Details for the exetension are in the link. This is beneficial if your air mouse or remote does not have a CTRL key like mine.
 
 <a name="pre-reqs"></a>
@@ -20,6 +21,7 @@ The extension [Shortcut Manager](https://chrome.google.com/webstore/detail/short
 
 <a name="install"></a>
 #Installation
+***
 ```
 sudo apt-get install git
 git clone https://github.com/ProfessorKaos64/SteamOS-Tools
@@ -28,6 +30,7 @@ cd SteamOS-Tools
 ```
 
 #Uninstalling 
+***
 ```
 ./desktop-software.sh uninstall webapp
 ```
@@ -38,6 +41,7 @@ The script, on initial launch, the script will display relevant warnings and als
 
 <a name="controls"></a>
 #Controls
+***
 This assumes you have enabled mouse control for the web app in question for supported gamepads listed during the script.
 
 <a name="gamepad"></a>
@@ -67,13 +71,13 @@ This assumes you have enabled mouse control for the web app in question for supp
 ##Keyoard
 * `CTRL+W` will close the current tab (recommended).
 * `CTRL+SHIFT+W` will close the current window.
-<a name="launchers"></a>
 
+<a name="launchers"></a>
 #Adding launchers to SteamOS
 Return to Steam Big Picture Mode and click on your library. Choose the "+" sign and "Add non-Steam game to my library." Locate "Netflix", or any other web app, and hit ok/A on your controller. As of 20150901, The Steam beta client has moved this to Settings > Add Library Shortcut.
 
 <a name="artwork"></a>
-#Additional artowork / Steam banner images
+#Additional artwork / Steam banner images
 
 If you wish to add images / banners for your own custom URLs or web apps you add, you can checkout these resources:
 
@@ -88,7 +92,7 @@ If you wish to add images / banners for your own custom URLs or web apps you add
 This section will cover common known issues, how to possibly deal with them, etc. If you have any questions, comments, or criticisms, please submit an issues ticket on GitHub. Most issues will be stored within the issues section, not in this location.
 
 <a name="issue1"></a>
-===
+***
 # Issue 1: The Google Chrome window for the web app does not cover the entire screen.
 
 *Solution:*    
@@ -102,9 +106,10 @@ google-chrome
 Resize Chrome to be really full screen (so to cover everything) using F11 on your keyboard, then close it with Ctrl+W. Return to Steam, and try it again in Xephyr to see if that is still the case (or even try smaller window sizes to see if it remembers them).
 
 ## Issue 2: Exiting Web Apps does not seem to work
+***
 There are rare occasions where antimicro does not release its process when you are done with a web app. If cases such as this, use the center button on your gamepad to select the "Exit Game" option from the Steam overlay. If extreme cases, a reboot will do the trick if all else fails.
 
 <a name="thanks"></a>
 #Thanks
-
+***
 Thanks to Shark, Ryochan7, and Dubigrasu of the Steam Universe forums for the launcher help.
