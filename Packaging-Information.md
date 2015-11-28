@@ -53,9 +53,8 @@ Packages last checked for updates: 20151001
 |libkodiplatform |source|16.0.0+git|[git](https://github.com/xbmc/kodi-platform) |library |
 |mpv|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|CLI Media Player|
 |mpv-build-deps|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|Build deps for mpv|
-| native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-
+| native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |obs-studio|source|0.12.2+git|[git](https://github.com/jp9000/obs-studio)|Broadcasting program|
-dev)|Native Client toolchain|
 |python-speedtest-cli|source|20151006+git|[git](https://github.com/sivel/speedtest-cli)| Network speed test |
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
