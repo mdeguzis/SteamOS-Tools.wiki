@@ -46,6 +46,7 @@ Packages last checked for updates: 20151001
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 |kodi|source|15.2|[GitHub](https://github.com/xbmc/xbmc)| Kodi 15.2 "Isengard"|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
+|lgogdownloader|source|2.26+git+bsos|[git](https://github.com/Sude-/lgogdownloader)|unofficial GOG downloader|
 |libcec|source| 3.0.1+git|[git](https://github.com/Pulse-Eight/libcec)|library|
 |mpv|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|CLI Media Player|
 |mpv-build-deps|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|Build deps for mpv|
