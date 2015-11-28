@@ -66,8 +66,8 @@ This section describes what each directory is on a general level.
 
 # Upcoming Planned Features
 
+* Figure out a method to use obs-studio in SteamOS BPM.
 * Add docker images for SteamOS brewmaster. See [here](https://docs.docker.com/engine/articles/baseimages/)
-* Start conversion of Launchpad sources for packages to use upstream sources instead
 * A lot of code cleanup for bash code
 * Create a workable script helper for EmulationStation to allow custom emulators to be used within SteamOS (vs. using Retroarch). 
   * This would be a bit like Ice, but not destroy/inflate your Steam categories (one thing I do not care for, and a pain to cleanly remove). 
