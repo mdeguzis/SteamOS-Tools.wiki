@@ -60,7 +60,7 @@ Packages last checked for updates: 20151001
 |shairplay*|Vivid (nightly)|0.9.0.1-2|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/xbmc-nightly/+packages?field.name_filter=&field.status_filter=published&field.series_filter=vivid) | Libretro cores |
 |simplescreenrecorder|source|0.3.6+git+SteamOS2|[Launchpad](hhttps://github.com/MaartenBaert/ssr) | Simple Screen Recorder |
 |skype<sup>1</sup>|Vivid|4.3.0.37|[deb-src](deb-src http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
-|spotify-client<sup>2</sup>|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)| Network speed test |
+|spotify-client<sup>2</sup>|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)| Music service |
 |taglib|source|1.9.1|[git](https://github.com/taglib) |Audio Meta-Data Library |
 
 # SteamOS brewmaster games
