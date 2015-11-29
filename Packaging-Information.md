@@ -39,7 +39,7 @@ Packages last checked for updates: 20151001
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
-|antimicro|source|20151006+git|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
+|antimicro|source|2.20.2+git+bsos1|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
 |afpfs-ng|Vivid| 0.8.1-5|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|Apple protocol|
 | chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
 | cmake | source| 20151025+git | [git](https://cmake.org/cmake.git)| cmake (For PMP builds)|
