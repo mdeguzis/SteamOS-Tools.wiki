@@ -40,13 +40,14 @@ Packages last checked for updates: 20151001
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
 |antimicro|source|2.20.2+git+bsos1|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
-|afpfs-ng|Vivid| 0.8.1-5|[Launchpad](https://launchpad.net/~team-xbmc/+archive/ubuntu/ppa)|Apple protocol|
+|afpfs-ng|source|0.8.1+git+bsos|[git](https://github.com/simonvetter/afpfs-ng)|Apple protocol|
 | chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
 | cmake | source| 20151025+git | [git](https://cmake.org/cmake.git)| cmake (For PMP builds)|
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 |kodi|source|15.2|[GitHub](https://github.com/xbmc/xbmc)| Kodi 15.2 "Isengard"|
 |plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
 |lgogdownloader|source|2.26+git+bsos|[git](https://github.com/Sude-/lgogdownloader)|unofficial GOG downloader|
+|libafpclient|source|0.8.1+git+bsos|[git](https://github.com/simonvetter/afpfs-ng)|Apple protocol|
 |libcec|source| 3.0.1+git|[git](https://github.com/Pulse-Eight/libcec)|library|
 |libcrossguid1|source|20151123+git+bsos|[git](https://github.com/graeme-hill/crossguid)|CXX C++ GUID/UUID library|
 |libplatform |source|1 1.0.10+git|[git](https://github.com/Pulse-Eight/platform/) |library |
