@@ -91,6 +91,10 @@ If you wish to add images / banners for your own custom URLs or web apps you add
 ***
 This section will cover common known issues, how to possibly deal with them, etc. If you have any questions, comments, or criticisms, please submit an issues ticket on GitHub. Most issues will be stored within the issues section, not in this location.
 
+## Logs
+In many cases, reviewing the logs under `/tmp/dumps/` can help. You will see crash logs and typically a "stdout" log which will contain useful information. Some information can also be found under `/home/steam/.local/share/Steam` or `/home/steam/.steam`. 
+
+## Common issues
 <a name="issue1"></a>
 ## Issue 1: The Google Chrome window for the web app does not cover the entire screen.
 ===
