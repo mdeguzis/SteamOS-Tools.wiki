@@ -85,7 +85,12 @@ Packages last checked for updates: 20151001
 
 |   package name   |      release     |  version |         link                          | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
-| Kodi | source| 16.0 "Jarvis" | [GitHub](https://github.com/xbmc/xbmc)| Kodi Media Center|
+| Kodi |source| 16.0b3-Jarvis | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
+|libretro* |source|20151203+git+bsos|[git](https://github.com/libretro/RetroArch) |RetroArch |
+|retroarch |source|1.2.2+git+bsos|[git](hhttps://github.com/libretro/RetroArch) |RetroArch cores|
+|retroarch-assets |source|0.1+git+bsos1|[git](https://github.com/libretro/retroarch-assets) |RetroArch |
+|retroarch-cg2glsl |source|1.2.2+git+bsos|[git](https://github.com/libretro/RetroArch) |RetroArch |
+|retroarch-joypad-autoconfig |source|0.1+git+bsos1|[git](https://github.com/libretro/retroarch-joypad-autoconfig) |joypad configs |
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
