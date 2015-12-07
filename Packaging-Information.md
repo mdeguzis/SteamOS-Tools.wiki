@@ -61,8 +61,8 @@ Packages last checked for updates: 20151001
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
 |shairplay|source|0.9.0+git+bsos-1|[git](https://github.com/juhovh/shairplay) |AirPlay server implementation|
 |simplescreenrecorder|source|0.3.6+git+SteamOS2|[git](https://github.com/MaartenBaert/ssr) |Simple Screen Recorder|
-|skype<sup>1</sup>|Vivid|4.3.0.37|[deb-src](deb-src http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
-|spotify-client<sup>2</sup>|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)| Music service |
+|skype[<sup>1</sup>](#cite1)|Vivid|4.3.0.37|[deb-src](deb-src http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
+|spotify-client[<sup>3</sup>](#cite2)|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)| Music service |
 |taglib|source|1.9.1|[git](https://github.com/taglib) |Audio Meta-Data Library |
 
 # SteamOS brewmaster games
@@ -77,7 +77,7 @@ Packages last checked for updates: 20151001
 |pcsx2|Vivid|3:1.3.1~git20150810|[Launchpad](https://launchpad.net/~gregory-hainaut/+archive/ubuntu/pcsx2.official.ppa)|PS2 Emulator|
 |ppsspp-qt|Vivid|1.0.1+r45|[Launchpad](https://launchpad.net/~ppsspp/+archive/ubuntu/stable)|PPSSPP Emulator|
 |retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) |RetroArch |
-|sm-ssc<sup>2</sup>|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
+|sm-ssc[<sup>2</sup>](#cite2)|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
 |snis|source|20151122+git+SteamOS2|[GitHub](https://github.com/smcameron/space-nerds-in-space)|Space Nerds In Space|
 
 # SteamOS brewmaster_testing
@@ -120,7 +120,7 @@ Ubuntu packages are not "PPA's" so example deb-src lines are:
 
 # Annotations
 
-1. While the source code of the main Skype client is available for rebuild, the core package "skype-bin" is not.
-2. [GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
-3. Binary only package, no source code available
-4. Requires FFMPEG to build from source
+1. <a name="cite1"></a>While the source code of the main Skype client is available for rebuild, the core package "skype-bin" is not.
+2. <a name="cite2"></a>[GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
+3. <a name="cite3"></a>Binary only package, no source code available
+4. <a name="cite4"></a>Requires FFMPEG to build from source
