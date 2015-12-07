@@ -87,7 +87,7 @@ Packages last checked for updates: 20151001
 |------------------|------------------|----------|---------------------------------------|-------------------|
 | Kodi |source| 16.0b3-Jarvis | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
 |libretro* |source|20151203+git+bsos|[git](https://github.com/libretro/RetroArch) |RetroArch |
-|retroarch |source|1.2.2+git+bsos|[git](hhttps://github.com/libretro/RetroArch) |RetroArch cores|
+|retroarch |source|1.2.2+git+bsos|[git](https://github.com/libretro/RetroArch) |RetroArch cores|
 |retroarch-assets |source|0.1+git+bsos1|[git](https://github.com/libretro/retroarch-assets) |RetroArch |
 |retroarch-cg2glsl |source|1.2.2+git+bsos|[git](https://github.com/libretro/RetroArch) |RetroArch |
 |retroarch-joypad-autoconfig |source|0.1+git+bsos1|[git](https://github.com/libretro/retroarch-joypad-autoconfig) |joypad configs |
