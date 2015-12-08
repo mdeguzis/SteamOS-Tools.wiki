@@ -86,4 +86,4 @@ Please try the following
 * Check that the sound server is connected in SteamOS Settings > Audio > Interface. If you see an error about it being disconnected, restart SteamOS BPM with "pkill steam" or restart your computer.
 
 # Latest build logs
-* [20151207 - openpht_20151207+git+bsos-1_amd64.deb] - PENDING
+* [20151207 - openpht_20151207+git+bsos-1_amd64.deb](https://gist.github.com/ProfessorKaos64/37e41697b8b132813a53)
