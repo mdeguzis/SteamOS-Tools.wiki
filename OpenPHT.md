@@ -3,10 +3,12 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About / WARNING!](#about--warning)
-- [OpenPHT open testing and feeback](#openpht-open-testing-and-feedback)
+- [OpenPHT open testing and feeback](#openpht-open-testing-and-feeback)
 - [Information](#information)
   - [Installation via traditional apt-get](#installation-via-traditional-apt-get)
   - [Manual installation to test](#manual-installation-to-test)
+- [Test Hardware](#test-hardware)
+  - [Test setup 1](#test-setup-1)
 - [Current issues](#current-issues)
   - [Playback on videos is too fast](#playback-on-videos-is-too-fast)
 
