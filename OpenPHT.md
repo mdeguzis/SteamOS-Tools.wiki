@@ -50,8 +50,12 @@ Please make a proper backup before testing. Due to the amount of odd packaging s
 * Nvidia GT 640
 * Audio output hardware tested
   * Turtle Beach Headphones [Pass][Audio output: Analog]
+  * HDMI out to LCD (built in speakers) [Pass][Audio output: Analog]
 
 # Current issues
+
+## HDMI output does not work
+* See the 2nd issue below as well. This likely points to some kind of issue with libcec. Any help on correcting this is greatly appreciated. Due to this bug, video is not synced, and plays at 2-3x speed.
 
 ## Playback on videos is too fast
 * Possible fix 1: Chang the playback from automatic to transcoded
