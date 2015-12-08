@@ -58,18 +58,25 @@ Please make a proper backup before testing. Due to the amount of odd packaging s
 * Audio output hardware tested
   * Turtle Beach Headphones [Pass][Audio output: Analog]
   * HDMI out to LCD (built in speakers) [Pass][Audio output: Analog]
+  * HDMI out to LCD (built in speakers) [Pass][Audio output: HDMI][Audio output device: Defaults (Pulse Audio)]
 
 # Current issues
 
-## HDMI output does not work
+## HDMI Audio output does not work
 * See the 2nd issue below as well. This likely points to some kind of issue with [libcec](http://elinux.org/CEC_%28Consumer_Electronics_Control%29_over_HDMI). Any help on correcting this is greatly appreciated. Due to this bug, video is not synced, and plays at 2-3x speed. Audio will play over the HDMI cable to* my integrated speakers on my monitor, but only if the analog output mode is selected in OpenPHT's settings.
 
 In further testing, HDMI output was selected, and no audio would work. It was found that the the audio server (presumable Pulse audio) stopped. Check that the sound server is connected in SteamOS Settings > Audio > Interface. If you see an error about it being disconnected, restart SteamOS BPM with `pkill steam` or restart your computer. After Steam was restarted, OpenPHT showed "HDMI" as the audio device, and sound was working.
 
+Please review these settings
+* OpenPHT > Preferences > (gear icon) > Audio Output
+* Check Audio output selection
+* Check the Audio output _device_
+
 ## Playback on videos is too fast
-* Possible fix 1: Change the playback from automatic to transcoded
-* Possible fix 2: Correct your audio playback device (Mine was originally HDMI, changed to Analog Stereo). Exit OpenPHT and retry the video.
-* Possible fix 3: Check that the sound server is connected in SteamOS Settings > Audio > Interface. If you see an error about it being disconnected, restart SteamOS BPM with `pkill steam` or restart your computer.
+Please try the following
+* Change the playback from automatic to transcoded
+* Correct your audio playback device (Mine was originally HDMI, changed to Analog Stereo). Exit OpenPHT and retry the video.
+* Check that the sound server is connected in SteamOS Settings > Audio > Interface. If you see an error about it being disconnected, restart SteamOS BPM with `pkill steam` or restart your computer.
 
 Notes from PK:  
 In brief testing, correcting my HDMI output to Analog Stereo solved the playback for me.
