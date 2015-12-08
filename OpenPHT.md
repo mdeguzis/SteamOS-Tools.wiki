@@ -76,7 +76,7 @@ Please review these settings
 Please try the following
 * Change the playback from automatic to transcoded
 * Correct your audio playback device (Mine was originally HDMI, changed to Analog Stereo). Exit OpenPHT and retry the video.
-* Check that the sound server is connected in SteamOS Settings > Audio > Interface. If you see an error about it being disconnected, restart SteamOS BPM with `pkill steam` or restart your computer.
+* Check that the sound server is connected in SteamOS Settings > Audio > Interface. If you see an error about it being disconnected, restart SteamOS BPM with "pkill steam" or restart your computer.
 
 Notes from PK:  
 In brief testing, correcting my HDMI output to Analog Stereo solved the playback for me.
