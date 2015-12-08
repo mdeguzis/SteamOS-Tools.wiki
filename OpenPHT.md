@@ -3,7 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About / WARNING!](#about--warning)
-- [OpenPHT open testing and feeback](#openpht-open-testing-and-feeback)
+- [OpenPHT open testing and feeback](#openpht-open-testing-and-feedback)
 - [Information](#information)
   - [Installation via traditional apt-get](#installation-via-traditional-apt-get)
   - [Manual installation to test](#manual-installation-to-test)
