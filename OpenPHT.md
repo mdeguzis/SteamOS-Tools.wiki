@@ -45,7 +45,7 @@ Please make a proper backup before testing. Due to the amount of odd packaging s
 
 ## Playback on videos is too fast
 * Possible fix 1: Chang the playback from automatic to transcoded
-* Possible fix 2: Correct your audio playback device (Mine was originally HDMI, changed to Analog Stereo)
+* Possible fix 2: Correct your audio playback device (Mine was originally HDMI, changed to Analog Stereo). Exit OpenPHT and retry the video.
 
 Notes from PK:  
 In brief testing, correcting my HDMI output to Analog Stereo solved the playback for me.
