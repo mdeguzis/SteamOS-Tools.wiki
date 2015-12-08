@@ -5,17 +5,25 @@ This page text is temporary for now. This package is currently undergoing testin
 
 'openpht_20151207+git+bsos-1_amd64.deb' has been synced to brewmaster_testing dist for testing. Once you enable the testing repo, you can install it, or grab the deb from here. I advise installing the deb with gdebi if you choose that route. Getting to this point was quite a struggle (being a novice to packaging myself), but the application seems to launch to the setup screen. Further testing is needed. This has been built against the OpenPHT GitHub repository.
 
-##Installation via traditional apt-get
-
+# Information
 * [OpenPHT upstream](https://github.com/RasPlex/OpenPHT)
 * [Using libregeek packages](https://github.com/ProfessorKaos64/SteamOS-Tools)
 * [Using SteamOS-Tools Testing (at your own risk)](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
+* [OpenPHT upstream issue tracking](https://github.com/RasPlex/OpenPHT/issues/10)
+
+##Installation via traditional apt-get
+
+```
+./add-debian-repos.sh --enable-testing
+sudo apt-get install openpht
+```
 
 ## Manual installation to test
-
-    sudo apt-get install gdebi
-    wget http://packages.libregeek.org/SteamOS-Tools/pool/main/o/openpht/openpht_20151207+git+bsos-1_amd64.deb
-    sudo gdebi openpht_20151207+git+bsos-1_amd64.deb
+```
+sudo apt-get install gdebi
+wget http://packages.libregeek.org/SteamOS-Tools/pool/main/o/openpht/openpht_20151207+git+bsos-1_amd64.deb
+sudo gdebi openpht_20151207+git+bsos-1_amd64.deb
+```
 
 Please make a proper backup before testing. Due to the amount of odd packaging steps, be aware this package may change / update at any time. The root folder above (minus the filename) is where the package lives.
 
