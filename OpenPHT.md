@@ -62,7 +62,7 @@ Please make a proper backup before testing. Due to the amount of odd packaging s
 
 # Current issues
 
-## HDMI Audio output does not work
+## Issue 1: HDMI Audio output does not work
 * See the 2nd issue below as well. This likely points to some kind of issue with [libcec](http://elinux.org/CEC_%28Consumer_Electronics_Control%29_over_HDMI). Any help on correcting this is greatly appreciated. Due to this bug, video is not synced, and plays at 2-3x speed. Audio will play over the HDMI cable to* my integrated speakers on my monitor, but only if the analog output mode is selected in OpenPHT's settings.
 
 In further testing, HDMI output was selected, and no audio would work. It was found that the the audio server (presumable Pulse audio) stopped. Check that the sound server is connected in SteamOS Settings > Audio > Interface. If you see an error about it being disconnected, restart SteamOS BPM with `pkill steam` or restart your computer. After Steam was restarted, OpenPHT showed "HDMI" as the audio device, and sound was working.
@@ -72,14 +72,11 @@ Please review these settings
 * Check Audio output selection
 * Check the Audio output _device_
 
-## Playback on videos is too fast
+## Issue 2: Playback on videos is too fast
 Please try the following
 * Change the playback from automatic to transcoded
 * Correct your audio playback device (Mine was originally HDMI, changed to Analog Stereo). Exit OpenPHT and retry the video.
 * Check that the sound server is connected in SteamOS Settings > Audio > Interface. If you see an error about it being disconnected, restart SteamOS BPM with "pkill steam" or restart your computer.
-
-Notes from PK:  
-In brief testing, correcting my HDMI output to Analog Stereo solved the playback for me.
 
 # Latest build logs
 * [20151207 - openpht_20151207+git+bsos-1_amd64.deb] - PENDING
