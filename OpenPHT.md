@@ -41,6 +41,14 @@ sudo gdebi openpht_20151207+git+bsos-1_amd64.deb
 
 Please make a proper backup before testing. Due to the amount of odd packaging steps, be aware this package may change / update at any time. The root folder above (minus the filename) is where the package lives.
 
+# Test Hardware
+
+## Test setup 1
+* Intel Core 2 Quad x86
+* Nvidia GT 640
+* Audio output hardware tested
+  * Turtle Beach Headphones [Pass][Audio output: Analog]
+
 # Current issues
 
 ## Playback on videos is too fast
