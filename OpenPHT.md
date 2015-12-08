@@ -1,0 +1,27 @@
+# About
+This page text is temporary for now. This package is currently undergoing testing. Use at your own risk!
+
+# OpenPHT open testing and feeback
+
+'openpht_20151207+git+bsos-1_amd64.deb' has been synced to brewmaster_testing dist for testing. Once you enable the testing repo, you can install it, or grab the deb from here. I advise installing the deb with gdebi if you choose that route. Getting to this point was quite a struggle (being a novice to packaging myself), but the application seems to launch to the setup screen. Further testing is needed. This has been built against the OpenPHT GitHub repository.
+
+##Installation via traditional apt-get
+
+* [OpenPHT upstream](https://github.com/RasPlex/OpenPHT)
+* [Using libregeek packages](https://github.com/ProfessorKaos64/SteamOS-Tools)
+* [Using SteamOS-Tools Testing (at your own risk)](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
+
+## Manual installation to test
+
+    sudo apt-get install gdebi
+    wget http://packages.libregeek.org/SteamOS-Tools/pool/main/o/openpht/openpht_20151207+git+bsos-1_amd64.deb
+    sudo gdebi openpht_20151207+git+bsos-1_amd64.deb
+
+Please make a proper backup before testing. Due to the amount of odd packaging steps, be aware this package may change / update at any time. The root folder above (minus the filename) is where the package lives.
+
+# Current issues
+* Playback on videos is too fast
+  * Possible fix 1: Chang the playback from automatic to transcoded
+  * Possible fix 2: Correct your audio playback device (Mine was originally HDMI, changed to Analog Stero)
+
+
