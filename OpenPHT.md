@@ -3,6 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About / WARNING!](#about--warning)
+- [What is OpenPHT?](#what-is-openpht)
 - [OpenPHT open testing and feeback](#openpht-open-testing-and-feeback)
 - [Information](#information)
   - [Installation via traditional apt-get](#installation-via-traditional-apt-get)
@@ -12,6 +13,7 @@
 - [Current issues](#current-issues)
   - [HDMI output does not work](#hdmi-output-does-not-work)
   - [Playback on videos is too fast](#playback-on-videos-is-too-fast)
+- [Latest build logs](#latest-build-logs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
