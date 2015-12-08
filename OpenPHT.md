@@ -34,6 +34,10 @@ OpenPHT is a community driven fork of Plex Home Theater. While Plex Media Player
 * [OpenPHT upstream issue tracking](https://github.com/RasPlex/OpenPHT/issues/10)
 * [OpenPHT forums](https://forums.plex.tv/categories/openpht)
 
+# Packaging links
+* [debian set](https://github.com/ProfessorKaos64/SteamOS-Tools-Packaging/tree/brewmaster/openpht)
+* [build script](https://github.com/ProfessorKaos64/SteamOS-Tools-Packaging/blob/brewmaster/build-openpht.sh)
+
 ##Installation via traditional apt-get
 
 ```
