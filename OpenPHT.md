@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About / WARNING!](#about--warning)
+- [OpenPHT open testing and feeback](#openpht-open-testing-and-feeback)
+- [Information](#information)
+  - [Installation via traditional apt-get](#installation-via-traditional-apt-get)
+  - [Manual installation to test](#manual-installation-to-test)
+- [Current issues](#current-issues)
+  - [Playback on videos is too fast](#playback-on-videos-is-too-fast)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About / WARNING!
 This page text is temporary for now. This package is currently undergoing testing. Use at your own risk!
 
