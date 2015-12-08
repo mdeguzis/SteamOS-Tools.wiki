@@ -10,6 +10,7 @@
 - [Test Hardware](#test-hardware)
   - [Test setup 1](#test-setup-1)
 - [Current issues](#current-issues)
+  - [HDMI output does not work](#hdmi-output-does-not-work)
   - [Playback on videos is too fast](#playback-on-videos-is-too-fast)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
