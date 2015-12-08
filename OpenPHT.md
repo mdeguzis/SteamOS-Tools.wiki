@@ -56,7 +56,7 @@ Please make a proper backup before testing. Due to the amount of odd packaging s
 # Current issues
 
 ## HDMI output does not work
-* See the 2nd issue below as well. This likely points to some kind of issue with libcec. Any help on correcting this is greatly appreciated. Due to this bug, video is not synced, and plays at 2-3x speed.
+* See the 2nd issue below as well. This likely points to some kind of issue with [libcec](http://elinux.org/CEC_%28Consumer_Electronics_Control%29_over_HDMI). Any help on correcting this is greatly appreciated. Due to this bug, video is not synced, and plays at 2-3x speed.
 
 ## Playback on videos is too fast
 * Possible fix 1: Chang the playback from automatic to transcoded
@@ -65,3 +65,5 @@ Please make a proper backup before testing. Due to the amount of odd packaging s
 Notes from PK:  
 In brief testing, correcting my HDMI output to Analog Stereo solved the playback for me.
 
+# Latest build logs
+* [20151207 - openpht_20151207+git+bsos-1_amd64.deb] - PENDING
