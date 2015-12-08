@@ -18,6 +18,9 @@
 # About / WARNING!
 This page text is temporary for now. This package is currently undergoing testing. Use at your own risk!
 
+# What is OpenPHT?
+OpenPHT is a community driven fork of Plex Home Theater 
+
 # OpenPHT open testing and feeback
 
 'openpht_20151207+git+bsos-1_amd64.deb' has been synced to brewmaster_testing dist for testing. Once you enable the testing repo, you can install it, or grab the deb from here. I advise installing the deb with gdebi if you choose that route. Getting to this point was quite a struggle (being a novice to packaging myself), but the application seems to launch to the setup screen. Further testing is needed. This has been built against the OpenPHT GitHub repository.
