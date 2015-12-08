@@ -11,8 +11,8 @@
 - [Test Hardware](#test-hardware)
   - [Test setup 1](#test-setup-1)
 - [Current issues](#current-issues)
-  - [HDMI Audio output does not work](#hdmi-audio-output-does-not-work)
-  - [Playback on videos is too fast](#playback-on-videos-is-too-fast)
+  - [Issue 1: HDMI Audio output does not work](#issue-1-hdmi-audio-output-does-not-work)
+  - [Issue 2: Playback on videos is too fast](#issue-2-playback-on-videos-is-too-fast)
 - [Latest build logs](#latest-build-logs)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
