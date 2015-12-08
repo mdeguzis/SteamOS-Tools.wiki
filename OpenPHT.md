@@ -56,7 +56,7 @@ Please make a proper backup before testing. Due to the amount of odd packaging s
 # Current issues
 
 ## HDMI output does not work
-* See the 2nd issue below as well. This likely points to some kind of issue with [libcec](http://elinux.org/CEC_%28Consumer_Electronics_Control%29_over_HDMI). Any help on correcting this is greatly appreciated. Due to this bug, video is not synced, and plays at 2-3x speed.
+* See the 2nd issue below as well. This likely points to some kind of issue with [libcec](http://elinux.org/CEC_%28Consumer_Electronics_Control%29_over_HDMI). Any help on correcting this is greatly appreciated. Due to this bug, video is not synced, and plays at 2-3x speed. Audio will play over the HDMI cable to* my integrated speakers on my monitor, but only if the analog output mode is selected in OpenPHT's settings.
 
 ## Playback on videos is too fast
 * Possible fix 1: Chang the playback from automatic to transcoded
