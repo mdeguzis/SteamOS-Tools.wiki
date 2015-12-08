@@ -69,8 +69,10 @@ In further testing, HDMI output was selected, and no audio would work. It was fo
 
 Please review these settings
 * OpenPHT > Preferences > (gear icon) > Audio Output
+* Check Audio output channels
 * Check Audio output selection
 * Check the Audio output _device_
+* Check the Passthrough output device
 
 ## Issue 2: Playback on videos is too fast
 Please try the following
