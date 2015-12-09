@@ -74,7 +74,7 @@ Packages last checked for updates: 20151001
 |dolphin-emu-master|Vivid|4.0+git+r70~10|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin (daily build)|
 |emulationstation|source|20151025+git|[git](https://github.com/Aloshi/EmulationStation)|Emulator front-end|
 |libretro-*|Vivid|multiple|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
-|pcsx2.snapshot|Vivid|1.3.1~git20151207|[Launchpad](hhttps://launchpad.net/~pcsx2-team/+archive/ubuntu/pcsx2-daily)|PS2 Emulator|
+|pcsx2-unstable[<sup>5</sup>](#cite5)|source|1.3.1~git20151207|[Launchpad](https://github.com/PCSX2/pcsx2)|PS2 Emulator|
 |ppsspp-qt|Vivid|1.0.1+r45|[Launchpad](https://launchpad.net/~ppsspp/+archive/ubuntu/stable)|PPSSPP Emulator|
 |retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) |RetroArch |
 |sm-ssc[<sup>2</sup>](#cite2)|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
@@ -125,3 +125,4 @@ Ubuntu packages are not "PPA's" so example deb-src lines are:
 2. <a name="cite2"></a>[GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
 3. <a name="cite3"></a>Binary only package, no source code available
 4. <a name="cite4"></a>Requires FFMPEG to build from source
+5. <a name="cite5"></a>Warning: This build is a "daily" (when I have time) build of the latest PCSX2 git source code. 
