@@ -55,8 +55,8 @@ This assumes you have enabled mouse control for the web app in question for supp
 ## Gamepad 
 * Left Joystick (Up/Down/Left/Right) - Move mouse cursor
 * Right Joystick (Up/Down/Left/Right) - Scroll wheel
-* A/LB/cross - Mouse left button
-* B/RB/circle - Mouse right button
+* A/RB/cross - Mouse left button
+* B/LB/circle - Mouse right button
 * X/square - Spacebar (useful for pausing fullscreen videos)
 * Y/triange - Esc (useful for exiting fullscreen mode on videos)
 * Dpad (left/right) - backward or forward page navigation
