@@ -18,7 +18,7 @@
 This script installs the necessary packages for pairing Sony Dualshcok 3 PS3 Controllers, 
 and subsequently attempts to pair them.
 
-# BlueZ method
+# BlueZ method (preferred)
 ***
 Pairing using the included bluez package is below.
 
