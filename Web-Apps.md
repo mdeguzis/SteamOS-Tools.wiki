@@ -69,6 +69,9 @@ This assumes you have enabled mouse control for the web app in question for supp
 
 <a name="keyboard"></a>
 ##Keyoard
+Nothing is altered with respect to common keyboard controls. You can find the standard controls for Google Chrome (the back-end) at [this page](https://support.google.com/chrome/answer/157179?hl=en). Only gamepad controls are given and configured above to augment and allow usage via those devices.
+
+Of special note:
 * `CTRL+W` will close the current tab (recommended).
 * `CTRL+SHIFT+W` will close the current window.
 
