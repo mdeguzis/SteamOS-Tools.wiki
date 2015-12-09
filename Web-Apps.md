@@ -62,7 +62,7 @@ This assumes you have enabled mouse control for the web app in question for supp
 * Dpad (left/right) - backward or forward page navigation
 * Dpad (left/right/up/down) - Digital button navigation with 
 * R3 (right stick click) - Reset zoom status to default view. 
-* Back button - Exit web app
+* Back button / Share (PS4) - Exit web app
 * LT/L2 -Zoom out
 * RT/R2 - Zoom in
 * R3/Right stick click - Reset zoom position to default.
