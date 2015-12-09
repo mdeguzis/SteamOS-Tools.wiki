@@ -35,7 +35,7 @@ Pairing using the included bluez package is below.
 * Start the pairing process by pressing Share + the PS button and hold the 2 buttons for a few seconds until the front LED rapidly flashes
 * In the Bluetooth window, you will see the controller show up if the device is discovered.
 * Click on the device to pair it
-* In my case, I had to reboot in order for Steam to see the controller and utilize it properly.
+* In my case, I had to reboot in order for Steam to see the controller and utilize it properly. Restarting Steam manually will work, but it is better to be safe and perform a clean restart.
 
 A video tutorial can be found at the [[Videos-and-Tutorials]] wiki page.
 
