@@ -42,10 +42,9 @@ Packages last checked for updates: 20151001
 |antimicro|source|2.20.2+git+bsos2|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
 |afpfs-ng|source|0.8.1+git+bsos|[git](https://github.com/simonvetter/afpfs-ng)|Apple protocol|
 | chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
-| cmake | source| 20151025+git | [git](https://cmake.org/cmake.git)| cmake (For PMP builds)|
+| cmake | source| 3.4.1+git | [git](https://cmake.org/cmake.git)| cmake (For PMP builds)|
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 |kodi|source|15.2|[GitHub](https://github.com/xbmc/xbmc)| Kodi 15.2 "Isengard"|
-|plexhometheater |Trusty |1.4.1.469|[Launchpad](https://launchpad.net/~plexapp/+archive/ubuntu/plexht)   | Plex Home Theater |
 |lgogdownloader|source|2.26+git+bsos|[git](https://github.com/Sude-/lgogdownloader)|unofficial GOG downloader|
 |libafpclient|source|0.8.1+git+bsos|[git](https://github.com/simonvetter/afpfs-ng)|Apple protocol|
 |libcec|source| 3.0.1+git|[git](https://github.com/Pulse-Eight/libcec)|library|
@@ -56,8 +55,8 @@ Packages last checked for updates: 20151001
 |mpv|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|CLI Media Player|
 |mpv-build-deps|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|Build deps for mpv|
 | native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
-|obs-studio|source|0.12.2+git|[git](https://github.com/jp9000/obs-studio)|Broadcasting program|
-|python-speedtest-cli|source|20151006+git|[git](https://github.com/sivel/speedtest-cli)| Network speed test |
+|obs-studio|source|0.12.3+git|[git](https://github.com/jp9000/obs-studio)|Broadcasting program|
+|python-speedtest-cli|source|20151209+git|[git](https://github.com/sivel/speedtest-cli)| Network speed test |
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
 |shairplay|source|0.9.0+git+bsos-1|[git](https://github.com/juhovh/shairplay) |AirPlay server implementation|
 |simplescreenrecorder|source|0.3.6+git+SteamOS2|[git](https://github.com/MaartenBaert/ssr) |Simple Screen Recorder|
@@ -70,12 +69,12 @@ Packages last checked for updates: 20151001
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
-|dolphin-emu|Vivid|5.0~rc-34-9~13|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin Emulator (stable)|
-|dolphin-emu-master|Vivid|4.0+git+r70~10|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin (daily build)|
+|dolphin-emu|Vivid|5.0~rc-34-9~13~ubuntu15.04.1 |[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin Emulator (stable)|
+|dolphin-emu-master|Vivid|5.0+git+r81~13|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin (daily build)|
 |emulationstation|source|20151025+git|[git](https://github.com/Aloshi/EmulationStation)|Emulator front-end|
 |libretro-*|Vivid|multiple|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
 |pcsx2-unstable[<sup>5</sup>](#cite5)|source|1.3.1~git20151207|[Launchpad](https://github.com/PCSX2/pcsx2)|PS2 Emulator|
-|ppsspp-qt|Vivid|1.0.1+r45|[Launchpad](https://launchpad.net/~ppsspp/+archive/ubuntu/stable)|PPSSPP Emulator|
+|ppsspp-qt|source|1.1.1+git+bsos|[git](https://github.com/hrydgard/ppsspp|PPSSPP Emulator|
 |retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) |RetroArch |
 |sm-ssc[<sup>2</sup>](#cite2)|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
 |snis|source|20151122+git+SteamOS2|[GitHub](https://github.com/smcameron/space-nerds-in-space)|Space Nerds In Space|
