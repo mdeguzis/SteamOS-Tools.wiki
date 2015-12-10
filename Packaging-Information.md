@@ -77,7 +77,7 @@ Packages last checked for updates: 20151001
 |ppsspp-qt|source|1.1.1+git+bsos|[git](https://github.com/hrydgard/ppsspp)|PPSSPP Emulator|
 |retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) |RetroArch |
 |sm-ssc[<sup>2</sup>](#cite2)|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
-|snis|source|20151207+git+bsos|[GitHub](https://github.com/smcameron/space-nerds-in-space)|Space Nerds In Space|
+|snis|source|20151207+git+bsos|[git](https://github.com/smcameron/space-nerds-in-space)|Space Nerds In Space|
 
 # SteamOS brewmaster_testing
 ***
