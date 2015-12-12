@@ -51,6 +51,7 @@ Packages last checked for updates: 20151001
 |libplatform |source|1 1.0.10+git|[git](https://github.com/Pulse-Eight/platform/) |library |
 |libkodiplatform |source|16.0.0+git|[git](https://github.com/xbmc/kodi-platform) |library |
 |libshairplay0|source|0.9.0+git+bsos-1|[git](https://github.com/juhovh/shairplay) |AirPlay server implementation|
+|lutris|source|0.3.7+git+bsos|[git](https://github.com/lutris) |Open gaming platform|
 |mpv|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|CLI Media Player|
 |mpv-build-deps|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|Build deps for mpv|
 | native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
