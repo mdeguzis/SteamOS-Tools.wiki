@@ -21,14 +21,15 @@ cable for your PS3 controller to pair it to the bluetooth receiver ([example](ht
  
 ### Usage
 
-Install and run the script using the following command:
+If you have not cloned SteamOS-Tools before:
 ```
+git clone https://github.com/ProfessorKaos64/SteamOS-Tools
+cd SteamOS-Tools/utilties
 ./pair-ps3-bluetooth.sh
 ```
 
-Alternatively, and ideally, clone the repo for easy updates
+Otherwise, install and run the script using the following command:
 ```
-git clone https://github.com/ProfessorKaos64/SteamOS-Tools
 cd SteamOS-Tools/utilties
 ./pair-ps3-bluetooth.sh
 ```
