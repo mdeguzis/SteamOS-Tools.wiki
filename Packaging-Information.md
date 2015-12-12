@@ -42,7 +42,6 @@ Packages last checked for updates: 20151001
 |antimicro|source|2.20.2+git+bsos2|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
 |afpfs-ng|source|0.8.1+git+bsos|[git](https://github.com/simonvetter/afpfs-ng)|Apple protocol|
 | chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
-| cmake | source| 3.4.1+git | [git](https://cmake.org/cmake.git)| cmake (For PMP builds)|
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 |kodi|source|15.2|[GitHub](https://github.com/xbmc/xbmc)| Kodi 15.2 "Isengard"|
 |lgogdownloader|source|2.26+git+bsos|[git](https://github.com/Sude-/lgogdownloader)|unofficial GOG downloader|
@@ -85,7 +84,7 @@ Packages last checked for updates: 20151001
 
 |   package name   |      release     |  version |         link                          | Short description | 
 |------------------|------------------|----------|---------------------------------------|-------------------|
-| Kodi |source| 16.0b3-Jarvis | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
+| Kodi |source| kodi_16.0~git20151211 | [git](https://github.com/xbmc/xbmc)| Kodi 16.0b3-Jarvis |
 |libretro* |source|20151203+git+bsos|[git](https://github.com/libretro/RetroArch) |RetroArch |
 |retroarch |source|1.2.2+git+bsos|[git](https://github.com/libretro/RetroArch) |RetroArch cores|
 |retroarch-assets |source|0.1+git+bsos1|[git](https://github.com/libretro/retroarch-assets) |RetroArch |
