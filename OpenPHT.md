@@ -2,9 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [About / WARNING!](#about--warning)
-- [What is OpenPHT?](#what-is-openpht)
-- [OpenPHT open testing and feeback](#openpht-open-testing-and-feeback)
+- [About](#about)
 - [Information](#information)
 - [Packaging links](#packaging-links)
   - [Installation via traditional apt-get](#installation-via-traditional-apt-get)
@@ -18,15 +16,8 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# About / WARNING!
-This page text is temporary for now. This package is currently undergoing testing. Use at your own risk!
-
-# What is OpenPHT?
+# About 
 OpenPHT is a community driven fork of Plex Home Theater. While Plex Media Player is being developed, it requires very new packages, and is difficult to build for. OpenPHT aims to keep the PHT dream alive. 
-
-# OpenPHT open testing and feeback
-
-'openpht_20151207+git+bsos-1_amd64.deb' has been synced to brewmaster_testing dist for testing. Once you enable the testing repo, you can install it, or grab the deb from here. I advise installing the deb with gdebi if you choose that route. Getting to this point was quite a struggle (being a novice to packaging myself), but the application seems to launch to the setup screen. Further testing is needed. This has been built against the OpenPHT GitHub repository.
 
 # Information
 * [OpenPHT upstream](https://github.com/RasPlex/OpenPHT)
