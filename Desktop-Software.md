@@ -80,12 +80,6 @@ Installs a some Linux games that you can then add to Steam via the "add non-Stea
 `gaming-tools`         
 Installs some gaming tools, such as jstest, WINE, and more.
 
-`plex`      
-Kicks off an automated script to install Plex Home Theater  
-
-`retroarch`  
-Installs Retroarch and available cores using rebuilt packages from the [Libretro/stable](https://launchpad.net/~libretro/+archive/ubuntu/stable) Ubuntu PPA with post installation configuration attached.
-
 `retroarch-src`  
 Installs prerequisite packages for compiling emulation packages from source and then compiles and builds libretro packages from source (will take some time to install). See the [script header](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/master/scriptmodules/emu-from-source.shinc) for the latest test stats on build time.
 
@@ -97,9 +91,6 @@ Installs package(s) specifified from Alchemist/Wheezy. You can specify any numbe
 
 `webapp`  
 Installs Chrome and configures "web apps" to be used in SteamOS BPM, controlled using a controller
-
-`xbox-bindings`      
-Installs the nice set of controller bindings from [Sharkwouter](https://github.com/sharkwouter) and his [VaporOS 2](https://steamcommunity.com/groups/steamuniverse/discussions/1/612823460253620427/) SteamOS variant
 
 # Warning regarding the retroarch-src type and kodi-src
 ***
