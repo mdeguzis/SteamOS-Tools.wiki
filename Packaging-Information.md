@@ -63,6 +63,7 @@ Packages last checked for updates: 20151001
 |skype[<sup>1</sup>](#cite1)|Vivid|4.3.0.37|[deb-src](deb-src http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
 |spotify-client[<sup>3</sup>](#cite2)|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)| Music service |
 |taglib|source|1.9.1|[git](https://github.com/taglib) |Audio Meta-Data Library |
+|vaporos-binds-xbox360[<sup>6</sup>](#cite6)|binary|1.0_all|[link](https://github.com/sharkwouter/vaporos/raw/master/pool/main/v/vaporos-binds-xbox360) |Xbox 360 bindings|
 
 # SteamOS brewmaster games
 ***
@@ -124,3 +125,4 @@ Ubuntu packages are not "PPA's" so example deb-src lines are:
 3. <a name="cite3"></a>Binary only package, no source code available
 4. <a name="cite4"></a>Requires FFMPEG to build from source
 5. <a name="cite5"></a>Warning: This build is a "daily" (when I have time) build of the latest PCSX2 git source code. 
+5. <a name="cite6"></a>Please be advised this package no longer provides gamepad control of script functions placed in /usr/bin. However, the scripts are still useful. Please see [this](https://github.com/ValveSoftware/SteamOS/issues/339) upstream issues ticket.
