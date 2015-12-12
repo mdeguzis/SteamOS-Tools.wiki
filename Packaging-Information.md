@@ -56,6 +56,7 @@ Packages last checked for updates: 20151001
 |mpv-build-deps|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|Build deps for mpv|
 | native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |obs-studio|source|0.12.3+git|[git](https://github.com/jp9000/obs-studio)|Broadcasting program|
+|openpht|source|20151207+git+bsos-1|[git](https://github.com/RasPlex/OpenPHT) |Community fork of PHT |
 |python-speedtest-cli|source|20151209+git|[git](https://github.com/sivel/speedtest-cli)| Network speed test |
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
 |shairplay|source|0.9.0+git+bsos-1|[git](https://github.com/juhovh/shairplay) |AirPlay server implementation|
@@ -86,7 +87,6 @@ Packages last checked for updates: 20151001
 |------------------|------------------|----------|---------------------------------------|-------------------|
 | Kodi |source| 16.0b3-Jarvis | [git](https://github.com/xbmc/xbmc)| Kodi Media Center|
 |libretro* |source|20151203+git+bsos|[git](https://github.com/libretro/RetroArch) |RetroArch |
-|openpht|source|20151207+git+bsos-1|[git](https://github.com/RasPlex/OpenPHT) |Community fork of PHT |
 |retroarch |source|1.2.2+git+bsos|[git](https://github.com/libretro/RetroArch) |RetroArch cores|
 |retroarch-assets |source|0.1+git+bsos1|[git](https://github.com/libretro/retroarch-assets) |RetroArch |
 |retroarch-cg2glsl |source|1.2.2+git+bsos|[git](https://github.com/libretro/RetroArch) |RetroArch |
