@@ -66,6 +66,7 @@ This section describes what each directory is on a general level.
 
 # Upcoming Planned Features
 
+* Add some missing emulators
 * Figure out a method to use obs-studio in SteamOS BPM.
 * Add docker images for SteamOS brewmaster. See [here](https://docs.docker.com/engine/articles/baseimages/)
 * A lot of code cleanup for bash code
@@ -74,7 +75,6 @@ This section describes what each directory is on a general level.
   * The aim would be to launch a front-end from one shortcut vs. having 100/1000 tiles to scroll through in BPM.
   * Setup configuration files for common controllers, making it as seamless as possible and remove guesswork for user.
 * Display rate tool for Steam session (steamcompmgr)? Possibly some sort of `xrandr --output DVI-I-1 --mode 1920x1080 --rate 144` script.
-* Add a build of the new [Plex Media Player](https://github.com/plexinc/plex-media-player) application to brewmaster_testing
 
 <a name="requests"></a>
 ***
