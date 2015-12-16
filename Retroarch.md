@@ -27,6 +27,16 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+# About
+[Retroarch](https://github.com/libretro/RetroArch) is the reference frontend for the libretro API. Popular examples of implementations for this API includes videogame system emulators and game engines, but also more generalized 3D programs. These programs are instantiated as dynamic libraries. We refer to these as "libretro cores".
+
+"libretro" is an API that exposes generic audio/video/input callbacks. A frontend for libretro (such as RetroArch) handles video output, audio output, input and application lifecycle. A libretro core written in portable C or C++ can run seamlessly on many platforms with very little/no porting effort.
+
+While RetroArch is the reference frontend for libretro, several other projects have used the libretro interface to include support for emulators and/or game engines. libretro is completely open and free for anyone to use.
+
+**Note:**  
+You can also find _great_ information about Retroarch, the emulators themselves, and more, at the [RetroPie wiki](https://github.com/RetroPie/RetroPie-Setup/wiki)/
+
 # Warning
 Please ensure you have the Debian and Libregeek repositories added. You can reference the main README.md file for complete details.
 
