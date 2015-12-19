@@ -51,6 +51,8 @@ Packages last checked for updates: 20151001
 |libplatform |source|1 1.0.10+git|[git](https://github.com/Pulse-Eight/platform/) |library |
 |libkodiplatform |source|16.0.0+git|[git](https://github.com/xbmc/kodi-platform) |library |
 |libshairplay0|source|0.9.0+git+bsos-1|[git](https://github.com/juhovh/shairplay) |AirPlay server implementation|
+|libxwiimote-dev|source|20151218+git+bsos-1|[git](https://github.com/BrainTech/xwiimote) |xwiimote dev files|
+|libxwiimote-dev|source|20151218+git+bsos-1|[git](https://github.com/BrainTech/xwiimote) |runtime library files|
 |lutris|source|0.3.7+git+bsos|[git](https://github.com/lutris) |Open gaming platform|
 |mpv|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|CLI Media Player|
 |mpv-build-deps|source|0.11.0|[git](https://github.com/mpv-player/mpv-build")|Build deps for mpv|
@@ -65,6 +67,7 @@ Packages last checked for updates: 20151001
 |spotify-client[<sup>3</sup>](#cite2)|Unknown|0.9.17.1|[binary only](deb http://repository.spotify.com/ stable non-free)| Music service |
 |taglib|source|1.9.1|[git](https://github.com/taglib) |Audio Meta-Data Library |
 |vaporos-binds-xbox360[<sup>6</sup>](#cite6)|binary|1.0_all|[link](https://github.com/sharkwouter/vaporos/raw/master/pool/main/v/vaporos-binds-xbox360) |Xbox 360 bindings|
+|xwiimote|source|20151218+git+bsos-1|[git](https://github.com/BrainTech/xwiimote) |Wii/WiiU device driver|
 
 # SteamOS brewmaster games
 ***
