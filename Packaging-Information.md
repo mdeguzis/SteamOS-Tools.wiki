@@ -19,7 +19,32 @@ This page will hold detailed information on builds for source code, deb packages
 Packages last checked for updates: 20151001
 
 # Package listings
-Please see the distribution lists in the root of http://packages.libregeek.org/SteamOS-Tools/package_lists/ for a list of packages and which releases they belong to. This is updated each time the pool is synced. Maintaining a separate list was beginning to take too much time. There will be a list in this directory that contains packages still sourced by PPA's.
+Please see the distribution lists in the root of http://packages.libregeek.org/SteamOS-Tools/package_lists/ for a list of packages and which releases they belong to. This is updated each time the pool is synced. Maintaining a separate list was beginning to take too much time. There is a list below that contains packages still sourced by PPA's. Source built package build scripts contain the upsteam source details.
+
+# Packages sourced by PPA's
+Below is a list of packages built only from PPAs. This list is maintained to keep track of PPA source links.
+
+brewmaster
+
+|   package name   |      release     |    version    |           link             | Short description | 
+|------------------|------------------|---------------|----------------------------|-------------------|
+| chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
+|ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
+| native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
+|skype[<sup>1</sup>](#cite1)|Vivid|4.3.0.37|[deb-src](deb-src http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
+
+brewmaster_games
+
+|   package name   |      release     |    version    |           link             | Short description | 
+|------------------|------------------|---------------|----------------------------|-------------------|
+|dolphin-emu|Vivid|5.0~rc-34-9~13|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin Emulator (stable)|
+|dolphin-emu-master|Vivid|5.0+git+r81~13|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin (daily build)|
+|emulationstation|source|20151025+git|[git](https://github.com/Aloshi/EmulationStation)|Emulator front-end|
+|libretro-*|Vivid|multiple|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) | Libretro cores |
+|retroarch |Vivid|1.2.2|[Launchpad](https://launchpad.net/~libretro/+archive/ubuntu/stable) |RetroArch |
+|sm-ssc[<sup>2</sup>](#cite2)|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
+
+
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
