@@ -39,7 +39,7 @@ Packages last checked for updates: 20151001
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
-|antimicro|source|2.20.2+git+bsos2|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
+|antimicro|source|2.20.2+git+bsos3|[GitHub](https://github.com/Ryochan7/antimicro)|Antimicro|
 |afpfs-ng|source|0.8.1+git+bsos|[git](https://github.com/simonvetter/afpfs-ng)|Apple protocol|
 | chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
@@ -59,6 +59,7 @@ Packages last checked for updates: 20151001
 | native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |obs-studio|source|0.12.3+git|[git](https://github.com/jp9000/obs-studio)|Broadcasting program|
 |openpht|source|20151207+git+bsos-1|[git](https://github.com/RasPlex/OpenPHT) |Community fork of PHT |
+|pastebinit|source|1.4+git+bsos-1|[git](https://github.com/ProfessorKaos64/pastebinit)| patched pastebin |
 |python-speedtest-cli|source|20151209+git|[git](https://github.com/sivel/speedtest-cli)| Network speed test |
 |qtsixa |source|20151027+git|[git](https://github.com/arcsur/qtsixa) |QTSixa |
 |shairplay|source|0.9.0+git+bsos-1|[git](https://github.com/juhovh/shairplay) |AirPlay server implementation|
