@@ -77,7 +77,3 @@ Ubuntu packages are not "PPA's" so example deb-src lines are:
 
 1. <a name="cite1"></a>While the source code of the main Skype client is available for rebuild, the core package "skype-bin" is not.
 2. <a name="cite2"></a>[GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
-3. <a name="cite3"></a>Binary only package, no source code available
-4. <a name="cite4"></a>Requires FFMPEG to build from source
-5. <a name="cite5"></a>Warning: This build is a "daily" (when I have time) build of the latest PCSX2 git source code. 
-5. <a name="cite6"></a>Please be advised this package no longer provides gamepad control of script functions placed in /usr/bin. However, the scripts are still useful. Please see [this](https://github.com/ValveSoftware/SteamOS/issues/339) upstream issues ticket.
