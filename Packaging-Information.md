@@ -3,11 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
-- [SteamOS alchemist](#steamos-alchemist)
-- [SteamOS alchemist_testing](#steamos-alchemist_testing)
-- [SteamOS brewmaster main](#steamos-brewmaster-main)
-- [SteamOS brewmaster games](#steamos-brewmaster-games)
-- [SteamOS brewmaster_testing](#steamos-brewmaster_testing)
+- [Package listings](#package-listings)
 - [Notes regarding Ubuntu vs. Debian releases](#notes-regarding-ubuntu-vs-debian-releases)
 - [Known external deb-src URLs and GPG key strings](#known-external-deb-src-urls-and-gpg-key-strings)
   - [Ubuntu packages](#ubuntu-packages)
