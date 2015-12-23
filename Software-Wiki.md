@@ -37,14 +37,23 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 * [List of packages hosted on LibreGeek](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information)
 
 ## Games / Gaming
+* EmulationSstation
+* Dolphin
+* Lutris
+* PCSX2
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
+* Space Nerds In Space
+* Stepmania
 
 ## Media
 * [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
 * [Kodi Media Center](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi)
+* MPV (git)
+* OBS-Studio
 * [OpenPHT](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/OpenPHT)
 * Plex Media Player (pending build)
 * [Samba Shares](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Connecting-to-Samba-shares)
+* Skype
 * [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
 
 ## Miscellaneous
@@ -53,11 +62,14 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 * [VMware setup notes](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
 
 ## Utilities
-* [Test Environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
+* DS4drv
 * [On-screen FPS stats](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Viewing-FPS-Stats)
 * [Pairing PS3 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS3-controllers)
 * [Pairing PS4 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS4-controllers)
+* Qtsixa
 * [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
 * [SteamOS Mega Downloader](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Mega-Downloader)
 * [SteamOS stats tool](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-stats-tool)
+* [Test Environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
 * [Transferring ROMs to SteamOS](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Transferring-ROMs-to-SteamOS)
+* Xwiimote
