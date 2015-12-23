@@ -42,7 +42,8 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 ## Media
 * [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
 * [Kodi Media Center](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi)
-* [OpenPHT (early testing)](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/OpenPHT)
+* [OpenPHT](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/OpenPHT)
+* Plex Media Player (pending build)
 * [Samba Shares](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Connecting-to-Samba-shares)
 * [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
 
