@@ -19,7 +19,7 @@ Running [Lutris](http://lutris.net) games from [Steam](http://store.steampowered
 3. Right click on the new "lutris" shortcut and select *Properties*
 4. Rename the title to the name of the game you would like to add. For example: [`SuperTux`](https://lutris.net/games/supertux/)
 5. Set the launch options to `lutris:supertux`, where [`supertux`](https://lutris.net/games/supertux/) is the slug of the game, found in the URL of the game on the [Lutris website](https://lutris.net)
-6. Add an icon from either [Steam Banners](http://steambanners.booru.org/) or [TheGamesDB](http://thegamesdb.net/)
+6. Add an icon from either [Steam Banners](http://steambanners.booru.org/), [/r/steamgrid](https://reddit.com/r/steamgrid), or [TheGamesDB](http://thegamesdb.net/)
 
 # Kodi integration
 Rob Loach, a Steam community member, Redditor, and Lutris aficionado, recently worked out integration of Lutris into Kodi. This is a work in progress, and will not currently work with the master tree of Lutris until the pull request is merged. This integration may be worked into SteamOS-Tools, but the decision on how, or if, has yet to be decided.
