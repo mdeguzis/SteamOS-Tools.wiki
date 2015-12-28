@@ -39,7 +39,7 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 ## Games / Gaming
 * EmulationSstation
 * Dolphin
-* Lutris
+* [Lutris](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Lutris)
 * PCSX2
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
 * Space Nerds In Space
