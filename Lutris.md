@@ -26,19 +26,29 @@ Rob Loach, a Steam community member, Redditor, and Lutris aficionado, recently w
 
 ## Install
 
-1. Download the addon to `~/.kodi/addons/script.lutris/`
-  ```
-  git clone https://github.com/RobLoach/script.lutris.git ~/.kodi/addons/script.lutris
-  ```
+1. Download the addon
+```
+git clone https://github.com/RobLoach/script.lutris.git /tmp/script.lutris
+```
 
-2. Enable the addon in Kodi
-  ```
-  System -> Addons -> Program add-ons -> Lutris -> Enable
-  ```
+2. Move file into steam user account location, 
+```
+sudo mv /tmp/script.lutris /home/steam/.kodi/addons
+```
 
-3. Configure the addon to ensure the Lutris executable is correct
+3. Correct owner/permissions 
+```
+sudo chown steam:steam /home/steam/.kodi/addons/script.lutris
+```
 
-4. This requires [Lutris JSON support](https://github.com/lutris/lutris/pull/240), so get @strycore to merge it and make a Lutris release
+4. Enable the addon in Kodi
+```
+System -> Addons -> Program add-ons -> Lutris -> Enable
+```
+
+5. Configure the addon to ensure the Lutris executable is correct
+
+6. This requires [Lutris JSON support](https://github.com/lutris/lutris/pull/240), so get @strycore to merge it and make a Lutris release
 
 ## About
 
