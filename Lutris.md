@@ -26,29 +26,30 @@ Rob Loach, a Steam community member, Redditor, and Lutris aficionado, recently w
 
 ## Install
 
-1. Download the addon
+1. Switch to the "steam" user from a terminal window (make sure you have the [password set](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Setting-steam-and-desktop-user-passwords))
+
   ```
-  git clone https://github.com/RobLoach/script.lutris.git /tmp/script.lutris
+  su - steam
   ```
 
-2. Move file into steam user account location, 
+2. Download the addon to `~/.kodi/addons/script.lutris/`
   ```
-  sudo mv /tmp/script.lutris /home/steam/.kodi/addons
-  ```
-
-3. Correct owner/permissions 
-  ```
-  sudo chown steam:steam /home/steam/.kodi/addons/script.lutris
+  git clone https://github.com/RobLoach/script.lutris.git ~/.kodi/addons/script.lutris
   ```
 
-4. Enable the addon in Kodi
+3. Enable the addon in Kodi
   ```
   System -> Addons -> Program add-ons -> Lutris -> Enable
   ```
 
-5. Configure the addon to ensure the Lutris executable is correct
+4. Configure the addon to ensure the Lutris executable is correct
 
-6. This requires [Lutris JSON support](https://github.com/lutris/lutris/pull/240), so get @strycore to merge it and make a Lutris release
+5. This requires [Lutris JSON support](https://github.com/lutris/lutris/pull/240), so get @strycore to merge it and make a Lutris release
+
+6. Switch back to the desktop user (optional, if need be)
+  ```
+  su - desktop
+  ```
 
 ## About
 
