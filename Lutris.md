@@ -24,6 +24,8 @@ Running [Lutris](http://lutris.net) games from [Steam](http://store.steampowered
 # Kodi integration
 Rob Loach, a Steam community member, Redditor, and Lutris aficionado, recently worked out integration of Lutris into Kodi. This is a work in progress, and will not currently work with the master tree of Lutris until the pull request is merged. This integration may be worked into SteamOS-Tools, but the decision on how, or if, has yet to be decided.
 
+The steps performed below are done as the Steam user to minimize cleanup. Otherwise, you will need to correct the owner and permissions of folders (basic use of sudo will apply the root user to a folder).
+
 ## Install
 
 1. Switch to the "steam" user from a terminal window (make sure you have the [password set](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Setting-steam-and-desktop-user-passwords))
