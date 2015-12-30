@@ -68,11 +68,8 @@ installs basic Debian software (based on [Distrowatch](http://distrowatch.com/ta
 `extra`  
 installs extra softare based on feedback and personal preference  
 
-`emulation`          
-retroarch and associated emulators. (in-progress, debs need built)  
-
-`emulation-src-deps`            
-Packages required for [building](https://wiki.debian.org/CreatePackageFromPPA) Debian packages from emulator source code (e.g. ppa:libretro/stable). (in-progress)  
+`emulators`          
+Bulk set of emulators
 
 `games-pkg`           
 Installs a some Linux games that you can then add to Steam via the "add non-Steam game" option.
@@ -83,20 +80,11 @@ Installs some gaming tools, such as jstest, WINE, and more.
 `retroarch-src`  
 Installs prerequisite packages for compiling emulation packages from source and then compiles and builds libretro packages from source (will take some time to install). See the [script header](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/master/scriptmodules/emu-from-source.shinc) for the latest test stats on build time.
 
-`upnp-dlna`            
-packages required UPnP / DLNA streaming from a mobile device (experimental / in-progres)   
-
 `<pkg_name>`     
 Installs package(s) specifified from Alchemist/Wheezy. You can specify any number of space-delimited packages such as "pkg1 pkg2 pkg3".  
 
 `webapp`  
 Installs Chrome and configures "web apps" to be used in SteamOS BPM, controlled using a controller
-
-# Warning regarding the retroarch-src type and kodi-src
-***
-Installing retroarch and the emulators takes a very long time!. Please be aware of this before attempting the installation. Installing prerequisite packages, building Retorarch, and the libretro cores, is time-intensive. The MAME and MESS cores take up most of this time.
-
-The same overall warnings apply to building Kodi from source as well.
 
 ## Post build instructions for Retroarch
 ***
