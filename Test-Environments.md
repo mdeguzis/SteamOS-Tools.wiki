@@ -18,31 +18,11 @@ cd SteamOS-Tools/utilities/build-scripts
 
 ##### Releases 
 
-Releases (Debian type):       [wheezy | jessie]  
-Releases (SteamOS/Beta type): [alchemist | alchemist_beta | brewmaster | brewmaster_beta]
-
-# Using Docker
-***
-
-### About
-Builds a test Docker contain, image, or Dockerfile. 
-See: http://bit.ly/1GPw9lb (Digital Ocean Wiki) 
-
-This script is very much **in progress**! 
+Releases (debian type):       [wheezy | jessie]  
+Releases (steamOS/Beta type): [alchemist | alchemist_beta | brewmaster | brewmaster_beta]
  
 ### Usage
 
-Install and run the utility using the script file provided here:
-```
-./build-test-docker.sh
-```
-
-Alternatively, and ideally, clone the repo for easy updates
-```
-git clone https://github.com/ProfessorKaos64/SteamOS-Tools
-cd SteamOS-Tools/utilities/build-scripts
-./build-test-docker.sh
-```
 
 # Please note
 
