@@ -5,6 +5,7 @@
 1. Enable linux desktop in Settings -> Interface, then exit to desktop. 
 2. Run Terminal
 3. Run this command:
+
   ```
   gsettings set org.gnome.desktop.interface text-scaling-factor 1.0
   ```
