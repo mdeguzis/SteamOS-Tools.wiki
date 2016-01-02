@@ -35,13 +35,13 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 * [Adding Debian software](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
 * [SteamOS-Tools-specific software scripts](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Desktop-Software#usage)
 * [List of packages hosted on LibreGeek](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information)
+* [Tutorials and How-To](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Tutorials-and-How-To)
 
 ## Games / Gaming
 * EmulationSstation
 * Dolphin
 * [Lutris](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Lutris)
 * PCSX2
-* [Playing Steam for Windows Games On SteamOS](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Playing-Steam-for-Windows-Games-On-SteamOS)
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
 * Space Nerds In Space
 * Stepmania
