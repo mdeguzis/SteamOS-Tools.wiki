@@ -69,7 +69,7 @@ Start up Steam-POL on your desktop. You will notice that buttons are kind of "no
 
 ## Installing Steam for Windows (under POL):
 
-![POL-main](http://libregeek.org/steamos-tools/wiki/images/POL-main.png)
+![POL-main](http://libregeek.org/steamos-tools/wiki/images/POL-main-scaling-fixed.png)
 
 1. Click the + icon to Install
 2. Search for "steam"
