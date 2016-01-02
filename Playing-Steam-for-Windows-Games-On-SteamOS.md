@@ -34,6 +34,7 @@ This guide will instruct you on how to play games from the Steam (for Windows) c
 ***
 * [Skeleton / template script file](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/wine-launcher.skel)
 * [Desktop file template](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/Default.desktop)
+* [Desktop shortcut](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/Steam-POL.sh)
 
 # Set user passwords
 ***
