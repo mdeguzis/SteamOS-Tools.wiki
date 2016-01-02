@@ -1,4 +1,5 @@
 # About
+***
 This guide will instruct you on how to play games from the Steam (for Windows) client, using SteamOS. This process entails several components:
 * Debian sources
 * PlayOnLinux
@@ -6,11 +7,12 @@ This guide will instruct you on how to play games from the Steam (for Windows) c
 * Passing arguments to the virtual desktop to start the game under Steam (for Windows).
 
 # Key files
+***
 * [Skeleton / template script file](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/wine-launcher.skel)
 * [Desktop file template](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/Default.desktop)
 
 # Set user passwords
-
+***
 ## Ensure user passwords are set
 Set the desktop user password:
 ```
@@ -23,6 +25,7 @@ sudo passwd steam
 ```
 
 # Install the required software
+***
 This assumes you have added [Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
 ```
 sudo apt-get install playonlinux x11-utils
@@ -36,6 +39,7 @@ sudo cp SteamOS-Tools/cfgs/wine/Steam-POL.desktop $HOME/Desktop
 ```
 
 # Install Steam under the "steam" user with PlayOnLinux
+***
 Start up Steam-POL on your desktop. You will notice that buttons are kind of "not right," with the scaling off. This is how SteamOS desktop mode is setup for television use. In POL, the first button on the left is usually "OK," with the second being "Cancel."  If you wish to fix this (even temporarily), please see the [Fixing SteamOS Desktop Font Scaling](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Fixing-SteamOS-Desktop-Font-Scaling) wiki page. On that page, you will see examples of each window. If you chose to do this, you will likely need to reboot to have the scaling take full effect.
 
 ## Installing Steam for Windows (under POL):
@@ -61,9 +65,11 @@ Many games run much better under Wine 1.8 (as of 20160102). The  below instructi
 When you next start Steam under POL, it will upgrade the Wine bottle for use with this new version.
 
 # Install your games
+***
 Install any games you wish to use under Steam for PlayOnLinux. I highly recommend at least launching the game once while still in Steam under POL. Make _sure_ you also close Steam properly with Steam > Exit.
 
 # Adding your Steam-Wine games to SteamOS / BPM
+***
 
 ## Configuring the launcher
 
@@ -150,4 +156,5 @@ Categories=Game;
 The icon file can be a path to any artwork you wish to use. /r/steamgrid on Reddit is a fantastic resource for these images. Also, in a Google Image search, click the "Search Tools" tab and set the search size to exactly 460x215. This is the standard size for Steam images and you will be able to search for specific grid images much easier.
 
 # Demo test video
+***
 Coming soon!
