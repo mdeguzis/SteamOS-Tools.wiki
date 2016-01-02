@@ -180,6 +180,9 @@ Categories=Game;
 
 The icon file can be a path to any artwork you wish to use. /r/steamgrid on Reddit is a fantastic resource for these images. Also, in a Google Image search, click the "Search Tools" tab and set the search size to exactly 460x215. This is the standard size for Steam images and you will be able to search for specific grid images much easier.
 
+## Adding the game to SteamOS / BPM
+Ensure Steam under POL is closed properly, and exit POL. Click "Return to Steam." Navigate to Settings > Add Library Shortcut. Add your game.
+
 # Demo test video
 ***
 Coming soon!
