@@ -11,26 +11,16 @@ sudo nano /etc/lightdm/lightdm.conf
 Scroll the file until you find these two lines
 
 ```
-user-session=steamos
-autologin-user=steam
+#user-session=default
+#autologin-user=
 ```
 
-Comment them out like this
+Modify them to be:
 
 ```
-# user-session=steamos  
-# autologin-user=steam
+user-session=gnome-session  
+autologin-user=desktop
 ```
-
-Now when you reboot you'll see a login screen where you can do several things:
-
-1. To get to "desktop" account desktop
-Login: desktop; Password: the one created earlier;
-
-2. To get to "steam" account desktop (with access to regular Steam client)
-Login: steam; no password.
-
-3. To get to Big Picture Mode
 
 # Source
 This was sourced from the [Steam Community](http://steamcommunity.com/groups/steamuniverse/discussions/1/558749190419636800/)
