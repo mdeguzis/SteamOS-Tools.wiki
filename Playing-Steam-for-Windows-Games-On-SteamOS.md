@@ -5,7 +5,6 @@
 - [About](#about)
 - [Key files](#key-files)
 - [Set user passwords](#set-user-passwords)
-  - [Ensure user passwords are set](#ensure-user-passwords-are-set)
 - [Install the required software](#install-the-required-software)
 - [Install Steam under the "steam" user with PlayOnLinux](#install-steam-under-the-steam-user-with-playonlinux)
   - [Installing Steam for Windows (under POL):](#installing-steam-for-windows-under-pol)
@@ -38,7 +37,6 @@ This guide will instruct you on how to play games from the Steam (for Windows) c
 
 # Set user passwords
 ***
-## Ensure user passwords are set
 Set the desktop user password:
 ```
 passwd desktop
