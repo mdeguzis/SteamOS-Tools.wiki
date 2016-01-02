@@ -65,9 +65,13 @@ sudo cp SteamOS-Tools/cfgs/wine/Steam-POL.desktop $HOME/Desktop
 
 # Install Steam under the "steam" user with PlayOnLinux
 ***
+![Steam-POL](http://libregeek.org/steamos-tools/wiki/images/Steam-POL.png)
+
 Start up Steam-POL on your desktop. You will notice that buttons are kind of "not right," with the scaling off. This is how SteamOS desktop mode is setup for television use. In POL, the first button on the left is usually "OK," with the second being "Cancel."  If you wish to fix this (even temporarily), please see the [Fixing SteamOS Desktop Font Scaling](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Fixing-SteamOS-Desktop-Font-Scaling) wiki page. On that page, you will see examples of each window. If you chose to do this, you will likely need to reboot to have the scaling take full effect.
 
 ## Installing Steam for Windows (under POL):
+
+![POL-main](http://libregeek.org/steamos-tools/wiki/images/POL-main.png)
 
 1. Click the + icon to Install
 2. Search for "steam"
@@ -78,6 +82,8 @@ Start up Steam-POL on your desktop. You will notice that buttons are kind of "no
 
 ## Correcting the Wine version for the Steam application (optional)
 Many games run much better under Wine 1.8 (as of 20160102). The  below instructions show you how to change the running version of Wine for Steam, under POL. Wine 1.9 is available as well to use. Your mileage may vary.
+
+![new Wine add](http://libregeek.org/steamos-tools/wiki/images/new-wine-1.8.png)
 
 1. Highlight Steam from POL
 2. Click the gear icon to congfigure
