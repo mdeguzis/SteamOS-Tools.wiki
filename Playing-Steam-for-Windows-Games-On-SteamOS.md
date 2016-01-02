@@ -1,3 +1,28 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Key files](#key-files)
+- [Set user passwords](#set-user-passwords)
+  - [Ensure user passwords are set](#ensure-user-passwords-are-set)
+- [Install the required software](#install-the-required-software)
+- [Install Steam under the "steam" user with PlayOnLinux](#install-steam-under-the-steam-user-with-playonlinux)
+  - [Installing Steam for Windows (under POL):](#installing-steam-for-windows-under-pol)
+  - [Correcting the Wine version for the Steam application (optional)](#correcting-the-wine-version-for-the-steam-application-optional)
+- [Install your games](#install-your-games)
+- [Adding your Steam-Wine games to SteamOS / BPM](#adding-your-steam-wine-games-to-steamos--bpm)
+  - [Configuring the launcher](#configuring-the-launcher)
+    - [WINEVERSION](#wineversion)
+    - [GAME_APPID](#game_appid)
+    - [GAME_DIR](#game_dir)
+    - [GAME_EXE](#game_exe)
+  - [An Example game launcher](#an-example-game-launcher)
+  - [Adding the desktop shortcut](#adding-the-desktop-shortcut)
+- [Demo test video](#demo-test-video)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 ***
 This guide will instruct you on how to play games from the Steam (for Windows) client, using SteamOS. This process entails several components:
