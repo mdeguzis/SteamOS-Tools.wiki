@@ -22,6 +22,7 @@
 * [Capture devices](https://github.com/ValveSoftware/SteamOS/wiki/Capture-devices)
 
 #### Software
+* [Tutorials and How-To](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Tutorials-and-How--To)
 * [Software Wiki](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Software-Wiki)
 * [Full list of hosted software](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information)
 * [Tips and tricks](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Tips-and-tricks)
