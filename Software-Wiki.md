@@ -41,6 +41,7 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 * Dolphin
 * [Lutris](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Lutris)
 * PCSX2
+* [Playing Steam for Windows Games On SteamOS](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Playing-Steam-for-Windows-Games-On-SteamOS)
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
 * Space Nerds In Space
 * Stepmania
