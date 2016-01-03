@@ -70,6 +70,7 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 * [Pairing PS4 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS4-controllers)
 * Qtsixa
 * [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
+* [Session-switching](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Session-Switching)
 * [SteamOS Mega Downloader](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Mega-Downloader)
 * [SteamOS stats tool](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-stats-tool)
 * [Test Environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
