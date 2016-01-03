@@ -30,8 +30,10 @@ If you are interested in reviewing SteamoS logs regarding launching the original
 For historical purposes, the files/functions below are involved in the current implementation:
 
 * [desktop file](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/desktop-files/itchio.desktop)
+* [debug desktop file](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/desktop-files/itchio-debug.desktop)
 * [ep_install_itchio](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/scriptmodules/extra-pkgs.shinc#L192) 
 * [Itch.io launcher](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/launchers/itchio-launche)
+* [Itch.io debug launcher (logs to /tmp)](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/launchers/itchio-strace)
 
 # Installing
 ***
