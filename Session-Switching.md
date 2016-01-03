@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Warning!](#warning)
+- [About](#about)
+- [Files](#files)
+- [Demo video](#demo-video)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Warning!
 Using these two utilities is at _your own risk_! 
 
