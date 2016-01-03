@@ -25,6 +25,7 @@ The current implementation below uses Xephyr.
 If you are interested in reviewing SteamoS logs regarding launching the original / native Itch.io client, I have attached them below. This is as of 20160203. _Please_ be aware that several errors/warnings are typical to log output, such as "LD_PRELOAD" errors and "Slow image load" warnings.
 
 * [/tmp/dumps/steam_stdout.txt](http://slexy.org/view/s21zZgSOig)
+* [strace](http://slexy.org/view/s21DaDqHN4)
 
 # Key files
 For historical purposes, the files/functions below are involved in the current implementation:
