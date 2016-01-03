@@ -3,7 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
-- [Native client logs](native-client-logs)
+- [Native client logs](#native-client-logs)
 - [Key files](#key-files)
 - [Installing](#installing)
 - [Issues](#issues)
