@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Installing](#installing)
+- [Issues](#issues)
+  - [I get "Error on login: socket hang up"](#i-get-error-on-login-socket-hang-up)
+  - [I can't launch games after installing them on SteamOS BPM](#i-cant-launch-games-after-installing-them-on-steamos-bpm)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 ***
 Itch.io is an _in progress_ desktop application that you can download and run games from itch.io with. Additionally you should be able to update games and get notified when games are updated. The goal is not to replace the itch.io website.
