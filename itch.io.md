@@ -15,6 +15,10 @@
 ***
 Itch.io is an _in progress_ desktop application that you can download and run games from itch.io with. Additionally you should be able to update games and get notified when games are updated. The goal is not to replace the itch.io website.
 
+Currently, for whatever technical reason, the default Itch.io client will not open as a non-Steam game. Works is being done to attempt to allow Itch.io client to be launched from SteamOS (under BPM). This likely has to do with steamcompmgr hijinks, or how the application presents itself, as the same sort of situation applies to Chrome. Everything here is "hacky" at the moment, and is not officially sanctioned by the [Itch.io team](https://github.com/itchio).
+
+The current implementation below uses Xephyr.
+
 # Key files
 For historical purposes, the files/functions below are involved in the current implementation:
 
