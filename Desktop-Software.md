@@ -77,6 +77,9 @@ Installs a some Linux games that you can then add to Steam via the "add non-Stea
 `gaming-tools`         
 Installs some gaming tools, such as jstest, WINE, and more.
 
+`itchio`         
+Installs the itch.io client
+
 `retroarch-src`  
 Installs prerequisite packages for compiling emulation packages from source and then compiles and builds libretro packages from source (will take some time to install). See the [script header](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/master/scriptmodules/emu-from-source.shinc) for the latest test stats on build time.
 
