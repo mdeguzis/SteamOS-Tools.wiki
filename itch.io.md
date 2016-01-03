@@ -18,7 +18,7 @@ Itch.io is an _in progress_ desktop application that you can download and run ga
 ***
 Due to current issues building from scratch (uses newer Sid packages), a precompiled Debian package is installed and configured by the desktop-software.sh script hook. See `ep_install_itchio` [here](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/scriptmodules/extra-pkgs.shinc#L192). 
 
-**Currently Itch.io functions in Dekstop Mode, but not fully in BPM yet**
+**Currently Itch.io functions in Desktop Mode, but not fully in BPM yet**
 
 ```
 cd SteamOS-Tools
