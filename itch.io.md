@@ -23,5 +23,5 @@ This often happens with nNetwork issues. Reboot SteamOS.
 log:  http://slexy.org/view/s20Bbqig1m  
 See: [this issues ticket](https://github.com/itchio/itch/issues/120) on the Itch.io github tracker.   
 
-## I can't launch games after installing them on SteamOS
-This is being actively looked at.
+## I can't launch games after installing them on SteamOS BPM
+This is being actively looked at. Games launch in Desktop mode, but not BPM.
