@@ -3,6 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
+- [Native client logs](native-client-logs)
 - [Key files](#key-files)
 - [Installing](#installing)
 - [Issues](#issues)
@@ -18,6 +19,12 @@ Itch.io is an _in progress_ desktop application that you can download and run ga
 Currently, for whatever technical reason, the default Itch.io client will not open as a non-Steam game. Works is being done to attempt to allow Itch.io client to be launched from SteamOS (under BPM). This likely has to do with steamcompmgr hijinks, or how the application presents itself, as the same sort of situation applies to Chrome. Everything here is "hacky" at the moment, and is not officially sanctioned by the [Itch.io team](https://github.com/itchio).
 
 The current implementation below uses Xephyr.
+
+# Native client logs
+
+If you are interested in reviewing SteamoS logs regarding launching the original / native Itch.io client, I have attached them below. This is as of 20160203.
+
+* [/tmp/dumps/steam_stdout.txt](http://slexy.org/view/s21zZgSOig)
 
 # Key files
 For historical purposes, the files/functions below are involved in the current implementation:
