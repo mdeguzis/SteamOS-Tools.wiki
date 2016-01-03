@@ -3,6 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
+- [Key files](#key-files)
 - [Installing](#installing)
 - [Issues](#issues)
   - [I get "Error on login: socket hang up"](#i-get-error-on-login-socket-hang-up)
@@ -13,6 +14,13 @@
 # About
 ***
 Itch.io is an _in progress_ desktop application that you can download and run games from itch.io with. Additionally you should be able to update games and get notified when games are updated. The goal is not to replace the itch.io website.
+
+# Key files
+For historical purposes, the files/functions below are involved in the current implementation:
+
+* [desktop file](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/desktop-files/itchio.desktop)
+* [ep_install_itchio](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/scriptmodules/extra-pkgs.shinc#L192) 
+* [Itch.io launcher](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/launchers/itchio-launche)
 
 # Installing
 ***
