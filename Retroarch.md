@@ -206,7 +206,7 @@ Second, copy the debug launcher and desktop files:
 
 ```
 sudo cp SteamOS-Tools/launchers/retroarch-debug /usr/bin
-sudo cp SteamOS-Tools/cfgs/retroarch/retroarch-debug.desktop /usr/share/applications
+sudo cp SteamOS-Tools/cfgs/desktop-files/retroarch-debug.desktop /usr/share/applications
 ```
 
 Next, add this shortcut via Steam (Settings > Add Library Shortcut). The log will be located in the home directory of the steam user:
