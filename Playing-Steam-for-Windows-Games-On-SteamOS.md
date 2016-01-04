@@ -30,7 +30,8 @@ This guide will instruct you on how to play games from the Steam (for Windows) c
 * A virtual desktop (from POL)
 * Passing arguments to the virtual desktop to start the game under Steam (for Windows).
 
-Please see [AUTHORS.md](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/AUTHORS.md) for a list of contributions regarding this code.
+**Note:**  
+Please see [AUTHORS.md](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/AUTHORS.md) for a list of contributions regarding this code. This could _not_ have been done without them.
 
 # Key files
 ***
