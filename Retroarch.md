@@ -22,6 +22,7 @@
 - [Shaders (source build only)](#shaders-source-build-only)
 - [Tested / known working cores](#tested--known-working-cores)
 - [Troubleshoting](#troubleshoting)
+  - [Log files](#log-files)
   - [I Can't find my shader core! (source build only)](#i-cant-find-my-shader-core-source-build-only)
   - [My game won't launch from detect core! (source build only)](#my-game-wont-launch-from-detect-core-source-build-only)
 
@@ -190,6 +191,24 @@ You can find a list of cores tested with games already [here](https://github.com
 
 #Troubleshoting
 ***
+
+## Log files
+Log files are not typically enabled automatically. Achieving logging (if needed) can be achieved in a few short steps:
+
+Copy debug launcher and desktop file to /usr/bin:
+
+```
+sudo cp SteamOS-Tools/launchers/retroarch-debug /usr/bin
+sudo cp SteamOS-Tools/cfgs/retroarch/retroarch-debug.desktop /usr/share/applications
+```
+
+Next, add this shortcut via Steam (Settings > Add Library Shortcut). The log will be located in the home directory of the steam user:
+
+```
+desktop@steamos:~$ ls /home/steam/retroarch/
+log.txt  saves
+```
+You can attach these logs to pastebin service (like Slexy or GitHub Gist). If you wish to upload to a paste services via the command line, see [Attaching and Submitting log files](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Attaching-and-submitting-log-files).
 
 ##I Can't find my shader core! (source build only)
 Some shaders, such as eagle, are of a `.cg` not `.cgp` file extension/type. Loading shader presets only works with a `.cgp` file.
