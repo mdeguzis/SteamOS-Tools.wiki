@@ -193,9 +193,16 @@ You can find a list of cores tested with games already [here](https://github.com
 ***
 
 ## Log files
-Log files are not typically enabled automatically. Achieving logging (if needed) can be achieved in a few short steps:
+Log files are not typically enabled automatically. Achieving logging (if needed) can be achieved in a few short steps. For a description of log levels, please see the default [upstream config file](https://github.com/libretro/RetroArch/blob/master/retroarch.cfg#L43)
 
-Copy debug launcher and desktop file to /usr/bin:
+First, modify this line under `/home/steam/.config/retroarch/retroarch.cfg`:
+
+```
+libretro_log_level = "0"
+```
+
+
+Second, copy the debug launcher and desktop files:
 
 ```
 sudo cp SteamOS-Tools/launchers/retroarch-debug /usr/bin
