@@ -39,6 +39,13 @@ The changelog usually lives at `/usr/share/doc/PACKAGE/changelog.Debian.gz`
 
 Since the time of writing, the [libselinux1:i386](https://github.com/ValveSoftware/SteamOS/issues/381) conflict has been resolved. and [libattr:i386](https://github.com/ValveSoftware/SteamOS/issues/363) have been resolved with Brewmaster beta 2.5. Please note the jessie approach only works if both the amd64 and i386 packages are the exact same version.
 
+If you still experience this, legacy instructions for correcting this are below (example libattr1).
+
+sudo rm -f /usr/share/doc/libattr1/changelog.Debian.gz
+sudo rm -f /usr/share/doc/libselinux1/changelog.Debian.gz
+sudo apt-get install -f
+sudo apt-get install PKGNAME
+
 # Kodi crashes frequently for me!
 Please see [issue #91](https://github.com/ProfessorKaos64/SteamOS-Tools/issues/91) for this matter. This commonly is reported by users with AMD hardware utilizing FGLRX proprietary drivers. While Kodi can* work to a degree, FGLRX (the default drive used under SteamOS) is [not supported](https://github.com/ProfessorKaos64/SteamOS-Tools/issues/91#issuecomment-156790202). Also note that software decoding (i.e. turning off vaapi and vdpau) will work fine on fglrx. Usually gaming rigs have more then enough power for that.
 
