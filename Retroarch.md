@@ -3,7 +3,7 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Usage](#usage)
-  - [Installation via rebuilt Ubuntu PPA packages:](#installation-via-rebuilt-ubuntu-ppa-packages)
+  - [Installation via hosted Debian packages](#installation-via-hosted-debian-packages)
   - [Building from source code:](#building-from-source-code)
 - [General](#general)
 - [Source build information](#source-build-information)
@@ -44,7 +44,7 @@ Please ensure you have the Debian and Libregeek repositories added. You can refe
 #Usage
 ***
 
-## Installation via rebuilt Ubuntu PPA packages:
+## Installation via hosted Debian packages
 ```
 ./desktop-software.sh install retroarch
 ```
