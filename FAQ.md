@@ -37,9 +37,10 @@ The same issue that often affects i386 packages needed for applications like Pla
 
 The changelog usually lives at `/usr/share/doc/PACKAGE/changelog.Debian.gz`
 
-Since the time of writing, the [libselinux1:i386](https://github.com/ValveSoftware/SteamOS/issues/381) conflict has been resolved. and [libattr:i386](https://github.com/ValveSoftware/SteamOS/issues/363) have been resolved with Brewmaster beta 2.5. Please note the jessie approach only works if both the amd64 and i386 packages are the exact same version.
+Since the time of writing, the [libselinux1:i386](https://github.com/ValveSoftware/SteamOS/issues/381) conflict has been resolved. and [libattr:i386](https://github.com/ValveSoftware/SteamOS/issues/363) have been resolved with Brewmaster beta 2.55 onward . Please note the Debian approach only works if both the amd64 and i386 packages are the exact same version.
 
 If you still experience this, legacy instructions for correcting this are below (example libattr1).
+
 ```
 sudo rm -f /usr/share/doc/libattr1/changelog.Debian.gz
 sudo rm -f /usr/share/doc/libselinux1/changelog.Debian.gz
