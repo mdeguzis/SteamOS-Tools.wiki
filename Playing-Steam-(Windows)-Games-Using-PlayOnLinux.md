@@ -24,7 +24,10 @@
 
 # About
 ***
-This guide will instruct you on how to play games using PlayOnLinux from the Steam (for Windows) client, using SteamOS. For users interesting in utilizing CrossOver Linux, please see [this](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Playing-Steam-(Windows)-Games-Using-Crossover-Linux) wiki page. This process entails several components:
+This guide will instruct you on how to play games using PlayOnLinux from the Steam (for Windows) client, using SteamOS. 
+
+This process entails several components:
+
 * Debian sources
 * PlayOnLinux
 * A virtual desktop (from POL)
