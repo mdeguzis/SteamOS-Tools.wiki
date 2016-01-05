@@ -55,7 +55,7 @@ sudo passwd steam
 ***
 This assumes you have added [Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
 ```
-sudo apt-get install playonlinux x11-utils
+sudo apt-get install playonlinux x11-utils gksu
 ```
 
 Now we will install a quick shortcut to making managing POL under the steam user easier
