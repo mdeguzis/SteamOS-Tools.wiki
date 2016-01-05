@@ -1,33 +1,9 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [About](#about)
-- [Key files](#key-files)
-- [Set user passwords](#set-user-passwords)
-- [Install the required software](#install-the-required-software)
-- [Install Steam under the "steam" user with PlayOnLinux](#install-steam-under-the-steam-user-with-playonlinux)
-  - [Installing Steam for Windows (under POL):](#installing-steam-for-windows-under-pol)
-  - [Correcting the Wine version for the Steam application (optional)](#correcting-the-wine-version-for-the-steam-application-optional)
-- [Install your games](#install-your-games)
-- [Adding your Steam-Wine games to SteamOS / BPM](#adding-your-steam-wine-games-to-steamos--bpm)
-  - [Configuring the launcher](#configuring-the-launcher)
-    - [WINEVERSION](#wineversion)
-    - [GAME_APPID](#game_appid)
-    - [GAME_DIR](#game_dir)
-    - [GAME_EXE](#game_exe)
-  - [An Example game launcher](#an-example-game-launcher)
-  - [Adding the desktop shortcut](#adding-the-desktop-shortcut)
-- [Demo test video](#demo-test-video)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # About
 ***
 This guide will instruct you on how to play games from the Steam (for Windows) client, using SteamOS. This process entails several components:
 * Debian sources
-* PlayOnLinux
-* A virtual desktop (from POL)
+* PlayOnLinux or Crossover Linux
+* A virtual desktop
 * Passing arguments to the virtual desktop to start the game under Steam (for Windows).
 
 **Note:**  
@@ -62,6 +38,13 @@ This assumes you have added [Debian sources](https://github.com/ProfessorKaos64/
 sudo apt-get install playonlinux x11-utils gksu
 ```
 
+# Using CrossOverLinux
+
+Coming soon!
+
+# Using PlayOnLinux
+
+## Shortcuts
 Now we will install a quick shortcut to making managing POL under the steam user easier
 
 **For PlayOnLinux users:**
@@ -71,19 +54,13 @@ sudo cp SteamOS-Tools/cfgs/wine/Steam-POL.sh /usr/bin/Steam-POL
 sudo cp SteamOS-Tools/cfgs/wine/Steam-POL.desktop $HOME/Desktop
 ```
 
-**For CrossOver Linux users:**
-
-```
-PENDING
-```
-
-# Install Steam under the "steam" user with PlayOnLinux
+## Install Steam under the "steam" user
 ***
 ![Steam-POL](http://libregeek.org/steamos-tools/wiki/images/Steam-POL.png)
 
 Start up Steam-POL on your desktop. You will notice that buttons are kind of "not right," with the scaling off. This is how SteamOS desktop mode is setup for television use. In POL, the first button on the left is usually "OK," with the second being "Cancel."  If you wish to fix this (even temporarily), please see the [Fixing SteamOS Desktop Font Scaling](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Fixing-SteamOS-Desktop-Font-Scaling) wiki page. On that page, you will see examples of each window. If you chose to do this, you will likely need to reboot to have the scaling take full effect.
 
-## Installing Steam for Windows (under POL):
+## Installing Steam for Windows
 
 ![POL-main](http://libregeek.org/steamos-tools/wiki/images/POL-main-scaling-fixed.png)
 
@@ -95,6 +72,7 @@ Start up Steam-POL on your desktop. You will notice that buttons are kind of "no
 6. At the end of the installation, choose _not_ to run Steam
 
 ## Correcting the Wine version for the Steam application (optional)
+
 Many games run much better under Wine 1.8 (as of 20160102). The  below instructions show you how to change the running version of Wine for Steam, under POL. Wine 1.9 is available as well to use. Your mileage may vary.
 
 ![new Wine add](http://libregeek.org/steamos-tools/wiki/images/new-wine-1.8.png)
@@ -109,11 +87,8 @@ Many games run much better under Wine 1.8 (as of 20160102). The  below instructi
 
 When you next start Steam under POL, it will upgrade the Wine bottle for use with this new version.
 
-## Installing Steam for Windows (under CrossOver Linux):
+## Installing your games
 
-Pending.
-
-# Installing your games
 ***
 Install any games you wish to use under Steam for PlayOnLinux. I highly recommend at least launching the game once while still in Steam under POL. Make _sure_ you also close Steam properly with Steam > Exit.
 
@@ -122,10 +97,10 @@ Install any games you wish to use under Steam for PlayOnLinux. I highly recommen
 
 ## Configuring the launcher
 
-Replace "my_game" with the name of your game. I advise you not to use spaces. If you do, make sure to escape them with "\" when editing (2nd line  below).  I may update the launcher file with commented lines for CrossOver Linux vs. PlayOnLinux.
+Replace "my_game" with the name of your game. I advise you not to use spaces. If you do, make sure to escape them with "\" when editing (2nd line  below).
 
 ```
-sudo cp SteamOS-Tools/cfgs/wine/wine-launcher.skel /usr/bin/my_game
+sudo cp SteamOS-Tools/cfgs/wine/pol-game-launcher.skel /usr/bin/my_game
 sudo nano /usr/bin/my_game
 ```
 
@@ -144,10 +119,10 @@ GAME_EXE="GAME_EXE"
 ```
 
 ### WINEPREFIX
-There is no need to modify this line if you are using PlayOnLinux. You should also be able to substitute your path to Steam (Windows) from CrossOver Linux. 
+There is no need to modify this line if you are using PlayOnLinux. 
 
 ### WINEVERSION
-All available versions are nested under `/home/steam/.PlayOnLinux/wine`. You should also be able to substitute your wine version from CrossOver Linux. 
+All available versions are nested under `/home/steam/.PlayOnLinux/wine`. 
 
 ```
 desktop@steamos:~$ ls /home/steam/.PlayOnLinux/wine/linux-x86/
@@ -210,6 +185,6 @@ The icon file can be a path to any artwork you wish to use. /r/steamgrid on Redd
 ## Adding the game to SteamOS / BPM
 Ensure Steam under POL is closed properly, and exit POL. Click "Return to Steam." Navigate to Settings > Add Library Shortcut. Add your game.
 
-# Demo test video
+# Demo test videos
 ***
 Coming soon!
