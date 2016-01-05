@@ -53,16 +53,25 @@ sudo passwd steam
 
 # Install the required software
 ***
-This assumes you have added [Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
+This assumes you have added [Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories). You can omit playonlinux if you are a CrossOver Linux user.
+
 ```
 sudo apt-get install playonlinux x11-utils gksu
 ```
 
 Now we will install a quick shortcut to making managing POL under the steam user easier
 
+**For PlayOnLinux users:**
+
 ```
 sudo cp SteamOS-Tools/cfgs/wine/Steam-POL.sh /usr/bin/Steam-POL
 sudo cp SteamOS-Tools/cfgs/wine/Steam-POL.desktop $HOME/Desktop
+```
+
+**For CrossOver Linux users:**
+
+```
+PENDING
 ```
 
 # Install Steam under the "steam" user with PlayOnLinux
@@ -97,7 +106,11 @@ Many games run much better under Wine 1.8 (as of 20160102). The  below instructi
 
 When you next start Steam under POL, it will upgrade the Wine bottle for use with this new version.
 
-# Install your games
+## Installing Steam for Windows (under CrossOver Linux):
+
+Pending.
+
+# Installing your games
 ***
 Install any games you wish to use under Steam for PlayOnLinux. I highly recommend at least launching the game once while still in Steam under POL. Make _sure_ you also close Steam properly with Steam > Exit.
 
@@ -106,12 +119,12 @@ Install any games you wish to use under Steam for PlayOnLinux. I highly recommen
 
 ## Configuring the launcher
 
-Replace "my_game" with the name of your game. I advise you not to use spaces. If you do, make sure to escape them with "\" when editing (2nd line  below)
+Replace "my_game" with the name of your game. I advise you not to use spaces. If you do, make sure to escape them with "\" when editing (2nd line  below).  I may update the launcher file with commented lines for CrossOver Linux vs. PlayOnLinux.
+
 ```
 sudo cp SteamOS-Tools/cfgs/wine/wine-launcher.skel /usr/bin/my_game
 sudo nano /usr/bin/my_game
 ```
-The lines we need to edit are:
 
 ```
 # Define some Wine variables for use in the script.
@@ -127,8 +140,11 @@ GAME_DIR="GAME_DIR"
 GAME_EXE="GAME_EXE"
 ```
 
+### WINEPREFIX
+There is no need to modify this line if you are using PlayOnLinux. You should also be able to substitute your path to Steam (Windows) from CrossOver Linux. 
+
 ### WINEVERSION
-All available versions are nested under `/home/steam/.PlayOnLinux/wine`
+All available versions are nested under `/home/steam/.PlayOnLinux/wine`. You should also be able to substitute your wine version from CrossOver Linux. 
 
 ```
 desktop@steamos:~$ ls /home/steam/.PlayOnLinux/wine/linux-x86/
