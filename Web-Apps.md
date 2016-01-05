@@ -97,6 +97,8 @@ This section will cover common known issues, how to possibly deal with them, etc
 ## Logs
 In many cases, reviewing the logs under `/tmp/dumps/` can help. You will see crash logs and typically a "stdout" log which will contain useful information. Some information can also be found under `/home/steam/.local/share/Steam` or `/home/steam/.steam`. 
 
+The process log/output of running a web app is stored under `/tmp/webapps_log.txt`
+
 ## Common issues
 <a name="issue1"></a>
 ## Issue 1: The Google Chrome window for the web app does not cover the entire screen.
