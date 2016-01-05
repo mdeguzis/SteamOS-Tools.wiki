@@ -4,5 +4,3 @@ This page has moved. Please see any of the pages below
 * [Playing Steam (Windows) Games Using PlayOnLinux](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Playing-Steam-(Windows)-Games-Using-PlayOnLinux)
 * [Playing Steam (Windows) Games Using Crossover Linux](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Playing-Steam-(Windows)-Games-Using-Crossover-Linux)
 * [Playing Steam (Windows) Games Using Lutris](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Playing-Steam-(Windows)-Games-Using-Lutris)
-
->! Spoiler text
