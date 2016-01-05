@@ -111,7 +111,7 @@ Install any games you wish to use under Steam for PlayOnLinux. I highly recommen
 
 Replace "my_game" with the name of your game. I advise you not to use spaces. If you do, make sure to escape them with "\" when editing (2nd line  below)
 ```
-sudo cp SteamOS-Tools/cfgs/wine/wine-launcher.skel /usr/bin/my_game
+sudo cp SteamOS-Tools/cfgs/wine/pol-game-launcher.skel /usr/bin/my_game
 sudo nano /usr/bin/my_game
 ```
 The lines we need to edit are:
