@@ -33,11 +33,14 @@ This guide will instruct you on how to play games from the Steam (for Windows) c
 **Note:**  
 Please see [AUTHORS.md](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/AUTHORS.md) for a list of contributions regarding this code. This could _not_ have been done without them.
 
-# Key files
+# Key files and Links
 ***
 * [Skeleton / template script file](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/wine-launcher.skel)
 * [Desktop file template](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/Default.desktop)
 * [Desktop shortcut](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/Steam-POL.sh)
+* [Crossover Linux compatibility list](https://www.codeweavers.com/compatibility)
+* [PlayOnLinux compatibility list](https://www.playonlinux.com/en/supported_apps-1-0.html)
+* [Wine compatibility list](https://appdb.winehq.org/)
 
 # Set user passwords
 ***
