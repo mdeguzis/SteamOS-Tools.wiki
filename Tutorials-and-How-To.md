@@ -7,7 +7,9 @@ This page lists various tutorials and How-To documents
 * [Session-switching](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Session-Switching)
 
 # Software
-* [Playing Steam for Windows Games On SteamOS](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Playing-Steam-for-Windows-Games-On-SteamOS)
+* [Playing Steam (Windows) Games Using PlayOnLinux](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Playing-Steam-(Windows)-Games-Using-PlayOnLinux)
+* [Playing Steam (Windows) Games Using Crossover Linux](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Playing-Steam-(Windows)-Games-Using-Crossover-Linux)
+* [Playing Steam (Windows) Games Using Lutris](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Playing-Steam-(Windows)-Games-Using-Lutris)
 
 # Miscellaneous
 * [Attaching and submitting log files](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Attaching-and-submitting-log-files)
