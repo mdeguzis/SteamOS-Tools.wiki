@@ -40,10 +40,7 @@ brewmaster_games
 |------------------|------------------|---------------|----------------------------|-------------------|
 |dolphin-emu|Vivid|5.0~rc-34-9~13|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin Emulator (stable)|
 |dolphin-emu-master|Vivid|5.0+git+r81~13|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin (daily build)|
-|emulationstation|source|20151025+git|[git](https://github.com/Aloshi/EmulationStation)|Emulator front-end|
-|sm-ssc[<sup>2</sup>](#cite2)|Vivid|5.0~beta3|[deb-src](http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
-
-
+|sm-ssc[<sup>2</sup>](#cite2)|Vivid|5.0~beta3|[deb-src](deb-src http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
 
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
