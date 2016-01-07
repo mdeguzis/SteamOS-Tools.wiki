@@ -81,6 +81,7 @@ sudo apt-key update
 ```
 
 **Add the unattended upgrades apt configuration file**  
+
 This allows libregeek/SteamOS-Tools packages to be upgrade alongside the Debian and Valve packages. This will occur when SteamOS checks periodically for OS updates, or when a user manually checks under Settings > System.
 
 ```
