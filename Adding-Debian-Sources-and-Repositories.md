@@ -6,7 +6,7 @@
 - [About](#about)
 - [Usage](#usage)
 - [packages.libregeek.org](#packageslibregeekorg)
-  - [Adding the Libregeek sources manually](#Adding-the-libregeek-sources-manually)
+  - [Adding the Libregeek sources manually](#adding-the-libregeek-sources-manually)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
