@@ -80,6 +80,13 @@ gpg -a --export 8106E72834C589A7 | sudo apt-key add -
 sudo apt-key update
 ```
 
+**Add the unattended upgrades apt configuration file**  
+This allows libregeek/SteamOS-Tools packages to be upgrade alongside the Debian and Valve packages. This will occur when SteamOS checks periodically for OS updates, or when a user manually checks under Settings > System.
+
+```
+sudo cp "$scriptdir/cfgs/apt/60-unattended-steamos-tools" "/etc/apt/apt.conf.d/
+```
+
 ## Outdated packages
 ***
 If you or anyone should see a package that is out of date, please let me know. I will try to accomdate updating it in a reasonable amount of time. You can do this by submitting an issues ticket. Most packages that are rebuilt from Ubuntu, are of the Trust release, but this is subject to change.
