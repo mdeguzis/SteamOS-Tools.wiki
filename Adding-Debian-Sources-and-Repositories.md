@@ -6,6 +6,7 @@
 - [About](#about)
 - [Usage](#usage)
 - [packages.libregeek.org](#packageslibregeekorg)
+  - [Adding the Libregeek sources manually](#Adding-the-libregeek-sources-manually)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -28,10 +29,13 @@ cd SteamOS-Tools
 
 # packages.libregeek.org
 Libregeek now hosts a package repository. The repository currently hosts software for the following releases:
+
 * brewmaster
 
 There is also a testing branch for software
 * brewmaster_testing
 
+## Adding the Libregeek sources manually
+For whatever reason, if you require or need to add the Libregeek sources manually, please follow [this](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository#manually-adding-the-steamos-tools-repository) wiki entry.
 
 Submit all questions, comments, and pull requests to the issues and pull requests area of this git repository.
