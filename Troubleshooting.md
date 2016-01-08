@@ -1,13 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
-
-- [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
-- [Script [NAME] doesn't work! Fix it!](#script-name-doesnt-work-fix-it)
-- [I can't install [PACKAGE_NAME] after adding the extra repositories!](#i-cant-install-package_name-after-adding-the-extra-repositories)
-- [Kodi crashes frequently for me!](#kodi-crashes-frequently-for-me)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 
 # Debugging SteamOS upgrade issues
