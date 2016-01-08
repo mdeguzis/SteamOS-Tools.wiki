@@ -38,21 +38,12 @@ unattended-upgrades.log       unattended-upgrades-shutdown-output.log
 
 The upgrades.log file will show the debug-like info for the unattended upgrade. The dpkg log will show apt-get output related information. The shutdown log are more akin to dmesg output. I never see much in the shutdown-output specific log.
 
-## Notes regarding unattended upgrades
-There are [various problems](https://wiki.ubuntu.com/AutomaticUpdates) associated with unattended upgrades. The debian packages are not designed for unattended upgrades. Various things may require user intervention.
-
-Problems:
-
-* package may prompt in the postinst script (using the read command)
-* package may ask questions with debconf
-* conffile questions may be asked by dpkg 
-
-Fortunately, there are only few packages that ask prompt using "read". But especially for universe, it can not be guaranteed that they do not do this. Important packages like the kernel, libc, etc do it still. Debconf questions can be tackled by running with it with the noninteractive frontend.
-
-Conffile questions may come up if a package ships with an insecure configuration by default and the conffile is updated in the package, but the user modified that conffile (security upgrades like this happend in the past). You can read further about this at the [Debian wiki](https://wiki.debian.org/UnattendedUpgrades)
-
 ##Examples of logs with issues
 * [here](http://sprunge.us/XCIH) is an example where a Debian package was caught between a rock and a hard place, in which it was being prevented from being installed. Presumably, another package from SteamOS-Tools/Debian requested it, and it wasn't "trusted."
+* [No conffiles in deb](http://slexy.org/view/s2lIrVfvOj)
+
+## Learn more
+See the wiki page on [unattended-upgrades](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Unattended-Upgrades)
 
 # Script [NAME] doesn't work! Fix it!
 While I have had some great help from people in recent times, there are bound to be mistakes and even unfinished scripts in this repository. If you find one, please [report](https://github.com/ProfessorKaos64/SteamOS-Tools/issues) it. If you know how to fix it, [pull requests](https://github.com/ProfessorKaos64/SteamOS-Tools/pulls) are very welcome. When I have an idea of something I want to do here, it may not be complete yet, but I try to maintain some semblance of balance, stability, and structure. For this reason, the `testing-a` and `testing-b` repository branches exist to server as testing grounds for SteamOS Alchemist, and SteamOS Brewmaster, respectively. 
