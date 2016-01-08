@@ -4,8 +4,8 @@
 
 - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
   - [Digging further down the rabbit hole**](#digging-further-down-the-rabbit-hole)
-  - [Notes regarding unattended upgrades](#notes-regarding-unattended-upgrades)
   - [Examples of logs with issues](#examples-of-logs-with-issues)
+  - [Learn more](#learn-more)
 - [Script [NAME] doesn't work! Fix it!](#script-name-doesnt-work-fix-it)
 - [I can't install [PACKAGE_NAME] after adding the extra repositories!](#i-cant-install-package_name-after-adding-the-extra-repositories)
 - [Kodi crashes frequently for me!](#kodi-crashes-frequently-for-me)
