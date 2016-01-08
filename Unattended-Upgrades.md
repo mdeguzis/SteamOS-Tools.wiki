@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Some backstory](#some-backstory)
+- [Problems:](#problems)
+- [Further reading](#further-reading)
+- [Citations](#citations)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Some backstory
 There are [various problems](https://wiki.ubuntu.com/AutomaticUpdates) associated with unattended upgrades. The debian packages are not designed for unattended upgrades. Various things may require user intervention.
 
