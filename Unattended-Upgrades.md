@@ -45,7 +45,7 @@ Conffiles:
 [...]
 ```
 
-The command “dpkg-query --showformat='${Conffiles}\n' --show bash” can give you the same information if you need to retrieve only that field. The 32 characters after the filename are the MD5 checksum of the original configuration file provided by the package[<sup>1</sup](#cite1).
+The command “dpkg-query --showformat='${Conffiles}\n' --show bash” can give you the same information if you need to retrieve only that field. The 32 characters after the filename are the MD5 checksum of the original configuration file provided by the package[<sup>1</sup>](#cite1).
 
 
 
