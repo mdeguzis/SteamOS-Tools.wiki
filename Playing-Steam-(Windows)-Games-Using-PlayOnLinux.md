@@ -4,6 +4,7 @@
 
 - [About](#about)
 - [Key files](#key-files)
+- [Community-made launcher files](##community-made-launcher-files)
 - [Set user passwords](#set-user-passwords)
 - [Install the required software](#install-the-required-software)
 - [Install Steam under the "steam" user with PlayOnLinux](#install-steam-under-the-steam-user-with-playonlinux)
@@ -41,6 +42,9 @@ Please see [AUTHORS.md](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/br
 * [Skeleton / template script file](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/wine-launcher.skel)
 * [Desktop file template](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/Default.desktop)
 * [Desktop shortcut](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/Steam-POL.sh)
+
+# Community-made launcher files
+Any available Wine-POL game launchers can be found [here](https://github.com/ProfessorKaos64/SteamOS-Tools/tree/brewmaster/launchers/wine-pol-launchers) under the launchers/wine-pol-launchers directory. 
 
 # Set user passwords
 ***
