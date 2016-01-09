@@ -155,7 +155,7 @@ Super Indie Karts
 ```
 
 ### GAME_EXE
-This will be what we want to specify the virtual desktop starts. Once you located your game on [steamdb.info](https://steamdb.info), click the AppID to visit the game page. From there, click on the configuration link, located on the left side. Note the game executable full name.
+This will be what we want to specify the virtual desktop starts. Once you located your game on [steamdb.info](https://steamdb.info), click the AppID to visit the game page. From there, click on the configuration link, located on the left side. Note the game executable full name. _If you have trouble with the exe_, be sure check the output of  htop and pgrep while testing the game in Desktop Mode under PlayOnLinux.
 
 ## An Example game launcher
 Below is one example of a completed launcher:
