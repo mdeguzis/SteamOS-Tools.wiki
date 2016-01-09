@@ -4,7 +4,7 @@
 
 - [About](#about)
 - [Key files](#key-files)
-- [Community-made launcher files](##community-made-launcher-files)
+- [Community-made launcher files](#community-made-launcher-files)
 - [Set user passwords](#set-user-passwords)
 - [Install the required software](#install-the-required-software)
 - [Install Steam under the "steam" user with PlayOnLinux](#install-steam-under-the-steam-user-with-playonlinux)
