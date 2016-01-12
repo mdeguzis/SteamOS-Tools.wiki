@@ -69,7 +69,7 @@ Now we will install a quick shortcut to making managing POL under the steam user
 
 ```
 sudo cp SteamOS-Tools/cfgs/wine/Steam-POL.sh /usr/bin/Steam-POL
-sudo cp SteamOS-Tools/cfgs/wine/Steam-POL.desktop $HOME/Desktop
+cp SteamOS-Tools/cfgs/wine/Steam-POL.desktop $HOME/Desktop
 ```
 
 # Install Steam under the "steam" user with PlayOnLinux
