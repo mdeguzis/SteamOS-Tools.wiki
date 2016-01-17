@@ -70,6 +70,7 @@ Now we will install a quick shortcut to making managing POL under the steam user
 ```
 sudo cp SteamOS-Tools/cfgs/wine/Steam-POL.sh /usr/bin/Steam-POL
 cp SteamOS-Tools/cfgs/wine/Steam-POL.desktop $HOME/Desktop
+sudo chmod +x /usr/bin/Steam-POL
 ```
 
 # Install Steam under the "steam" user with PlayOnLinux
@@ -117,6 +118,7 @@ Replace "my_game" with the name of your game. I advise you not to use spaces. If
 ```
 sudo cp SteamOS-Tools/cfgs/wine/pol-game-launcher.skel /usr/bin/my_game
 sudo nano /usr/bin/my_game
+sudo chmod +x /usr/bin/my_game
 ```
 The lines we need to edit are:
 
