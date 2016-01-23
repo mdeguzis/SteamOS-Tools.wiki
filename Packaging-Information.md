@@ -73,4 +73,4 @@ Ubuntu packages are not "PPA's" so example deb-src lines are:
 
 1. <a name="cite1"></a>While the source code of the main Skype client is available for rebuild, the core package "skype-bin" is not.
 2. <a name="cite2"></a>[GetDeb Instructions for adding public key](http://www.getdeb.net/updates/ubuntu/15.04/#how_to_install)
-3. <a name="cite3"></a> [Git VCS source](https://launchpadlibrarian.net/193863207/sorr_5.1-1ug.dsc) seems to be protected or not available to non-Debian-maintainers. Sourcing directly from PPA for now.
+3. <a name="cite3"></a> **Must be built in a 32 bit environment**. [Git VCS source](https://launchpadlibrarian.net/193863207/sorr_5.1-1ug.dsc) seems to be protected or not available to non-Debian-maintainers. Sourcing directly from PPA for now.
