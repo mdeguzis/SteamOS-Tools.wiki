@@ -54,7 +54,7 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 * MPV (git)
 * OBS-Studio
 * [OpenPHT](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/OpenPHT)
-* Plex Media Player (pending build)
+* Plex Media Player (experimental manual build ok, but requires plexpass)
 * [Samba Shares](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Connecting-to-Samba-shares)
 * Skype
 * [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
