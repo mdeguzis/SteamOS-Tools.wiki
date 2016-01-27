@@ -30,6 +30,7 @@ __Please__ pay special attention to any package upgrades that seem out of the or
 Steam banners / Artwork exist in the appropriate folder [here](https://github.com/ProfessorKaos64/SteamOS-Tools/tree/brewmaster/artwork). If you request the artwork be removed or altered, due to copyright/trademark, I will gladly honor requests. Artwork is typically made in GIMP, scaled, and/or modified with images. I try my best to use Create Commons work or those marked for non-commercial reuse. Given the existance of [/r/steamgrid](http://reddit.com/r/steamgrid), I did not see an issue with trying to help users of this repository out. I will gladly mark works appropriately in the AUTHORS file.
 
 # Software wiki pages
+Please note: This listing is not indicative of the entire software library available. For that listing please see the [Package Listings](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information#package-listings) for the Libregeek repository.
 
 ## Main
 * [Adding Debian software](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
