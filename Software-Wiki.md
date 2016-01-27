@@ -40,6 +40,7 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 ## Games / Gaming
 * EmulationSstation
 * Dolphin
+* [Ice](https://github.com/ProfessorKaos64/Ice)
 * [Itch.io](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/itch.io)
 * [Lutris](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Lutris)
 * PCSX2
