@@ -20,7 +20,7 @@ This page will hold detailed information on builds for source code, deb packages
 Packages last checked for updates: 20151001
 
 # Package listings
-Please see the distribution lists in the root of http://packages.libregeek.org/SteamOS-Tools/package_lists/ for a list of packages and which releases they belong to. This is updated each time the pool is synced. Maintaining a separate list was beginning to take too much time. There is a list below that contains packages still sourced by PPA's. Source built package build scripts contain the upsteam source details.
+Please see the [distribution lists](http://packages.libregeek.org/SteamOS-Tools/package_lists/) in the root of the repository pool for a list of packages and which releases they belong to. This is updated each time the pool is synced. Maintaining a separate list was beginning to take too much time. There is a list below that contains packages still sourced by PPA's. Source built package build scripts contain the upsteam source details.
 
 # Packages sourced by PPA's
 Below is a list of packages built only from PPAs. This list is maintained to keep track of PPA source links.
