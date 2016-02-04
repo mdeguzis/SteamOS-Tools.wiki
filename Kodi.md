@@ -26,7 +26,7 @@ Please see [Development and features](https://github.com/ProfessorKaos64/SteamOS
 Please ensure you have this GitHub repository [cloned](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/README.md) and Debian/Libregeek [sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories) are added.
 
 ## Installation via packaged source build
-This packaged version is currently available via the brewmaster and brewmaster_testing dist releases of the Libregeek package repository. Please see the [package repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository) wiki page for more details on release versions available.
+This packaged version is currently available via the brewmaster and brewmaster dist releases of the Libregeek package repository. Please see the [package repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository) wiki page for more details on release versions available.
 ```
 sudo apt-get install kodi
 ```
