@@ -66,15 +66,10 @@ This section describes what each directory is on a general level.
 
 # Upcoming Planned Features
 
-* Add some missing emulators
 * Figure out a method to use obs-studio in SteamOS BPM.
-* Add docker images for SteamOS brewmaster. See [here](https://docs.docker.com/engine/articles/baseimages/)
 * A lot of code cleanup for bash code
-* Create a workable script helper for EmulationStation to allow custom emulators to be used within SteamOS (vs. using Retroarch). 
-  * This would be a bit like Ice, but not destroy/inflate your Steam categories (one thing I do not care for, and a pain to cleanly remove). 
-  * The aim would be to launch a front-end from one shortcut vs. having 100/1000 tiles to scroll through in BPM.
-  * Setup configuration files for common controllers, making it as seamless as possible and remove guesswork for user.
-* Display rate tool for Steam session (steamcompmgr)? Possibly some sort of `xrandr --output DVI-I-1 --mode 1920x1080 --rate 144` script.
+* Display rate tool for Steam session (steamcompmgr)? Possibly some sort of `xrandr --output DVI-I-1 --mode 1920x1080 --rate 144` script
+* Improvements to PlayOnLinux scripts and related utilities
 
 <a name="requests"></a>
 ***
