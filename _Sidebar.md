@@ -4,7 +4,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-<p align=center><img src="https://upload.wikimedia.org/wikipedia/en/4/48/Steam_Icon_2014.png" title="home" width="30" height="30" /><span>[[HOME | Home]]</span></p>
+<p align=center><img src="https://b.thumbs.redditmedia.com/YPPTyfej6VocYASFvcAH3AWEOd6tlYpOujoQLCptfds.png" title="home" width="30" height="30" /><span>[[HOME | Home]]</span></p>
 
 ##### Main documentation List
 * [Adding Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
