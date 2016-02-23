@@ -26,32 +26,25 @@ Rob Loach, a Steam community member, Redditor, and Lutris aficionado, recently w
 
 The steps performed below are done as the Steam user to minimize cleanup. Otherwise, you will need to correct the owner and permissions of folders (basic use of sudo will apply the root user to a folder).
 
+[Kodi](http://kodi.tv) addon to launch games through [Lutris](http://lutris.net).
+
+![](https://raw.githubusercontent.com/RobLoach/script.lutris/master/resources/media/screenshot.jpg)
+
 ## Install
 
-1. Switch to the "steam" user from a terminal window (make sure you have the [password set](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Setting-steam-and-desktop-user-passwords))
+1. [Install the SuperRepo repository](https://superrepo.org/get-started/)
 
-  ```
-  su - steam
-  ```
+2. Visit Home -> Settings -> Addons -> Install from repository -> SuperRepo -> Program Add-ons -> Lutris -> Install
 
-2. Download the addon to `~/.kodi/addons/script.lutris/`
-  ```
-  git clone https://github.com/RobLoach/script.lutris.git ~/.kodi/addons/script.lutris
-  ```
+3. Configure the addon to ensure the Lutris executable path is correct
 
-3. Enable the addon in Kodi
-  ```
-  System -> Addons -> Program add-ons -> Lutris -> Enable
-  ```
+## Development
 
-4. Configure the addon to ensure the Lutris executable is correct
-
-5. This requires [Lutris JSON support](https://github.com/lutris/lutris/pull/240), so get @strycore to merge it and make a Lutris release
-
-6. Switch back to the desktop user (optional, if need be)
-  ```
-  su - desktop
-  ```
+```bash
+git clone git@github.com:RobLoach/script.lutris.git ~/.kodi/addons/script.lutris
+cd ~/.kodi/addons/script.lutris
+git status
+```
 
 ## About
 
