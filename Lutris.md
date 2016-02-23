@@ -33,9 +33,7 @@ The steps performed below are done as the Steam user to minimize cleanup. Otherw
 ## Install
 
 1. [Install the SuperRepo repository](https://superrepo.org/get-started/)
-
 2. Visit Home -> Settings -> Addons -> Install from repository -> SuperRepo -> Program Add-ons -> Lutris -> Install
-
 3. Configure the addon to ensure the Lutris executable path is correct
 
 ## Development
