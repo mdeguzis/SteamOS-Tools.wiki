@@ -21,6 +21,12 @@ Running [Lutris](http://lutris.net) games from [Steam](http://store.steampowered
 5. Set the launch options to `lutris:supertux`, where [`supertux`](https://lutris.net/games/supertux/) is the slug of the game, found in the URL of the game on the [Lutris website](https://lutris.net)
 6. Add an icon from either [Steam Banners](http://steambanners.booru.org/), [/r/steamgrid](https://reddit.com/r/steamgrid), or [TheGamesDB](http://thegamesdb.net/)
 
+# Running the base Lutris client in SteamOS BPM
+
+It's quite possible to add a launcher script to allow this to launch in BPM, but this is little point in doing so. If Lutris is launched via BPM, the mouse is erratic (only shows if you click/drag). Subsequent windows will not launch (web pages within Lutris client, etc.) anyway. If `sudo pkill lutris` is issued, you will actually see the web pages Lutris tries to launcher (should use the default browser).
+
+The current suggestion is to use the Kodi integration.
+
 # Kodi integration
 Rob Loach, a Steam community member, Redditor, and Lutris aficionado, recently worked out integration of Lutris into Kodi. This is a work in progress, and will not currently work with the master tree of Lutris until the pull request is merged. This integration may be worked into SteamOS-Tools, but the decision on how, or if, has yet to be decided.
 
