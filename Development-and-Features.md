@@ -23,6 +23,9 @@ Generally speaking "unstable" release marks are odd numbers, "stable" release ma
 **Version notation:**    
 [0.0.0], denoting [milestone.subrelease.fixes]
 
+**Packages from repositories that do not specify versions**  
+[0.YYYYMMDD], 0, followed by the current date. The change log should reflect the latest commit. This is done this way so that, if upstream releases and actual version, it will generally supersede the 0.
+
 # Libregeek Repository cycle
 Please see the [SteamOS Tools Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository) wiki page.
 
