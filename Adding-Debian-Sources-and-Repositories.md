@@ -18,7 +18,7 @@ This script automatically adds or removes the Debian and Libreek repositories fr
 
 Install and run the utility using the script file provided here:
 ```
- ./add-debian-repos.sh [install|uninstall|--enable-testing]
+ ./configure-repos.sh [install|uninstall|--enable-testing]
 ```
 
 Alternatively, and ideally, clone the repo for easy updates
