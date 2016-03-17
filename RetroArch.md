@@ -10,12 +10,11 @@
 - [General](#general)
   - [Post-install](#post-install)
   - [Using the online updater](#using-the-online-updater)
+  - [PSX/PS1 BIOS Files](#psxps1-bios-files)
 - [Source build information](#source-build-information)
 - [Demonstration video](#demonstration-video)
 - [Testing](#testing)
   - [Testing machine specifications](#testing-machine-specifications)
-- [General](#general-1)
-  - [PSX/PS1 BIOS Files](#psxps1-bios-files)
 - [Disc Images](#disc-images)
 - [Input (General)](#input-general)
 - [Input](#input)
@@ -105,6 +104,16 @@ If you **did not** use the `desktop-software.sh` installation method, this symli
 
 RetroArch contains an online updater that currently pulls in he latest assests, cores, and shaders. If you wish to have these available as soon as they are built by the [Libretro buildbot](http://buildbot.libretro.com), you _must_ change the applicable directory within the RetroArch settings menu to a directory that is writable by your user. 
 
+##PSX/PS1 BIOS Files
+
+Mednafen is very picky about which BIOS to use. The ones that you might need are:
+
+* scph5500.bin
+* scph5501.bin
+* scph5502.bin
+
+Copy this file to the `$HOME/ROMs` directory of the user you are working with. Most commonly this is `/home/steam/ROMs`. If you can't find one of these, just rename the respective scph100x.bin BIOS (such as scph1001.bin) to scph550x.bin (such as scph5501.bin) and it will take it. 
+
 # Source build information
 ***
 Below you can find related information pertaining to building Retroarch/Libretro from source. This will only include items outside the automatic build script invoked by `desktop-software.sh`.
@@ -139,16 +148,6 @@ This video comes courtesy of Ryochan7, Thanks!
 #General
 ***
 Since the "system" directory of Retroarch is pre-configured to `/home/<user>/ROMs`, you'll want to also dump your BIOS files in this location as well.
-
-##PSX/PS1 BIOS Files
-
-Mednafen is very picky about which BIOS to use. The ones that you might need are:
-
-* scph5500.bin
-* scph5501.bin
-* scph5502.bin
-
-Copy this file to the `$HOME/ROMs` directory of the user you are working with. Most commonly this is `/home/steam/ROMs`. If you can't find one of these, just rename the respective scph100x.bin BIOS (such as scph1001.bin) to scph550x.bin (such as scph5501.bin) and it will take it. 
 
 #Disc Images
 ***
@@ -246,4 +245,3 @@ To load cg files, load a cgp shader (i.e. one that you can see), increment the p
 
 ##My game won't launch from detect core! (source build only)
 As it was today, 20150607, there are times when building from and active Git source can be a disadvantageous. For all the benefits it brings, there will be times when things break. In this example a [bad commit](https://github.com/libretro/RetroArch/commit/0eacc9ff30835fc4898b0e25806f96dda150d1b0) broke core detection mechanisms for content loaded. However, you can still load the core, then the content just fine.
-
