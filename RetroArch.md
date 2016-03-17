@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Usage](#usage)
+- [Installation](#installation)
   - [Installation via hosted Debian packages](#installation-via-hosted-debian-packages)
   - [Building from source code:](#building-from-source-code)
 - [General](#general)
@@ -11,7 +11,9 @@
 - [Testing](#testing)
   - [Testing machine specifications](#testing-machine-specifications)
   - [Latest Testing Results](#latest-testing-results)
-- [General](#general-1)
+- [General](#general)
+  - [Post-install](#post-install)
+  - [Using the online updater](#using-the-online-updater)
   - [PSX/PS1 BIOS Files](#psxps1-bios-files)
 - [Disc Images](#disc-images)
 - [Input (General)](#input-general)
@@ -20,7 +22,9 @@
   - [Input (Xbox 360 Controllers)](#input-xbox-360-controllers)
   - [Input (Sony PS3 Controllers)](#input-sony-ps3-controllers)
 - [Shaders (source build only)](#shaders-source-build-only)
-- [Tested / known working cores](#tested--known-working-cores)
+- [Cores](#cores)
+ - [How to obtain cores](#how-to-obtain-cores)
+ - [Tested / known working cores](#tested--known-working-cores)
 - [Troubleshoting](#troubleshoting)
   - [Log files](#log-files)
   - [I Can't find my shader core! (source build only)](#i-cant-find-my-shader-core-source-build-only)
@@ -41,7 +45,7 @@ You can also find _great_ information about Retroarch, the emulators themselves,
 # Warning
 Please ensure you have the Debian and Libregeek repositories added. You can reference the main README.md file for complete details.
 
-#Usage
+# Installation
 ***
 
 ## Installation via hosted Debian packages
@@ -80,7 +84,9 @@ For a list of cores, please reference this [libretro-super](https://github.com/l
 
 # General
 ***
-After running the `retroarch-src` or `retroarch` install type, currently you must still perform the following as of 20150910:
+
+## Post-install
+After running the `retroarch-src` or `retroarch` install type, currently you must still perform the following:
 
 * Add "Retroarch-Src" or "Retroarch" (depending on what you used) as a "non-Steam" game using the "+" icon on the Libary section of SteamOS
 *  Transfer any ROMs you had on your system, into appropriate folder structures under `/home/desktop/ROMs`. See the optional [SSH ROM transfer](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster-beta/utilities/ssh-rom-transfer.sh) script.
@@ -93,6 +99,10 @@ After running the `retroarch-src` or `retroarch` install type, currently you mus
 ***Please note:***    
 The `/home/steam/ROMs` directory is a symlink of the source directory, `/home/desktop/ROMs`
 If you **did not** use the `desktop-software.sh` installation method, this symlink will not exist.
+
+## Using the online updater
+
+RetroArch contains an online updater that currently pulls in he latest assests, cores, and shaders. If you wish to have these available as soon as they are built by the [Libretro buildbot](http://buildbot.libretro.com), you _must_ change the applicable directory within the RetroArch settings menu to a directory that is writable by your user. 
 
 # Source build information
 ***
@@ -185,7 +195,18 @@ The Sony Dualshock 3 controller is setup in the same fashion as the above Xbox 3
 
 Shaders are assessed at build time for Retroarch. The pre-requisite pacakge `nvidia-cg-toolkit` is pre-installed before the build kicks off.
 
-#Tested / known working cores
+# Cores
+***
+
+## How to obtain cores
+Cores are available via two methods:
+
+1. Debian packages (e.g. `libretro-desmume`)
+2. The [online updater](#using-the-online-updater) within Retroarch
+
+You have _one_ choice of how you wish to proceed here. The Debian packages install to a standard, but protected, area of `/usr/lib/libretro/`. This is not typically writable by a user. If you wish to have cores available as soon as they are built by the [Libretro buildbot](http://buildbot.libretro.com), you _must_ change your "Core Directory" within the RetroArch settings menu to a directory that is writable by your user. 
+
+##Tested / known working cores
 ***
 You can find a list of cores tested with games already [here](https://github.com/ProfessorKaos64/SteamOS-Tools/edit/testing/docs/Retroarch-Testing-Checklist.md)
 
