@@ -12,6 +12,35 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+# Debugging SteamOS-Tools package issues
+
+If you have trouble installing, upgrading, or using software from packages.libregeek.org, this may be due to several factors:
+
+* Improper `/etc/apt/sources.list.d/` files
+* Improper `/etc/apt/preferences.d/` files
+* Old configuration setup
+* Conflicting repository setups from other sources
+* System upgrade issues preventing installation/upgrade
+
+For most cases, passing the "--repair" argument is sufficient:
+
+```
+cd SteamOS-Tools/
+git pull && ./configure-repos.sh --repair
+```
+
+Aside from this, check the output of these commands
+
+|      command                |              What does it do?                  |
+|-----------------------------|------------------------------------------------|
+|apt-cache policy PKGNAME     | Check the installed version, upgrade version   |
+|apt-get update               | Update source lists                            |
+|apt-get update --fix-missing | Update source lists and try repairing          |
+|apt-get install PKGNAME      | Try to install/upgrade the pkg (update first)  |
+
+If you submit an issue regarding any of the above, please attach a [gist](https://gist.github.com/) of your command output.
+
+For upgrade issues, see the next section "Debugging SteamOS upgrade issues."
 
 # Debugging SteamOS upgrade issues
 If you still get a message in your inbox saying "Restart to update SteamOS" but no matter how many restarts you perform, and it doesn't seem update beyond your current version, you may have an underlying technical issue.
