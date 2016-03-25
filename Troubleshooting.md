@@ -33,7 +33,7 @@ git pull && ./configure-repos.sh --repair
 
 Aside from this, check the output of these commands
 
-|      command                |              What does it do?                  |
+|      command                |              what does it do?                  |
 |-----------------------------|------------------------------------------------|
 |apt-cache policy PKGNAME     | Check the installed version, upgrade version   |
 |apt-get update               | Update source lists                            |
