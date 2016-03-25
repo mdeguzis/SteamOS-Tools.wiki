@@ -2,6 +2,8 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+
+- [Debugging SteamOS-Tools package issues](#debugging-steamos-tools-package-issues)
 - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
   - [Digging further down the rabbit hole**](#digging-further-down-the-rabbit-hole)
   - [Examples of logs with issues](#examples-of-logs-with-issues)
