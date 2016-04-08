@@ -31,6 +31,7 @@ brewmaster
 |------------------|------------------|---------------|----------------------------|-------------------|
 | chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
 |ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
+|libav* packages|Vivid|2.5.10|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 | native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |skype[<sup>1</sup>](#cite1)|Vivid|4.3.0.37|[deb-src](deb-src http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
 
@@ -38,9 +39,6 @@ brewmaster_games
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
-|dolphin-emu|Vivid|5.0~rc-34-9~13|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin Emulator (stable)|
-|dolphin-emu-master|Vivid|5.0+git+r81~13|[Launchpad](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa?field.series_filter=vivid)|Dolphin (daily build)|
-|ppsspp|Vivid|1.1.1-r117|[Launchpad](https://launchpad.net/~ppsspp/+archive/ubuntu/testing)|ppsspp (git)|
 |sm-ssc[<sup>2</sup>](#cite2)|Vivid|5.0~beta3|[deb-src](deb-src http://archive.getdeb.net/ubuntu vivid-getdeb games)|Stepmania|
 |sorr[<sup>3</sup>](#cite3)|Vivid|5.1-1ug|[Launchpad](https://launchpad.net/~ubuntugames/+archive/ubuntu/games)|Streets of Rage Remake|
 
