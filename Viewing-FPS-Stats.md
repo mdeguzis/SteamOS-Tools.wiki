@@ -1,6 +1,10 @@
 # Viewing FPS stats on SteamOS
 Viewing FPS stats on SteamOS is not straightforward at the moment. This is also true for Big Picture Mode users. You may have tried enabling FPS stats in the desktop client in the ordinary Steam for Linux client, only to find that doesn't show up in BPM. You have some options with the custom compositor in SteamOS. One of the following below _should_ work for you.
 
+## Voglperf
+
+`voglperf` is now available via packages.libregeek.org. It may not work with every game (such as wrapper-based games). See https://github.com/ProfessorKaos64/voglperf
+
 ## Using your Xbox 360 gamepad
 
 Previously, FPS stats could be toggled via an Xbox 360 gamepad. However, due to major changes with SteamOS Brewmaster, the previous udev rules in SteamOS Alchemist no longer work. The developer of VaporOS is currently looking into solutions for Brewmaster
