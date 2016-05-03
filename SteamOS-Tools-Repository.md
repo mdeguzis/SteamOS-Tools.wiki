@@ -76,7 +76,7 @@ Pin-Priority:150
 **Import GPG key**
 ```
 gpg --keyserver pool.sks-keyservers.net --recv-keys 8106E72834C589A7
-gpg -a --export 8106E72834C589A7 | sudo apt-key add -
+gpg -a --export 94305D8A19354842 | sudo apt-key add -
 sudo apt-key update
 ```
 
