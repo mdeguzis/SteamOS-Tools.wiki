@@ -34,7 +34,7 @@ There is now a Debian personal repository hosted at packages.libregeek.org. Be s
 
 [SteamoS-Tools Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository)
 
-# Usage
+# Usage of the desktop-software.sh utility
 
 You can run the utility using the following options:
 
@@ -43,12 +43,6 @@ git clone https://github.com/ProfessorKaos64/SteamOS-Tools
 cd SteamOS-Tools
 ./desktop-software.sh [option] [type]
 ```
-
-# Adding installed software to SteamOS
-
-If the installation package installs a proper .desktop file into `/usr/share/applications`, it should show up as an application to add under Settings > Add Library Shortcut. If it does not show up, verify the .desktop file contents as being valid. 
-
-For more information, or information on creating your own desktop file, see [Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games). 
 
 ## Options
 ***
@@ -100,6 +94,12 @@ Installs Chrome and configures "web apps" to be used in SteamOS BPM, controlled 
 ***
 
 Please see the [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch) wiki page.
+
+# Adding installed software to SteamOS
+
+If the installation package installs a proper .desktop file into `/usr/share/applications`, it should show up as an application to add under Settings > Add Library Shortcut. If it does not show up, verify the .desktop file contents as being valid. 
+
+For more information, or information on creating your own desktop file, see [Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games). 
 
 # Please note
 ***
