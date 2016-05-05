@@ -7,6 +7,7 @@
 - [Usage](#usage)
   - [Installation via packaged source build](#installation-via-packaged-source-build)
   - [Building from source code:](#building-from-source-code)
+- [Adding to SteamOS](#adding-to-steamos)
 - [Kodi PVR Addons](#kodi-pvr-addons)
 - [Extra software and addons](#extra-software-and-addons)
 - [Tips and tricks](#tips-and-tricks)
@@ -27,6 +28,7 @@ Please ensure you have this GitHub repository [cloned](https://github.com/Profes
 
 ## Installation via packaged source build
 This packaged version is currently available via the brewmaster and brewmaster dist releases of the Libregeek package repository. Please see the [package repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository) wiki page for more details on release versions available.
+
 ```
 sudo apt-get install kodi
 ```
@@ -44,6 +46,10 @@ cd SteamOS-Tools-Packaging/kodi
 Specify #n is the number of concurrent threads/core threads you wish to use. Typically use 2 for dual-core CPUs, or 4 for quad-core CPUs.
 
 You do not need to specify [extra_opts] or [#cores].
+
+# Adding to SteamOS
+
+If you installed via apt-get, Choose the Kodi shortcut from Settings > Add Shortcut. Otherwise you will need to create your own desktop shortcut in `/usr/share/applications/`
 
 # Kodi PVR Addons
 ***
