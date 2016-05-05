@@ -5,12 +5,11 @@
 - [About](#about)
 - [Enabling Debian and Libregeek sources](#enabling-debian-and-libregeek-sources)
 - [Hosted packages](#hosted-packages)
-- [Adding installed software to SteamOS](#adding-installed-software-to-steamos)
-- [Usage](#usage)
+- [Usage of the desktop-software.sh utility](#usage-of-the-desktop-softwaresh-utility)
   - [Options](#options)
   - [Types](#types)
-- [Warning regarding the retroarch-src type and kodi-src](#warning-regarding-the-retroarch-src-type-and-kodi-src)
   - [Post build instructions for Retroarch](#post-build-instructions-for-retroarch)
+- [Adding installed software to SteamOS](#adding-installed-software-to-steamos)
 - [Please note](#please-note)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
