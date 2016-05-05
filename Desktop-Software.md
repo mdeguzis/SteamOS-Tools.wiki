@@ -15,7 +15,7 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # About
-***
+
 This script aids in installing basic, extra, emulation,or custom 
 sets of Debian software to SteamOS. 
 
@@ -90,7 +90,6 @@ Installs package(s) specifified from Alchemist/Wheezy. You can specify any numbe
 Installs Chrome and configures "web apps" to be used in SteamOS BPM, controlled using a controller
 
 ## Post build instructions for Retroarch
-***
 
 Please see the [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch) wiki page.
 
@@ -101,6 +100,5 @@ If the installation package installs a proper .desktop file into `/usr/share/app
 For more information, or information on creating your own desktop file, see [Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games). 
 
 # Please note
-***
 
 Submit all questions, comments, and pull requests to the issues and pull requests area of this git repository here. `sudo` access is required for package installations. All code is available for review.
