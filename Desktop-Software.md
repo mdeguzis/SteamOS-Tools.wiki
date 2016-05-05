@@ -30,7 +30,7 @@ Please see the [Add Debian Sources and Repositories](https://github.com/Professo
 
 # Hosted packages
 
-There is now a Debian personal repository hosted at packages.libregeek.org. Be sure to check out the "hosted packages" section below! The wiki entry also contains repository information if you should wish to add the repository manually.
+There is now a Debian personal repository hosted at packages.libregeek.org. Be sure to check out the "hosted packages" section below! The wiki entry also contains repository information if you should wish to add the repository manually. Packages hosted at this repository should be installed via `apt-get install [package name]`.
 
 [SteamoS-Tools Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository)
 
