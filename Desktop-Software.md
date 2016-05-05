@@ -5,6 +5,7 @@
 - [About](#about)
 - [Enabling Debian and Libregeek sources](#enabling-debian-and-libregeek-sources)
 - [Hosted packages](#hosted-packages)
+- [Adding installed software to SteamOS](#adding-installed-software-to-steamos)
 - [Usage](#usage)
   - [Options](#options)
   - [Types](#types)
@@ -42,6 +43,12 @@ git clone https://github.com/ProfessorKaos64/SteamOS-Tools
 cd SteamOS-Tools
 ./desktop-software.sh [option] [type]
 ```
+
+# Adding installed software to SteamOS
+
+If the installation package installs a proper .desktop file into `/usr/share/applications`, it should show up as an application to add under Settings > Add Library Shortcut. If it does not show up, verify the .desktop file contents as being valid. 
+
+For more information, or information on creating your own desktop file, see [Working with non-Steam games](https://github.com/ValveSoftware/SteamOS/wiki/Working-with-non-Steam-games). 
 
 ## Options
 ***
