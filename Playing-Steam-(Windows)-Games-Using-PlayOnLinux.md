@@ -29,6 +29,7 @@ This guide will instruct you on how to play games using PlayOnLinux from the Ste
 
 * [PlayOnLinux website](https://www.playonlinux.com/)
 * [PlayOnLinux Explained](http://www.gamersonlinux.com/forum/threads/playonlinux-explained-configure.262/)
+* [PlayOnLinux (Valve dev docs)](https://developer.valvesoftware.com/wiki/Steam_under_Linux)
 
 This process entails several components:
 
