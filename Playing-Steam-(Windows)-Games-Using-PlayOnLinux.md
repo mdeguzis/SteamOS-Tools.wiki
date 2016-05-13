@@ -25,7 +25,10 @@
 
 # About
 ***
-This guide will instruct you on how to play games using PlayOnLinux from the Steam (for Windows) client, using SteamOS. 
+This guide will instruct you on how to play games using PlayOnLinux from the Steam (for Windows) client, using SteamOS. For some general PlayOnLinux information see any of the links below
+
+* [PlayOnLinux website](https://www.playonlinux.com/)
+* [PlayOnLinux Explained](http://www.gamersonlinux.com/forum/threads/playonlinux-explained-configure.262/)
 
 This process entails several components:
 
