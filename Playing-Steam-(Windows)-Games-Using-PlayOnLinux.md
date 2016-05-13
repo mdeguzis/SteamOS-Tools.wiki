@@ -68,11 +68,13 @@ sudo passwd steam
 # Install the required software
 ***
 
-## Note
-be aware there is a more recent package, `playonlinux-unstable` which includes changes that fix the bottom cut-off buttons in the program, includes the Wine control panel, and more.
+## playonlinux vs. playonlinux-unstable
+
+Be aware there is a more recent package, `playonlinux-unstable` which includes changes that fix the bottom cut-off buttons in the program, includes the Wine control panel, and more.
 
 This assumes you have added [Debian sources](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories). 
 
+## Installation commands
 ```
 sudo apt-get install playonlinux x11-utils gksu
 ```
