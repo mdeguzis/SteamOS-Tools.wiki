@@ -48,7 +48,10 @@ Please see [AUTHORS.md](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/br
 * [Desktop shortcut](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/wine/Steam-POL.sh)
 
 # Community-made launcher files
+
 Any available Wine-POL game launchers can be found [here](https://github.com/ProfessorKaos64/SteamOS-Tools/tree/brewmaster/launchers/wine-pol-launchers) under the launchers/wine-pol-launchers directory. 
+
+A list of scripts for PlayOnLinux itself can be found in [this](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/PlayOnLinux-Installer-Scripts) wiki entry.
 
 # Set user passwords
 ***
