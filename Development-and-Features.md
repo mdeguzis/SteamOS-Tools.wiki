@@ -6,7 +6,7 @@
   - [The big cheese - desktop-software.sh](#the-big-cheese---desktop-softwaresh)
 - [Functions](#functions)
 - [Repository structure](#repository-structure)
-- [Upcoming Planned Features](#upcoming-planned-features)
+- [Planned Features / TO-DO List](#planned-features--to-do-list)
 - [Requesting Features](#requesting-features)
 - [Contributing](#contributing)
   - [Merge conflicts](#merge-conflicts)
@@ -67,12 +67,15 @@ This section describes what each directory is on a general level.
 * Supplemental - This directory is not used for much, and may be consolidated into the "extra" directory, or vice-versa. Currently only holds some libraries for Widevine support under Chromium.
 * Utilities - Various tools to supplement desktop-software.sh script types or facilitate other duties, such as building packages, test environments, automation scripts, and more. 
 
-# Upcoming Planned Features
+# Planned Features / TO-DO List
 
-* Figure out a method to use obs-studio in SteamOS BPM.
-* A lot of code cleanup for bash code
-* Display rate tool for Steam session (steamcompmgr)? Possibly some sort of `xrandr --output DVI-I-1 --mode 1920x1080 --rate 144` script
-* Improvements to PlayOnLinux scripts and related utilities
+- [ ] Cleanup of wiki entries, expansion of existing entries
+  - Playing Steam (Windows) Games Using Crossover Linux
+  - Playing Steam (Windows) Games Using Lutris
+- [ ] Figure out a method to use obs-studio in SteamOS BPM.
+- [ ] A lot of code cleanup for bash code
+- [ ] Display rate tool for Steam session (steamcompmgr)? Possibly some sort of `xrandr --output DVI-I-1 --mode 1920x1080 --rate 144` script
+- [ ] Improvements to PlayOnLinux scripts and related utilities
 
 <a name="requests"></a>
 ***
