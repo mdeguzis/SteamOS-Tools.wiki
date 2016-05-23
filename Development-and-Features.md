@@ -69,13 +69,14 @@ This section describes what each directory is on a general level.
 
 # Planned Features / TO-DO List
 
+Please also consider helping out with any open [issues](https://github.com/ProfessorKaos64/SteamOS-Tools/issues).
+
 - [ ] Cleanup of wiki entries, expansion of existing entries
   - Playing Steam (Windows) Games Using Crossover Linux
   - Playing Steam (Windows) Games Using Lutris
 - [ ] Figure out a method to use obs-studio in SteamOS BPM.
 - [ ] A lot of code cleanup for bash code
 - [ ] Display rate tool for Steam session (steamcompmgr)? Possibly some sort of `xrandr --output DVI-I-1 --mode 1920x1080 --rate 144` script
-- [ ] Improvements to PlayOnLinux scripts and related utilities
 
 <a name="requests"></a>
 ***
