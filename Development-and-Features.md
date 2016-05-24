@@ -2,6 +2,7 @@
 
 - [Build scripts](#build-scripts)
 - [Development Cycle](#development-cycle)
+- [LibreGeek Repository information](#libregeek-repository-information)
 - [How it all works](#how-it-all-works)
   - [The big cheese - desktop-software.sh](#the-big-cheese---desktop-softwaresh)
 - [Functions](#functions)
@@ -25,6 +26,14 @@ Generally speaking "unstable" release marks are odd numbers, "stable" release ma
 
 **Packages from repositories that do not specify versions**  
 [0.YYYYMMDD], 0, followed by the current date. The change log should reflect the latest commit. This is done this way so that, if upstream releases and actual version, it will generally supersede the 0.
+
+# LibreGeek Repository information
+
+In the beginning, builds for packaging were done on host systems with `dpkg-buildpackage`, along with standard debian structured files required for packaging .deb packages. Currently, the approach is vastly different, with clean-room building being done via pbuilder. 
+
+When a VPS is spun up by myself, I fire off the [configure-packaging-env.sh](https://github.com/ProfessorKaos64/LibreGeek-Packaging/blob/brewmaster/setup-files/configure-packaging-env.sh) setup script. This installs a few basic packages, configures github information, config files (such as .bashrc), and pbuilder. Packages are built using build scripts at [LibreGeek-Packaging](https://github.com/ProfessorKaos64/LibreGeek-Packaging). These packages are either built to a testing repository, or the stable repository. Once a packaging cycle is complete, packages are processed with reprepro and synced the the [packages.libregeek.org](https://packages.libregeek.org) repository.
+
+If you are interested in contributing build scripts or maintaining them, please use the contact form at [libregeek](http://www.libregeek.org) and choose the subject "LibreGeek development." If you wish to follow existing conventions of build scripts and more, see the [templates](https://github.com/ProfessorKaos64/LibreGeek-Packaging/tree/brewmaster/templates) folder. The key file would be build-script.template.
 
 # Libregeek Repository cycle
 Please see the [SteamOS Tools Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository) wiki page.
