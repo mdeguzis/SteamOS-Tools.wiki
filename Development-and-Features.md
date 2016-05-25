@@ -1,3 +1,26 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Table of contents](#table-of-contents)
+- [Build scripts](#build-scripts)
+- [Development Cycle](#development-cycle)
+- [LibreGeek Repository information](#libregeek-repository-information)
+- [Libregeek Repository cycle](#libregeek-repository-cycle)
+- [Script Routines](#script-routines)
+  - ["desktop-software.sh"](#desktop-softwaresh)
+- [Functions](#functions)
+- [Repository structure](#repository-structure)
+- [Planned Features / TO-DO List](#planned-features--to-do-list)
+- [Requesting Features](#requesting-features)
+- [Contributing](#contributing)
+- [Backporting packages](#backporting-packages)
+- [Debian packaging help and links:](#debian-packaging-help-and-links)
+- [Creating packages](#creating-packages)
+  - [Merge conflicts](#merge-conflicts)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 #Table of contents
 
 - [Build scripts](#build-scripts)
