@@ -40,12 +40,14 @@ Please see the [SteamOS Tools Repository](https://github.com/ProfessorKaos64/Ste
 
 <a name="how-it-works"></a>
 ***
-# How it all works
 
+# Script Routines
 This section notes how this repository is setup to give you a better idea of where objects come from, how to improve upon them, and make suggestions, corrections, or report issues.
 
-## The big cheese - desktop-software.sh
-This file drives all key components for installations. While utilities/ and a few other directories contain some standalone scripts, `desktop-software.sh` drives all of this. Below is a general account of the flow the script.
+## "desktop-software.sh"
+This script used to be the focal point of the repository, running scripted routines to install software that required multiple commands, provide validation for packages, management, and more. Once Debian packaging was solidified, many of these areas are underused, or not used at all. One such exception is "web apps", due to a user-facing menu being utilized, and the desire not to maintain the fast moving Chrome browser as a package. However, it is still used, and should be noted as a piece of the repository.
+
+Below is a general account of the flow the script.
 
 1. User requests a [software type](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/testing-b/desktop-software.sh#L367) to be installed
 2. A [warning screen](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/testing-b/desktop-software.sh#L601) is shown, which also doubles to check, and add upon request, the needed Debian sources.
