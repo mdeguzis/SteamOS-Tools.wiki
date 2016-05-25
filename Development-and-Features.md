@@ -36,7 +36,7 @@
   - [Merge conflicts](#merge-conflicts)
 
 # Build scripts
-Builds scripts are now located at https://github.com/ProfessorKaos64/SteamOS-Tools-Packaging
+Builds scripts are now located at https://github.com/ProfessorKaos64/LibreGeek-Packaging
 
 <a name="dev"></a>
 ***
