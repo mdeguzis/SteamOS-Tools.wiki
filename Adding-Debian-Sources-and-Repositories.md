@@ -12,23 +12,25 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # About
+
 This script automatically adds or removes the Debian and Libreek repositories from SteamOS. Existing source and preferences files are backed up each time the script is ran. Omitting `--enable-testing` will revert you back to the stable Libregeek repository sources.
  
 # Usage
 
-Install and run the utility using the script file provided here:
+Install and run the utility using the script file provided in the root directory:
 ```
- ./configure-repos.sh [install|uninstall|--enable-testing]
+ ./configure-repos.sh  [--default|--repair|--enable-testing|--remove-testing|remove]
 ```
 
 Alternatively, and ideally, clone the repo for easy updates
 ```
 git clone https://github.com/ProfessorKaos64/SteamOS-Tools
 cd SteamOS-Tools
-./add-debian-repos.sh [install|uninstall|--enable-testing]
+./configure-repos.sh [ [--default|--repair|--enable-testing|--remove-testing|remove]
 ```
 
 # packages.libregeek.org
+
 Libregeek now hosts a package repository. The repository currently hosts software for the following releases:
 
 * brewmaster
@@ -37,6 +39,7 @@ There is also a testing branch for software
 * brewmaster_testing
 
 ## Adding the Libregeek sources manually
+
 For whatever reason, if you require or need to add the Libregeek sources manually, please follow [this](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository#manually-adding-the-steamos-tools-repository) wiki entry.
 
 # Issues with the package repository
