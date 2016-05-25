@@ -61,9 +61,6 @@ If you are interested in contributing build scripts or maintaining them, please 
 # Libregeek Repository cycle
 Please see the [SteamOS Tools Repository](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Tools-Repository) wiki page.
 
-<a name="how-it-works"></a>
-***
-
 # Script Routines
 This section notes how this repository is setup to give you a better idea of where objects come from, how to improve upon them, and make suggestions, corrections, or report issues.
 
