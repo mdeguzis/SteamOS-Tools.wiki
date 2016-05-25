@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-
+- [Application segfaults / crashes](#application-segfaults--crashes)
 - [Debugging SteamOS-Tools package issues](#debugging-steamos-tools-package-issues)
 - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
   - [Digging further down the rabbit hole**](#digging-further-down-the-rabbit-hole)
@@ -13,6 +13,24 @@
 - [Kodi crashes frequently for me!](#kodi-crashes-frequently-for-me)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# Application segfaults / crashes
+
+If an application is crashing, or segfaulting, please submit an issues ticket. If you are interested in debugging this, see the [Arch Linux Debugging Guide](https://wiki.archlinux.org/index.php/Step-by-step_debugging_guide) for some guidelines and steps.
+
+As of 20160528, several packaged applications seem to segfault, including:
+
+* VLC (Debian Jessie)
+* Kodi 17 Alpha
+* RetroArch >= 1.3.4
+
+It was found out this was due to `libegl-nvidia0` missing that provides libEGL_nvidia.so*. I added this as a requirement to Retroarch and Kodi 17 in my test repository and it solved both segfault issues. This also fixed the segfault on VLC as well. So, the question is then, what is causing this? Could be the latest driver in use with SteamOS, or how Valve implemented it’s use, did they use a standard installation, or leave out a package? This issue will be revisited at some point soon to ensure the course of action taken here was/is appropriate.
+
+To fix:
+
+```
+sudo apt-get install libegl-nvidia0
+```
 
 # Debugging SteamOS-Tools package issues
 
