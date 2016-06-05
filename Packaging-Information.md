@@ -30,8 +30,8 @@ brewmaster
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
 | chromium-browser| Vivid | 47.0.2526.58 | [Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)| chromium-dev browser|
-|ffmpeg|Vivid|2.5.8|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
-|libav* packages|Vivid|2.5.10|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
+|ffmpeg|Wily|2.7.6|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
+|libav* packages|Wily|2.7.6|[Ubuntu](http://packages.ubuntu.com/vivid/ffmpeg)|FFMPEG|
 | native-client| Vivid|20151119+git|[Launchpad](https://launchpad.net/~saiarcot895/+archive/ubuntu/chromium-dev)|Native Client toolchain|
 |skype[<sup>1</sup>](#cite1)|Vivid|4.3.0.37|[deb-src](deb-src http://archive.canonical.com/ubuntu/vivid partner)| Skype VOIP software |
 
@@ -45,7 +45,8 @@ brewmaster_games
 # Notes regarding Ubuntu vs. Debian releases
 You can find the Debian version on which your Ubuntu version is based in the file: `/etc/debian_version`. For this reason, some packages will get "upgraded" into the 15.04 equivalent. In making a build script for the Kodi stable PPA, it makes life much, much easier to base off of Vivid.
  
-From 11.10 up to 15.04:
+From 11.10 up to 16.04:
+* 16.04  vivid      jessie / sid
 * 15.04  vivid      jessie / sid
 * 14.10  utopic     jessie / sid
 * 14.04  trusty     jessie / sid
