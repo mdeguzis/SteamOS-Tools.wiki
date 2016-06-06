@@ -21,7 +21,6 @@
   - [Update:](#update)
   - [Input (Xbox 360 Controllers)](#input-xbox-360-controllers)
   - [Input (Sony PS3 Controllers)](#input-sony-ps3-controllers)
-- [Shaders (source build only)](#shaders-source-build-only)
 - [Cores](#cores)
   - [How to obtain cores](#how-to-obtain-cores)
   - [Tested / known working cores](#tested--known-working-cores)
@@ -189,11 +188,6 @@ The Sony Dualshock 3 controller is setup in the same fashion as the above Xbox 3
 * Circle is "B"
 * Square is "X"
 * Triange is "Y"
-
-#Shaders (source build only)
-***
-
-Shaders are assessed at build time for Retroarch. The pre-requisite pacakge `nvidia-cg-toolkit` is pre-installed before the build kicks off.
 
 # Cores
 ***
