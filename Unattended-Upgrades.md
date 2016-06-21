@@ -47,7 +47,25 @@ Conffiles:
 
 The command “dpkg-query --showformat='${Conffiles}\n' --show bash” can give you the same information if you need to retrieve only that field. The 32 characters after the filename are the MD5 checksum of the original configuration file provided by the package[<sup>1</sup>](#cite1).
 
+# ready.json
 
+`ready.json` shows contents of what unattended-upgrades processes. This may help troubleshoot upgrade problems.
+
+For instance:
+
+```
+{
+  "autoremovals": [],
+  "blacklisted": [],
+  "kept_back": [],
+  "to_install": {},
+  "to_upgrade": {
+    "libxapian22": "1.2.19-1+deb8u1"
+  },
+  "whitelisted": []
+}
+/run/unattended-upgrades/ready.json (END)
+```
 
 # Problems:
 
