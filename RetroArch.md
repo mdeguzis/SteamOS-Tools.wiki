@@ -63,8 +63,6 @@ sudo apt-get install retroarch retroarch-joypad-autoconfig
 sudo apt-get install libretro-[CORENAME]
 ```
 
-sudo apt-get install
-
 ## Building from source code:
 
 Building Retroarch and Libretro cores from source is called from the main `desktop-software` script.
