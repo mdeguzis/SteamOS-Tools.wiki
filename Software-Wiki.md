@@ -64,6 +64,7 @@ Please note: This listing is not indicative of the entire software library avail
 * [Using testing environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
 * [Videos and tutorials](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Videos-and-Tutorials)
 * [VMware setup notes](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
+* [WINE on SteamOS](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/WINE)
 
 ## Utilities
 * DS4drv
