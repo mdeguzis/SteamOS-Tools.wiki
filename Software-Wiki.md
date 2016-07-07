@@ -19,12 +19,8 @@ Below is a listing of pages in the wiki which correspond with how to install, us
 General SteamOS info should be sourced from the SteamOS wiki. I place/maintain information there that should be more common knowledge, such as changing user passwords and remoting into your SteamOS machine over SSH.
 
 # Upgrading
-Upgrading packages is quite simple. When a new release is put into a given channel (e.g. brewmaster), perform the following from a Terminal window:
-```
-sudo apt-get update
-sudo apt-get upgrade
-```
-__Please__ pay special attention to any package upgrades that seem out of the ordinary. If one of them is from Libregeek, please submit an issues ticket if you believe it to be suspect.
+
+Libregeek packages are upgraded automatically (those from packages.libregeek.org) using the same unattended-upgrades process Valve uses. When a package the Libregeek repository is updated, and a update check is done in SteamOS, you will see the familiar "Reboot to update SteamOS" message notification. If you have any trouble with this process, see [debugging SteamOS upgrade issues](https://github.com/ValveSoftware/SteamOS/wiki/Troubleshooting#debugging-steamos-upgrade-issues)
 
 # Artwork for software
 Steam banners / Artwork exist in the appropriate folder [here](https://github.com/ProfessorKaos64/SteamOS-Tools/tree/brewmaster/artwork). If you request the artwork be removed or altered, due to copyright/trademark, I will gladly honor requests. Artwork is typically made in GIMP, scaled, and/or modified with images. I try my best to use Create Commons work or those marked for non-commercial reuse. Given the existance of [/r/steamgrid](http://reddit.com/r/steamgrid), I did not see an issue with trying to help users of this repository out. I will gladly mark works appropriately in the AUTHORS file.
