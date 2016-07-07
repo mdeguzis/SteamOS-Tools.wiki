@@ -14,9 +14,9 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Summary
-Below is a listing of pages in the wiki which correspond with how to install, use, and otherwise find out information on, items for SteamOS-Tools. 
+Below is a listing of pages in the wiki which correspond with how to install, use, and otherwise find out information on, items for SteamOS-Tools. Please use the "Pages" drop down for all wiki articles. This list does not include miscellaneous items or a complete list of games packages at this time.
 
-Please use the "Pages" drop down for all wiki articles. This list does not include miscellaneous items or a complete list of games packages at this time..
+General SteamOS info should be sourced from the SteamOS wiki. I place/maintain information there that should be more common knowledge, such as changing user passwords and remoting into your SteamOS machine over SSH.
 
 # Upgrading
 Upgrading packages is quite simple. When a new release is put into a given channel (e.g. brewmaster), perform the following from a Terminal window:
@@ -33,6 +33,7 @@ Steam banners / Artwork exist in the appropriate folder [here](https://github.co
 Please note: This listing is not indicative of the entire software library available. For that listing please see the [Package Listings](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information#package-listings) for the Libregeek repository.
 
 ## Main
+* [**SteamOS wiki**](https://github.com/ValveSoftware/SteamOS/wiki/)
 * [Adding Debian software](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Adding-Debian-Sources-and-Repositories)
 * [SteamOS-Tools-specific software scripts](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Desktop-Software#usage)
 * [List of packages hosted on LibreGeek](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Packaging-Information)
