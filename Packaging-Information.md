@@ -5,6 +5,7 @@
 - [About](#about)
 - [Package listings](#package-listings)
 - [Packages sourced by PPA's](#packages-sourced-by-ppas)
+- [Binary-only packages](#binary-only-packages)
 - [Notes regarding Ubuntu vs. Debian releases](#notes-regarding-ubuntu-vs-debian-releases)
 - [Known external deb-src URLs and GPG key strings](#known-external-deb-src-urls-and-gpg-key-strings)
   - [Ubuntu packages](#ubuntu-packages)
@@ -21,6 +22,12 @@ Packages last checked for updates: 20151001
 
 # Package listings
 Please see the [distribution lists](http://packages.libregeek.org/SteamOS-Tools/package_lists/) in the root of the repository pool for a list of packages and which releases they belong to. This is updated each time the pool is synced. Maintaining a separate list was beginning to take too much time. There is a list below that contains packages still sourced by PPA's. Source built package build scripts contain the upsteam source details.
+
+# Binary-only packages
+
+|   package name   |      release     |    version    |           link             | Short description | 
+|------------------|------------------|---------------|----------------------------|-------------------|
+| spotify-client | n/a |  1.0.28.89 | [Spotify website](https://www.spotify.com/us/download/linux/)| Spotify|
 
 # Packages sourced by PPA's
 Below is a list of packages built only from PPAs. This list is maintained to keep track of PPA source links.
