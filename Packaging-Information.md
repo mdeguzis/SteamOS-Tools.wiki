@@ -25,11 +25,14 @@ Please see the [distribution lists](http://packages.libregeek.org/SteamOS-Tools/
 
 # Binary-only packages
 
+These packages have no publicly available source code, or Debian files. There is no choice but to only include the Debian package.
+
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
 | spotify-client | n/a |  1.0.28.89 | [Spotify website](https://www.spotify.com/us/download/linux/)| Spotify|
 
 # Packages sourced by PPA's
+
 Below is a list of packages built only from PPAs. This list is maintained to keep track of PPA source links.
 
 brewmaster
