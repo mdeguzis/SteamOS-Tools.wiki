@@ -6,6 +6,7 @@
 - [Libregeek repository structure and release schedule](#libregeek-repository-structure-and-release-schedule)
   - [Hosted packages on Libregeek](#hosted-packages-on-libregeek)
   - [Manually adding the SteamOS-Tools repository.](#manually-adding-the-steamos-tools-repository)
+  - [jessie-backports](#jessie-backports)
   - [Outdated packages](#outdated-packages)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -39,39 +40,22 @@ For complete details regarding origin, release, and more, please see the [Packag
 
 ## Manually adding the SteamOS-Tools repository.
 ***
-It is highly suggested you use the `add-debian-repos.sh` script in the root of this repository. However, if you wish to only add the steamos-tools repository, its information can be found below. The pin preference value is subject to change. I've found that it seems to play nice with `apt-cache policy` and the order of the universe :)
+It is highly suggested you use the `configure-repos.sh` script in the root of this repository. However, if you wish to only add the steamos-tools repository, its information can be found below. _Please be aware_ that these additional repository resources rely on have Debian repositories added and configured. The pin preference values are subject to change. I've found that it seems to play nice with `apt-cache policy` and the order of the universe :)
 
 **Source list location (preferred)**
 ```
-/etc/apt/sources.list.d/steamos-tools.list
+/etc/apt/sources.list.d/[LIST_NAME]
 ```
 
 **Preferences file location (preferred)**
 ```
-/etc/apt/preferences.d/steamos-tools
+/etc/apt/preferences.d/s[LIST_NAME]
 ```
 
-**Source lists**
+**Files:**
 
-brewmaster
-```
-deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster main games
-deb-src http://packages.libregeek.org/SteamOS-Tools/ brewmaster main games
-```
-
-brewmaster_testing
-```
-deb http://packages.libregeek.org/SteamOS-Tools/ brewmaster_testing main games
-```
-
-**Preferences pinning**
-
-pinned by origin
-```
-Package: *
-Pin: origin "steamos-tools"
-Pin-Priority:150
-```
+* [Sources Lists](https://github.com/ProfessorKaos64/libregeek-repo/tree/master/etc/apt/sources.list.d)
+* [Preferences lists](https://github.com/ProfessorKaos64/libregeek-repo/tree/master/etc/apt/preferences.d)
 
 **Import GPG key**
 ```
@@ -88,6 +72,20 @@ This allows libregeek/SteamOS-Tools packages to be upgrade alongside the Debian 
 sudo cp "$scriptdir/cfgs/apt/60-unattended-steamos-tools" "/etc/apt/apt.conf.d/
 ```
 
+## jessie-backports
+
+`jessie-backports` sources are now disabled and optional. This will be noted below and in the wiki. Despite apt-preferences pinning, I decided that this would be the safest route going forward. If you wish to enable these, uncomment the deb and deb-src lines in `/etc/apt/sources.list.d/jessie-backports`:
+
+```
+# Debian-Jessie backports repo
+# These sources are now disabled. At your own risk, you can enable them. 
+# Package conflicts, and OS update flags in SteamOS, despite apt-pinning, may occur.
+
+# deb http://httpredir.debian.org/debian/ jessie-backports main contrib non-free
+# deb-src http://httpredir.debian.org/debian/ jessie-backports main contrib non-free
+```
+
 ## Outdated packages
 ***
+
 If you or anyone should see a package that is out of date, please let me know. I will try to accomdate updating it in a reasonable amount of time. You can do this by submitting an issues ticket. Most packages that are rebuilt from Ubuntu, are of the Trust release, but this is subject to change.
