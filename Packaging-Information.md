@@ -9,6 +9,7 @@
 - [Notes regarding Ubuntu vs. Debian releases](#notes-regarding-ubuntu-vs-debian-releases)
 - [Known external deb-src URLs and GPG key strings](#known-external-deb-src-urls-and-gpg-key-strings)
   - [Ubuntu packages](#ubuntu-packages)
+  - [Backports packages](#backports-packages)
   - [Binary-only packages](#binary-only-packages)
     - [Spotify](#spotify)
 - [Annotations](#annotations)
@@ -23,7 +24,7 @@ Packages last checked for updates: 20151001
 # Package listings
 Please see the [distribution lists](http://packages.libregeek.org/SteamOS-Tools/package_lists/) in the root of the repository pool for a list of packages and which releases they belong to. This is updated each time the pool is synced. Maintaining a separate list was beginning to take too much time. There is a list below that contains packages still sourced by PPA's. Source built package build scripts contain the upsteam source details.
 
-# Backports pacakges
+# Backports packages
 
 |   package name   |      release     |    version    |           link             | Short description | 
 |------------------|------------------|---------------|----------------------------|-------------------|
