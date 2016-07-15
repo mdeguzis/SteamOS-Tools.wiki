@@ -58,7 +58,18 @@ Aside from this, check the output of these commands
 |apt-get update --fix-missing | Update source lists and try repairing          |
 |apt-get install PKGNAME      | Try to install/upgrade the pkg (update first)  |
 
-If you submit an issue regarding any of the above, please attach a [gist](https://gist.github.com/) of your command output.
+
+If you submit an issue regarding any of the above, please attach a [gist](https://gist.github.com/) of your command output. 
+
+**Still having trouble?**
+
+If an upgrade/versioning issue snuck into the repository, try remove/purge options with apt-get to install the correct version:
+
+```
+sudo apt-get remove ffmpeg
+sudo apt-get update
+sudo apt-get install ffmpeg
+```
 
 For upgrade issues, see the next section "Debugging SteamOS upgrade issues."
 
