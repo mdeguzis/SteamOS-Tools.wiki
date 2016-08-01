@@ -6,10 +6,17 @@ Info for ftequake. TODO....
 
 ## I can't save the video settings!
 
-This is likely a permissions issue. 
+I am still looking into this. What seems to work, is adding `vid_restart "1"` below to your video section:
 
-that said, that should be owned by root or something so other engines shouldn't be able to write there anywa
-so yeah, 644 for the root-owned basedir
-<Spoike> then other engines can't go and write configs with silly vid_restarts in them! mwahaha! MY PRECIOUUUUS... *cough*
-<Spoike> also make sure you don't have vid_desktopsettings set, because that'll try and query the desktop settings instead of using vid_width+vid_height
-<Spoike> but then so will having either of those set to 0
+```
+// Video config
+vid_desktopsettings "0" //Ignore the values of vid_width and vid_height, and just use the same settings that are used for the desktop.
+vid_displayfrequency ""
+vid_height "768"        //The screen height to attempt to use, in physical pixels. 0 means use desktop resolution.
+vid_width "1366"        //The screen width to attempt to use, in physical pixels. 0 means use desktop resolution.
+...
+vid_wait "0"
+vid_restart "1"
+```
+
+This should work, and has worked for me in situations like this. Other than this, it could mean there are permissions issues in/on your id1/ folder, or a `vid_restart` command in another conflicting configuration file.
