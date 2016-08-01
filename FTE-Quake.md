@@ -6,7 +6,7 @@ Info for FTE Quake
 
 ## I can't save the video settings!
 
-I am still looking into this. What seems to work, is adding `vid_restart "1"` below to your video section:
+I am still looking into this. What seems to work, is adding `vid_restart "1"` below to your video section in `$HOME/.fte/id1/fte.cfg`:
 
 ```
 // Video config
