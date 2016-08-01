@@ -4,7 +4,7 @@ Info for FTE Quake
 
 # Console commands
 
-See: [The Console Commands List](https://www.eecis.udel.edu/~portnoi/quake/quakecom.html)
+See: [The Console Commands List](http://quake.wikia.com/wiki/Console_Commands)
 
 # Troubleshooting
 
