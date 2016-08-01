@@ -1,6 +1,6 @@
 # About
 
-Info for ftequake. TODO....
+Info for FTE Quake
 
 # Troubleshooting
 
@@ -19,4 +19,4 @@ vid_wait "0"
 vid_restart "1"
 ```
 
-This should work, and has worked for me in situations like this. Other than this, it could mean there are permissions issues in/on your id1/ folder, or a `vid_restart` command in another conflicting configuration file.
+This should work, and has worked for me in situations like this. Other than this, it could mean there are permissions issues in/on your id1/ folder, or a `vid_restart` command in another conflicting configuration file. You may have to remove this hack, if you wish to change the video settings again.
