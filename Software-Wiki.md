@@ -52,7 +52,7 @@ Please note: This listing is not indicative of the entire software library avail
 * MPV (git)
 * OBS-Studio
 * [OpenPHT](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/OpenPHT)
-* Plex Media Player (experimental manual build ok, but requires plexpass)
+* [Plex Media Player](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Plex-Media-Player) (experimental manual build ok, but requires plexpass)
 * [Samba Shares](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Connecting-to-Samba-shares)
 * Skype
 * [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
