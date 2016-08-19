@@ -14,10 +14,7 @@ Until then, or a better route is discovered, the following is required to instal
 Installation:
 
 ```
-sudo apt-get install libass5=0.13.2+git+bsos1-1
+sudo apt-get install -t brewmaster_testing libass5
 sudo apt-get install plex-media-player
 ```
-
-Please reference the current version of libass5 from the [package repository](http://packages.libregeek.org/steamos-tools/package_lists/brewmaster_testing_main.txt). You must use the exact version.
-
 # Troubleshooting
