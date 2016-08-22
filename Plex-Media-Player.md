@@ -15,6 +15,6 @@ Installation:
 
 ```
 sudo apt-get install -t brewmaster_testing libass5
-sudo apt-get install plex-media-player
+sudo apt-get install plexmediaplayer
 ```
 # Troubleshooting
