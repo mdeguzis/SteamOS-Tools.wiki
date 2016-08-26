@@ -6,7 +6,7 @@ Decaf is an **experimental** research project
 
 [Decaf](https://github.com/decaf-emu/decaf-emu) is an open source project dedicated to researching Wii U emulation. The project Licensed under the terms of the GNU General Public License, version 2 or later (GPLv2+). You can discuss decaf at `#wiiu-emu` on freenode.
 
-This package is available via the [decaf](http://packages.libregeek.org/steamos-tools/pool/games/d/decaf/) package at packages.libregeek.org. This requires use of the testing repository. See README.md in the root of this repository for enabling this repository.
+This package is available via the [decaf package](http://packages.libregeek.org/steamos-tools/pool/games/d/decaf/)  at packages.libregeek.org. This requires use of the testing repository. See README.md in the root of this repository for enabling this repository.
 
 ```
 sudo apt-get install decaf
