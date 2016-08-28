@@ -97,9 +97,9 @@ After running the `retroarch-src` or `retroarch` install type, currently you mus
 The `/home/steam/ROMs` directory is a symlink of the source directory, `/home/desktop/ROMs`
 If you **did not** use the `desktop-software.sh` installation method, this symlink will not exist.
 
-## Using the online updater
+# Using the online updater
 
-RetroArch contains an online updater that currently pulls in he latest assests, cores, and shaders. If you wish to have these available as soon as they are built by the [Libretro buildbot](http://buildbot.libretro.com), you _must_ change the applicable directory within the RetroArch settings menu to a directory that is writable by your user. 
+RetroArch contains an online updater that currently pulls in the latest asests, cores, and shaders. If you wish to have these available as soon as they are built by the [Libretro buildbot](http://buildbot.libretro.com), you _must_ change the applicable directory within the RetroArch settings menu to a directory that is writable by your user. 
 
 The suggested directory is: `~/.config/retroarch/cores/`
 
