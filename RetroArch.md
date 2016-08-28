@@ -24,7 +24,7 @@
 - [Cores](#cores)
   - [How to obtain cores](#how-to-obtain-cores)
   - [Tested / known working cores](#tested--known-working-cores)
-- [Troubleshoting](#troubleshoting)
+- [Troubleshooting](#troubleshooting)
   - [Log files](#log-files)
   - [I Can't find my shader core! (source build only)](#i-cant-find-my-shader-core-source-build-only)
   - [My game won't launch from detect core! (source build only)](#my-game-wont-launch-from-detect-core-source-build-only)
@@ -100,6 +100,8 @@ If you **did not** use the `desktop-software.sh` installation method, this symli
 ## Using the online updater
 
 RetroArch contains an online updater that currently pulls in he latest assests, cores, and shaders. If you wish to have these available as soon as they are built by the [Libretro buildbot](http://buildbot.libretro.com), you _must_ change the applicable directory within the RetroArch settings menu to a directory that is writable by your user. 
+
+The suggested directory is: `~/.config/retroarch/cores/`
 
 ##PSX/PS1 BIOS Files
 
@@ -202,7 +204,7 @@ You have _one_ choice of how you wish to proceed here. The Debian packages insta
 ***
 You can find a list of cores tested with games already [here](https://github.com/ProfessorKaos64/SteamOS-Tools/edit/testing/docs/Retroarch-Testing-Checklist.md)
 
-#Troubleshoting
+#Troubleshooting
 ***
 
 ## Log files
