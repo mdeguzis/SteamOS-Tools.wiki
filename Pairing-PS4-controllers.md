@@ -51,6 +51,22 @@ Install ds4drv using the following command:
 ```
 sudo apt-get install ds4drv
 ```
+
+## Enabling the ds4drv service
+
+The service should start itself after installation. If it does not, try the following:
+
+```
+sudo systemctl enable ds4drv.service
+sudo systemctl start ds4drv.service
+```
+
+Now, check the status of the service:
+
+```
+sudo systemctl status ds4drv.status
+```
+
 ## Pairing
 After prerequisites packages are installed, some post-install configuration steps will fire off. The systemd service should now be running. To Pair your PS4 controller, please press the **Share button, followed by the PS** button. The front LED will rapidly flash. After about 4-8 seconds, it should change to a solid color, indicating pairing completion. If you experience issues pairing, please reboot.
 
