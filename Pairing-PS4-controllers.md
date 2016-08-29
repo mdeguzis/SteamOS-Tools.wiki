@@ -42,7 +42,7 @@ A video tutorial can be found at the [[Videos-and-Tutorials]] wiki page.
 # ds4drv method
 ***
 ## Prerequisites
-You will need to properly have added the Debian and Libregeek sources added to your system, You can use the `add-debian-repos.sh` script in the main SteamOS-Tools repository to add these automatically. You will need a supported bluetooth receiver, a generic listing of which can be found [here](http://elinux.org/RPi_USB_Bluetooth_adapters). You will also need a micro-USB cable for your PS3 controller to pair it to the bluetooth receiver, commonly used with mobile phones ([example](http://cdn.instructables.com/FGN/DYBR/GAPV7ZJX/FGNDYBRGAPV7ZJX.MEDIUM.jpg)).
+You will need to properly have added the Debian and Libregeek sources added to your system, You can use the `configure-repos.sh` script in the main SteamOS-Tools repository to add these automatically. You will need a supported bluetooth receiver, a generic listing of which can be found [here](http://elinux.org/RPi_USB_Bluetooth_adapters). You will also need a micro-USB cable for your PS3 controller to pair it to the bluetooth receiver, commonly used with mobile phones ([example](http://cdn.instructables.com/FGN/DYBR/GAPV7ZJX/FGNDYBRGAPV7ZJX.MEDIUM.jpg)).
  
 ## Installing
 As of 20151122, ds4drv is now packaged for packages.libregeek.org. You must have enabled the Debian/Libregeek repositories noted in the main readme file for this repository.
