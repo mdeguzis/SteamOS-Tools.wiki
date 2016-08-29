@@ -18,7 +18,7 @@
 - [Disc Images](#disc-images)
 - [Input (General)](#input-general)
 - [Input](#input)
-  - [Update:](#update)
+  - [RetroArch Controller system](#retroarch-controller-system)
   - [Input (Xbox 360 Controllers)](#input-xbox-360-controllers)
   - [Input (Sony PS3 Controllers)](#input-sony-ps3-controllers)
 - [Cores](#cores)
@@ -155,25 +155,16 @@ Mednafen requires you to load games through CUE sheets. Ensure that the CUE shee
 
 #Input (General)
 ***
-Please take note of the following general modifications:
 
-* Save state: Left-thumbstick click (L3)
-* Load state: Right-thumbstick click (R3)
-* Show Retroarch menue: back/select
-* Exit Game: Enter menu, choose "Quit Retroarch"
- 
-Please note: The center button of either the Sony or Microsoft controllers is not ideal for opening the Retroarch menu or quitting Retroarch. Steam Big Picture Mode / SteamOS uses this button by default to bring up the Steam overlay. Save states are not supported on all consoles/cores.
-
-Each controller preset, if chosen during the Retroarch post-install sequence, is preset for 4 players maxiumum. If you wish to configure more, please use the input settings section of Retroarch.
 
 #Input
 ***
 
-## Update:
-Please take note that very recently, joypad autoconfigs were added to the source build version, `retroarch-src`, and the below will soon no longer apply.
+Below is all available known information for gamepad input and control. Please submit suggestions as an issues ticket.
 
-Below is all available known information for gamepad input and control.
-Please submit suggestions as an issues ticket.
+## RetroArch Controller system
+
+RetroArch uses a weighted system to pull which controller configuration it should use(see: [here](https://github.com/libretro/RetroArch/issues/1933)). Priority is given to the file that matches the name:vid:pid triplet, and then falls back to file that matches just vid:pid, and finally to file that matches just the name. You can reference the list of configurations at the [retroarch-joypad-autoconfig](https://github.com/libretro/retroarch-joypad-autoconfig) GitHub repository.
 
 ##Input (Xbox 360 Controllers)
 The Xbox controllers are mapped exactly has Retroarch has requested each button to be. See the below diagram.
