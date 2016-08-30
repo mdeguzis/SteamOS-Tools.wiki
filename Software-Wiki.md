@@ -40,6 +40,7 @@ Please note: This listing is not indicative of the entire software library avail
 * Dolphin
 * [Ice](https://github.com/ProfessorKaos64/Ice)
 * [Itch.io](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/itch.io)
+* [lgogdownloader](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/lgogdownloader)
 * [Lutris](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Lutris)
 * PCSX2
 * [Retroarch](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Retroarch)
