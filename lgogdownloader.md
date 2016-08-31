@@ -24,6 +24,13 @@ lgogdownloader --list
 
 See [this captured log](https://gist.github.com/ProfessorKaos64/8edea08ee9eb8e0b20362dec8e0123c0) for more. Originally thought to be an openssl version issue, it is infact a problem with an old version of `libssl1.0.0`. Debian Jessie has the current and worked version. Several troubleshooting steps outlined [upstream at logdownloader](https://github.com/Sude-/lgogdownloader/issues/77) confirmed this suspicion.
 
+To correct this in the meantime, you can install the correct version of the following two packages from Debian Jessie upstream:
+
+```
+sudo apt-get install openssl=1.0.1t-1+deb8u2
+sudo apt-get install libssl1.0.0=1.0.1t-1+deb8u2
+```
+
 Upstream issue ticket: https://github.com/ValveSoftware/SteamOS/issues/557
 
 ## HTTP Login Failed due to reCAPTCHA
