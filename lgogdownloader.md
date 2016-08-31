@@ -20,11 +20,15 @@ lgogdownloader --list
 
 # Common issues
 
-## HTTP Login Failed
+## Login fails with "SSL certificate problem: unable to get local issuer certificate"
+
+See [this captured log](https://gist.github.com/ProfessorKaos64/8edea08ee9eb8e0b20362dec8e0123c0) for more. Originally thought to be an openssl version issue, it is infact a problem with an old version of `libssl1.0.0`. Debian Jessie has the current and worked version. Several troubleshooting steps outlined [upstream at logdownloader](https://github.com/Sude-/lgogdownloader/issues/77) confirmed this suspicion.
+
+Upstream issue ticket: https://github.com/ValveSoftware/SteamOS/issues/557
+
+## HTTP Login Failed due to reCAPTCHA
 
 >Login form contains reCAPTCHA. Login with browser and export cookies to ...
-
-**Resolution**
 
 Too many login attempts can prompt a [reCAPTCHA](https://www.google.com/recaptcha) challenge, which the downloader cannot handle. Wait 1 hour minutes and try again. This was confirmed via GOG support. In extreme cases, the timeout can be 24 hours. If you do not want to wait, do as told and export your cookies file to the specified directory. 
 
