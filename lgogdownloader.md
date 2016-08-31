@@ -26,7 +26,7 @@ lgogdownloader --list
 
 **Resolution**
 
-Too many login attempts can prompt a [reCAPTCHA](https://www.google.com/recaptcha) challenge, which the downloader cannot handle. Wait 30 minutes and try again. If you do not want to wait, do as told and export your cookies file to the specified directory.
+Too many login attempts can prompt a [reCAPTCHA](https://www.google.com/recaptcha) challenge, which the downloader cannot handle. Wait 1 hour minutes and try again. This was confirmed via GOG support. In extreme cases, the timeout can be 24 hours. If you do not want to wait, do as told and export your cookies file to the specified directory. 
 
 # Exporting cookies
 
