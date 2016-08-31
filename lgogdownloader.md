@@ -34,6 +34,8 @@ If you need to export cookies, check one of the available entries below.
 
 ## Chrome
 
+This can be done manually, but is far easier with the popular Chrome Extension ["Cookies.txt"](https://chrome.google.com/webstore/detail/cookietxt-export/lopabhfecdfhgogdbojmaicoicjekelh?hl=en).
+
 ## Chrome (Android)
 
 This is not an easy task, but it [can be done](http://note.taable.com/post/15FC/forum.xda-developers.com/general/general/how-export-cookies-android-chrome-t3376277).
