@@ -4,6 +4,7 @@
 
 - [About](#about)
 - [Warning](#warning)
+- [Web Player](#web-player)
 - [Installation](#installation)
   - [Installation via hosted Debian packages](#installation-via-hosted-debian-packages)
   - [Building from source code:](#building-from-source-code)
@@ -43,6 +44,10 @@ You can also find _great_ information about Retroarch, the emulators themselves,
 
 # Warning
 Please ensure you have the Debian and Libregeek repositories added. You can reference the main README.md file for complete details.
+
+# Retroarch Web Player
+
+A beta recently surfaced of the RetroArch "Web Player." You can check out some footage of it in action [here](https://www.youtube.com/watch?v=ftOqxxJ2EMw). Try it out over at https://buildbot.libretro.com/web/.
 
 # Installation
 ***
