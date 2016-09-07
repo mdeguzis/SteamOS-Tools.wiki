@@ -4,7 +4,7 @@
 
 - [About](#about)
 - [Warning](#warning)
-- [Web Player](#web-player)
+- [RetroArch Web Player](#retroarch-web-player)
 - [Installation](#installation)
   - [Installation via hosted Debian packages](#installation-via-hosted-debian-packages)
   - [Building from source code:](#building-from-source-code)
