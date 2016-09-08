@@ -58,10 +58,11 @@ A beta recently surfaced of the RetroArch "Web Player." You can check out some f
 ```
 
 This will install all retroroch packages, all the libretro cores, and install samba for public shares access. It will also perform post-configuration actions such as:
-* Set directories for ease of use when handling ROMs, save files, and more.
+
+* Set some directories for ease of use
 * Setup a public samba share for network access
 
-If you do not want to install all cores, you can skip the routine above and install them separately. Instead of [CORENAME], you can use an asterisk ("*") to install all cores. 
+If you do not want to install all cores, you can skip the routine above and install them separately. Instead of [CORENAME], you can use an asterisk (i.e. `libretro-*`) to install all cores. 
 
 ```
 sudo apt-get install retroarch retroarch-joypad-autoconfig
