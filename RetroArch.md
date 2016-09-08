@@ -14,8 +14,6 @@
   - [PSX/PS1 BIOS Files](#psxps1-bios-files)
 - [Source build information](#source-build-information)
 - [Demonstration video](#demonstration-video)
-- [Testing](#testing)
-  - [Testing machine specifications](#testing-machine-specifications)
 - [Disc Images](#disc-images)
 - [Input (General)](#input-general)
 - [Input](#input)
@@ -128,31 +126,10 @@ This video comes courtesy of Ryochan7, Thanks!
 [![ScreenShot](http://i.imgur.com/4m3CP2R.png)](https://www.youtube.com/watch?v=4wcIWG-WsXY)
 (**Click to Play**)
 
-#Testing
-
-##Testing machine specifications
-
-**SteamOS-Test**  
-* CPU: Intel Core 2 Quad Q9550
-* RAM: 6 GB DDR2
-* HDD: Seagate 7400 RPM
-* GPU: Nvidia GT 640
-
-**SteamOS Primary**  
-* CPU: Intel Core i5 2500k
-* RAM: 8 GB DDR3
-* HDD: Seagate SSHD
-* GPU: Nvidia GTX 770 SC
-
-**SteamOS Secondary**  
-* CPU: Intel Core i5 2500k
-* RAM: 16 GB DDR3
-* HDD: Intel SSD
-* GPU: Nvidia GTX 550 Ti
-
 #General
 ***
-Since the "system" directory of Retroarch is pre-configured to `/home/<user>/ROMs`, you'll want to also dump your BIOS files in this location as well.
+
+If you used the desktop-software method, the "system" directory of Retroarch is pre-configured to `/home/<user>/ROMs`, so you'll want to also dump your BIOS files in this location as well.
 
 #Disc Images
 ***
