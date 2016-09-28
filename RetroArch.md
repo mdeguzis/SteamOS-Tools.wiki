@@ -24,6 +24,7 @@
   - [How to obtain cores](#how-to-obtain-cores)
   - [Tested / known working cores](#tested--known-working-cores)
 - [Troubleshooting](#troubleshooting)
+  - [Steam Controller - B button crashes RetroArch](#steam-controller-b-button-crashes-retroarch)
   - [Log files](#log-files)
   - [I Can't find my shader core! (source build only)](#i-cant-find-my-shader-core-source-build-only)
   - [My game won't launch from detect core! (source build only)](#my-game-wont-launch-from-detect-core-source-build-only)
@@ -180,6 +181,16 @@ You can find a list of cores tested with games already [here](https://github.com
 
 #Troubleshooting
 ***
+
+## Steam Controller B button crashes RetroArch!
+
+The problem, that "B" crashes RetroArch at random, can be worked-around by changing the hotkey for closing RetroArch to another key than "ESC". The issue is that it's starting in keyboard mode, where B is mapped to ESC. For some reason, you can still traverse the menu with this. This could be due to the Steam Controller sending "B" vs. RetroArch 
+
+Alternative:
+
+You could also install [SC-Controller](https://github.com/ynsta/steamcontroller) and ran sc-xbox.py start. This causes it to emulate an XBOX 360 controller and it seems to work fine. As for why it allows you to traverse the menu I cannot say, in my case pressing B at any time caused RetroArch to close. You can use evtest to identify which mode it is in, so I recommend doing that.
+
+See: [retroarch-joypad-autoconfig/issues/225](https://github.com/libretro/retroarch-joypad-autoconfig/issues/225)
 
 ## Log files
 Log files are not typically enabled automatically. Achieving logging (if needed) can be achieved in a few short steps. For a description of log levels, please see the default [upstream config file](https://github.com/libretro/RetroArch/blob/master/retroarch.cfg#L43)
