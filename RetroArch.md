@@ -11,7 +11,7 @@
 - [General](#general)
   - [Post-install](#post-install)
   - [Using the online updater](#using-the-online-updater)
-  - [PSX/PS1 BIOS Files](#psxps1-bios-files)
+  - [BIOS Files](#bios-files)
 - [Source build information](#source-build-information)
 - [Demonstration video](#demonstration-video)
 - [Disc Images](#disc-images)
@@ -108,15 +108,15 @@ RetroArch contains an online updater that currently pulls in the latest asests, 
 
 The suggested directory is: `~/.config/retroarch/cores/`
 
-##PSX/PS1 BIOS Files
+## BIOS Files
 
-Mednafen is very picky about which BIOS to use. The ones that you might need are:
+Here is an exmaple for PSX/PS1 BIOS files. Mednafen is very picky about which BIOS to use. The ones that you might need are:
 
 * scph5500.bin
 * scph5501.bin
 * scph5502.bin
 
-Copy this file to the `$HOME/ROMs` directory of the user you are working with. Most commonly this is `/home/steam/ROMs`. If you can't find one of these, just rename the respective scph100x.bin BIOS (such as scph1001.bin) to scph550x.bin (such as scph5501.bin) and it will take it. 
+Copy this file to wherever you assigned the "system" directory. If unassigned, this would fall under the same directory as the game ROM. Be careful of case, as some systems expect lower or uppercase BIOS file names.
 
 # Source build information
 ***
