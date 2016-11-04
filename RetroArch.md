@@ -22,7 +22,6 @@
   - [Input (Sony PS3 Controllers)](#input-sony-ps3-controllers)
 - [Cores](#cores)
   - [How to obtain cores](#how-to-obtain-cores)
-  - [Tested / known working cores](#tested--known-working-cores)
 - [Troubleshooting](#troubleshooting)
   - [Steam Controller - B button crashes RetroArch](#steam-controller-b-button-crashes-retroarch)
   - [Log files](#log-files)
@@ -174,10 +173,6 @@ Cores are available via two methods:
 2. The [online updater](#using-the-online-updater) within Retroarch
 
 You have _one_ choice of how you wish to proceed here. The Debian packages install to a standard, but protected, area of `/usr/lib/libretro/`. This is not typically writable by a user. If you wish to have cores available as soon as they are built by the [Libretro buildbot](http://buildbot.libretro.com), you _must_ change your "Core Directory" within the RetroArch settings menu to a directory that is writable by your user. 
-
-##Tested / known working cores
-***
-You can find a list of cores tested with games already [here](https://github.com/ProfessorKaos64/SteamOS-Tools/edit/testing/docs/Retroarch-Testing-Checklist.md)
 
 #Troubleshooting
 ***
