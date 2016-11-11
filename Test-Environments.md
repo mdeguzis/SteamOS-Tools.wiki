@@ -7,9 +7,9 @@ Builds a Debian Wheezy/Jessie, or SteamOS (brewmaster) chroot for testing. Curre
 
 Install and run the utility using the script file provided here:
 ```
-git clone https://github.com/ProfessorKaos64/SteamOS-Tools
-cd SteamOS-Tools/utilities/build-scripts
-./build-test-chroot.sh [type] [release] [arch]
+git clone https://github.com/ProfessorKaos64/LIbreGeek-Packaging
+cd setup-files
+./build-debian-test-chroot.sh [type] [release] [arch]
 ```
 
 ## OS Types: 
