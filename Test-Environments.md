@@ -1,9 +1,8 @@
 # Using a Debian chroot
 ***
-# About
-Builds a Debian Wheezy/Jessie, or SteamOS (brewmaster) chroot for testing. Currently _**only**_ available for use on Debian-based Linux distributions.
+This option builds a Debian Wheezy/Jessie, or SteamOS (brewmaster) chroot for testing. Currently _**only**_ available for use on Debian-based Linux distributions.
 
-# Usage
+## Usage
 
 Install and run the utility using the script file provided here:
 ```
@@ -24,7 +23,7 @@ Releases (steamOS/Beta type): [alchemist | alchemist_beta | brewmaster | brewmas
 ## Arch
 i386 or amd64
 
-# Please note
+## Please note
 
 Submit all questions, comments, and pull requests to the issues and pull requests area of this git repository.
 
