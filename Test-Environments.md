@@ -28,7 +28,7 @@ i386 or amd64
 Submit all questions, comments, and pull requests to the issues and pull requests area of this git repository.
 
 # Using docker
-You can omit the `-t -t <docker_user>/<tag>` potion. The argument is optional. Existing docker images can be found at [professorkaos64/steamos](https://hub.docker.com/r/professorkaos64/steamos/). There is no need to install the keyring package if you are building this directly from SteamOS. The `docker.io` package is available from packages.libregeek.org.
+You can omit the `-t -t <docker_user>/<tag>` potion. The argument is optional. Existing docker images can be found at [professorkaos64/steamos](https://hub.docker.com/r/professorkaos64/steamos/). There is no need to install the keyring package if you are building this directly from SteamOS. The `docker.io` package is available from Jessie backports.
 
 prerequisite packages:
 ```
