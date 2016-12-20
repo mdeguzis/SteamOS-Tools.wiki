@@ -51,16 +51,8 @@ A beta recently surfaced of the RetroArch "Web Player." You can check out some f
 ***
 
 ## Installation via hosted Debian packages
-```
-./desktop-software.sh install retroarch
-```
 
-This will install all retroroch packages, all the libretro cores, and install samba for public shares access. It will also perform post-configuration actions such as:
-
-* Set some directories for ease of use
-* Setup a public samba share for network access
-
-If you do not want to install all cores, you can skip the routine above and install them separately. Instead of [CORENAME], you can use an asterisk (i.e. `libretro-*`) to install all cores. 
+If you do not want to install all cores, you can skip the routine above and install them separately. Instead of [CORENAME], you can use an asterisk (i.e. `libretro-*`) to install all cores. The list of cores can be referenced from [this list](http://packages.libregeek.org/steamos-tools/package_lists/brewmaster_games.txt)
 
 ```
 sudo apt-get install retroarch retroarch-joypad-autoconfig
@@ -87,11 +79,12 @@ For a list of cores, please reference this [libretro-super](https://github.com/l
 ***
 
 ## Post-install
-After running the `retroarch-src` or `retroarch` install type, currently you must still perform the following:
 
-* Add "Retroarch-Src" or "Retroarch" (depending on what you used) as a "non-Steam" game using the "+" icon on the Libary section of SteamOS
-*  Transfer any ROMs you had on your system, into appropriate folder structures under `/home/desktop/ROMs`. See the optional [SSH ROM transfer](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster-beta/utilities/ssh-rom-transfer.sh) script.
-*  Due to auto-detection now being used for all gamepads, when you start Retroarch, it is suggested to set the following in Settings > Input Hokey Binds:
+If you installing via the `retroarch-src` or  install type, currently you must still perform the following:
+
+* Add "Retroarch-Src" as a "non-Steam" game using the "+" icon on the Libary section of SteamOS
+*  Transfer any ROMs you had on your system, into appropriate folder structures under `/home/desktop/ROMs`.
+*  Due to auto-detection now being used for all gamepads, when you start RetroArch, it is suggested to set the following in Settings > Input Hokey Binds:
  * Save State
  * Load State
  * Quit Retroarch
@@ -103,13 +96,13 @@ If you **did not** use the `desktop-software.sh` installation method, this symli
 
 # Using the online updater
 
-RetroArch contains an online updater that currently pulls in the latest asests, cores, and shaders. If you wish to have these available as soon as they are built by the [Libretro buildbot](http://buildbot.libretro.com), you _must_ change the applicable directory within the RetroArch settings menu to a directory that is writable by your user. 
+RetroArch contains an online updater that currently pulls in the latest assets, cores, and shaders. If you wish to have these available as soon as they are built by the [Libretro buildbot](http://buildbot.libretro.com), you _must_ change the applicable directory within the RetroArch settings menu to a directory that is writable by your user. 
 
 The suggested directory is: `~/.config/retroarch/cores/`
 
 ## BIOS Files
 
-Here is an exmaple for PSX/PS1 BIOS files. Mednafen is very picky about which BIOS to use. The ones that you might need are:
+Here is an example for PSX/PS1 BIOS files. Mednafen is very picky about which BIOS to use. The ones that you might need are:
 
 * scph5500.bin
 * scph5501.bin
@@ -126,12 +119,12 @@ This video comes courtesy of Ryochan7, Thanks!
 [![ScreenShot](http://i.imgur.com/4m3CP2R.png)](https://www.youtube.com/watch?v=4wcIWG-WsXY)
 (**Click to Play**)
 
-#General
+# General
 ***
 
-If you used the desktop-software method, the "system" directory of Retroarch is pre-configured to `/home/<user>/ROMs`, so you'll want to also dump your BIOS files in this location as well.
+If you used the desktop-software method, the "system" directory of RetroArch is pre-configured to `/home/<user>/ROMs`, so you'll want to also dump your BIOS files in this location as well.
 
-#Disc Images
+# Disc Images
 ***
 
 Mednafen requires you to load games through CUE sheets. Ensure that the CUE sheet is properly set up in order for the game to run. See the Cue sheet (.cue) for more.
@@ -140,7 +133,7 @@ Mednafen requires you to load games through CUE sheets. Ensure that the CUE shee
 ***
 
 
-#Input
+# Input
 ***
 
 Below is all available known information for gamepad input and control. Please submit suggestions as an issues ticket.
@@ -212,7 +205,7 @@ log.txt  saves
 ```
 You can attach these logs to pastebin service (like Slexy or GitHub Gist). If you wish to upload to a paste services via the command line, see [Attaching and Submitting log files](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Attaching-and-submitting-log-files).
 
-##I Can't find my shader core! (source build only)
+## I Can't find my shader core! (source build only)
 Some shaders, such as eagle, are of a `.cg` not `.cgp` file extension/type. Loading shader presets only works with a `.cgp` file.
 
 To load cg files, load a cgp shader (i.e. one that you can see), increment the passes by 1 and then go to where it says N/A and navigate to the `.cg` file. Alternatively, you can change the first pass, but I suggest adding another pass to add this cg file.
