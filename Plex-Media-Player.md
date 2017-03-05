@@ -9,7 +9,6 @@ Due to a high pin value on the SteamOS packages (900), the required version of `
 Until then, or a better route is discovered, the following is required to install PlexMediaPlayer
 
 * The testing repository must be enabled
-* You must have a Plex Pass subscription
 
 Installation:
 
