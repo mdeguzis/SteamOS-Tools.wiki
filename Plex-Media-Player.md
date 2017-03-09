@@ -13,7 +13,7 @@ Until then, or a better route is discovered, the following is required to instal
 Installation:
 
 ```
-sudo apt-get install -t brewmaster_testing libass5
+sudo apt-get install -t brewmaster-testing libass5
 sudo apt-get install plexmediaplayer
 ```
 # Troubleshooting
