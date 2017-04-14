@@ -5,7 +5,7 @@
 
 #Welcome to the SteamOS-Tools wiki!
 <!--![SteamOS Banner](https://noplatform.files.wordpress.com/2013/09/steamos_logo.jpg)-->
-<img src="https://github.com/mdeguzis/SteamOS-Tools/raw/master/artwork/SteamOS-Tools.png"width=100%/>
+<img src="https://github.com/mdeguzis/SteamOS-Tools/raw/master/artwork/SteamOS-Tools.png" width=100%/>
 ***
 Here you can find information on SteamOS-Tools
 ***
