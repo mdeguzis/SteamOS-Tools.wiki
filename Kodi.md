@@ -1,7 +1,6 @@
 <p align=center><img src="https://raw.githubusercontent.com/mdeguzis/SteamOS-Tools/master/artwork/banners/Kodi.png" title="home" width=100% /><span></span></p>
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
 - [Usage](#usage)
