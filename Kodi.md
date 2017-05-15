@@ -103,3 +103,8 @@ Note: The SteamOS beta channel as recently (as of about 20151021) added the abil
 
 Prior info:  
 You will need Chrome installed. This still seems a bit buggy, and movies will not seem to launch. This is being looked into. More than likely, the Chrome window is not being presented front and center, a previous issue with the "Web apps" this repository also offers.
+
+## Controller input does not work in Kodi 17?
+
+Try installing the package kodi-peripheral-joystick via console:
+`apt-get install -f kodi-peripheral-joystick`
