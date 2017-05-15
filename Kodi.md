@@ -107,4 +107,5 @@ You will need Chrome installed. This still seems a bit buggy, and movies will no
 ## Controller input does not work in Kodi 17?
 
 Try installing the package kodi-peripheral-joystick via console:
+
 `apt-get install -f kodi-peripheral-joystick`
