@@ -108,4 +108,4 @@ You will need Chrome installed. This still seems a bit buggy, and movies will no
 
 Try installing the package kodi-peripheral-joystick via console:
 
-`apt-get install -f kodi-peripheral-joystick`
+`sudo apt-get install -f kodi-peripheral-joystick`
