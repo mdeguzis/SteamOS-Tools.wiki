@@ -48,32 +48,33 @@ Please note: This listing is not indicative of the entire software library avail
 * Stepmania
 
 ## Media
-* [Gameplay recording](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Gameplay-recording)
-* [Kodi Media Center](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Kodi)
+* [Gameplay recording](https://github.com/mdeguzis/SteamOS-Tools/wiki/Gameplay-recording)
+* [Kodi Media Center](https://github.com/mdeguzis/SteamOS-Tools/wiki/Kodi)
 * MPV (git)
 * OBS-Studio
 * [OpenPHT](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/OpenPHT)
-* [Plex Media Player](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Plex-Media-Player) (experimental manual build ok, but requires plexpass)
-* [Samba Shares](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Connecting-to-Samba-shares)
+* [Plex Media Player](https://github.commdeguzismdeguzis/SteamOS-Tools/wiki/Plex-Media-Player) (experimental manual build ok, but requires plexpass)
+* [Samba Shares](https://github.com/mdeguzis/SteamOS-Tools/wiki/Connecting-to-Samba-shares)
 * Skype
-* [Web Apps](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Web-Apps)
+* [Web Apps](https://github.com/mdeguzis/SteamOS-Tools/wiki/Web-Apps)
 
 ## Miscellaneous
-* [Using testing environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
-* [Videos and tutorials](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Videos-and-Tutorials)
-* [VMware setup notes](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
-* [WINE on SteamOS](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/WINE)
+* [Using testing environments](https://github.com/mdeguzis/SteamOS-Tools/wiki/Test-Environments)
+* [Videos and tutorials](https://github.com/mdeguzis/SteamOS-Tools/wiki/Videos-and-Tutorials)
+* [VMware setup notes](https://github.com/mdeguzis/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
+* [WINE on SteamOS](https://github.com/mdeguzis/SteamOS-Tools/wiki/WINE)
 
 ## Utilities
 * DS4drv
-* [On-screen FPS stats](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Viewing-FPS-Stats)
-* [Pairing PS3 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS3-controllers)
-* [Pairing PS4 controllers](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Pairing-PS4-controllers)
+* [Moltengamepad](https://github.com/mdeguzis/SteamOS-Tools/wiki/Moltengamepad)
+* [On-screen FPS stats](https://github.com/mdeguzis/SteamOS-Tools/wiki/Viewing-FPS-Stats)
+* [Pairing PS3 controllers](https://github.com/mdeguzis/SteamOS-Tools/wiki/Pairing-PS3-controllers)
+* [Pairing PS4 controllers](https://github.com/mdeguzis/SteamOS-Tools/wiki/Pairing-PS4-controllers)
 * Qtsixa
-* [Rebuilding Ubuntu packages](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
-* [Session-switching](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Session-Switching)
-* [SteamOS Mega Downloader](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-Mega-Downloader)
-* [SteamOS stats tool](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/SteamOS-stats-tool)
-* [Test Environments](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Test-Environments)
-* [Transferring ROMs to SteamOS](https://github.com/ProfessorKaos64/SteamOS-Tools/wiki/Transferring-ROMs-to-SteamOS)
+* [Rebuilding Ubuntu packages](https://github.com/mdeguzis/SteamOS-Tools/wiki/Rebulding-Ubuntu-packages-for-SteamOS)
+* [Session-switching](https://github.com/mdeguzis/SteamOS-Tools/wiki/Session-Switching)
+* [SteamOS Mega Downloader](https://github.com/mdeguzis/SteamOS-Tools/wiki/SteamOS-Mega-Downloader)
+* [SteamOS stats tool](https://github.com/mdeguzis/SteamOS-Tools/wiki/SteamOS-stats-tool)
+* [Test Environments](https://github.com/mdeguzis/SteamOS-Tools/wiki/Test-Environments)
+* [Transferring ROMs to SteamOS](https://github.com/mdeguzis/SteamOS-Tools/wiki/Transferring-ROMs-to-SteamOS)
 * Xwiimote
