@@ -14,9 +14,7 @@
 
 # About
 ***
-Itch.io is an _in progress_ desktop application that you can download and run games from itch.io with. Additionally you should be able to update games and get notified when games are updated. The goal is not to replace the itch.io website.
-
-Currently, for whatever technical reason, the default Itch.io client will not open as a non-Steam game. Works is being done to attempt to allow Itch.io client to be launched from SteamOS (under BPM). This likely has to do with steamcompmgr hijinks, or how the application presents itself, as the same sort of situation applies to Chrome. Everything here is "hacky" at the moment, and is not officially sanctioned by the [Itch.io team](https://github.com/itchio).
+Itch.io is a desktop application that you can download and run games from itch.io with. Additionally you should be able to update games and get notified when games are updated. The goal is not to replace the itch.io website.
 
 The current implementation below uses Xephyr.
 
@@ -27,18 +25,12 @@ If you are interested in reviewing SteamoS logs regarding launching the original
 * [/tmp/dumps/steam_stdout.txt](http://slexy.org/view/s21zZgSOig)
 * [strace](http://slexy.org/view/s21DaDqHN4)
 
-# Key files
-For historical purposes, the files/functions below are involved in the current implementation:
-
-* [desktop file](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/desktop-files/itchio.desktop)
-* [debug desktop file](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/cfgs/desktop-files/itchio-debug.desktop)
-* [ep_install_itchio](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/scriptmodules/extra-pkgs.shinc#L192) 
-* [Itch.io launcher](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/launchers/itchio-launche)
-* [Itch.io debug launcher (logs to /tmp)](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/launchers/itchio-strace)
-
 # Installing
 ***
-Due to current issues building from scratch (uses newer Sid packages), a precompiled Debian package is installed and configured by the desktop-software.sh script hook. See `ep_install_itchio` [here](https://github.com/ProfessorKaos64/SteamOS-Tools/blob/brewmaster/scriptmodules/extra-pkgs.shinc#L192). 
+Due to current issues building from scratch (uses newer Sid packages), a precompiled Debian package is available:
+```
+sudo apt-get install itch
+```
 
 **Currently Itch.io functions in Desktop Mode, but not fully in BPM yet**
 
@@ -51,13 +43,27 @@ Add "Itch.io" as a non-Steam game in Settings > Add Library Shortcut.
 
 # Issues
 ***
-This application is under heavy development. 
 
 ## I get "Error on login: socket hang up"
-This often happens with nNetwork issues. Reboot SteamOS.
+This often happens with Network issues. Reboot SteamOS.
 
 log:  http://slexy.org/view/s20Bbqig1m  
 See: [this issues ticket](https://github.com/itchio/itch/issues/120) on the Itch.io github tracker.   
 
-## I can't launch games after installing them on SteamOS BPM
-This is being actively looked at. Games launch in Desktop mode, but not BPM.
+## I cannot add Itch.io from System > Add Library Shortcut
+Desktop files for SteamOS cannot have spaces in the Exec line (see [here](https://github.com/mdeguzis/SteamOS-Tools/wiki/Working-with-non-Steam-games)). You will need to edit the desktop file after installation:
+
+Open the file as root
+```
+sudo vim /usr/share/applications/io.itch.itch.desktop
+```
+
+Change
+```
+Exec=itch %U
+```
+
+To
+```
+Exec=itch
+```
