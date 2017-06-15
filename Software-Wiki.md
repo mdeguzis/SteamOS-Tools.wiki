@@ -63,6 +63,7 @@ Please note: This listing is not indicative of the entire software library avail
 * [Videos and tutorials](https://github.com/mdeguzis/SteamOS-Tools/wiki/Videos-and-Tutorials)
 * [VMware setup notes](https://github.com/mdeguzis/SteamOS-Tools/wiki/VMware-Workstation-Configurations)
 * [WINE on SteamOS](https://github.com/mdeguzis/SteamOS-Tools/wiki/WINE)
+* [Working with non-Steam games](https://github.com/mdeguzis/SteamOS-Tools/wiki/Working-with-non-Steam-games)
 
 ## Utilities
 * DS4drv
