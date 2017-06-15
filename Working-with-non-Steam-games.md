@@ -13,10 +13,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-Table of Contents
-* [About](#about)
-* [How-To List](how-to-list)
-
 # About
 This page contains useful information for running non-Steam games on SteamOS. Please try to keep this to Linux-native applications and games. 
 
