@@ -7,6 +7,8 @@
 - [Community-made launcher files](#community-made-launcher-files)
 - [Set user passwords](#set-user-passwords)
 - [Install the required software](#install-the-required-software)
+  - [playonlinux vs. playonlinux-unstable](#playonlinux-vs-playonlinux-unstable)
+  - [Installation commands](#installation-commands)
 - [Install Steam under the "steam" user with PlayOnLinux](#install-steam-under-the-steam-user-with-playonlinux)
   - [Installing Steam for Windows (under POL):](#installing-steam-for-windows-under-pol)
   - [Correcting the Wine version for the Steam application (optional)](#correcting-the-wine-version-for-the-steam-application-optional)
@@ -19,6 +21,7 @@
     - [GAME_EXE](#game_exe)
   - [An Example game launcher](#an-example-game-launcher)
   - [Adding the desktop shortcut](#adding-the-desktop-shortcut)
+  - [Adding the game to SteamOS / BPM](#adding-the-game-to-steamos--bpm)
 - [Demo test video](#demo-test-video)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->

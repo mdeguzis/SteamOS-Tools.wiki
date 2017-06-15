@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Troubleshooting](#troubleshooting)
+  - [I can't launch the game, even after generating the WAD files](#i-cant-launch-the-game-even-after-generating-the-wad-files)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 
 Doom64EX is a reverse-engineering project aimed to recreate Doom64 as close as possible with additional modding features.

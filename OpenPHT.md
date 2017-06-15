@@ -5,7 +5,6 @@
 - [About](#about)
 - [Information](#information)
 - [Packaging links](#packaging-links)
-  - [Installation via traditional apt-get](#installation-via-traditional-apt-get)
   - [Manual installation to test](#manual-installation-to-test)
 - [Test Hardware](#test-hardware)
   - [Test setup 1](#test-setup-1)

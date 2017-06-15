@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Installation](#installation)
+- [Troubleshooting](#troubleshooting)
+  - [Known Issues](#known-issues)
+    - [Error details: Uncaught TypeError: Cannot read property 'webChannelTransport' of undefined](#error-details-uncaught-typeerror-cannot-read-property-webchanneltransport-of-undefined)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About 
 
 Notes and instructions for using Plex Media Player with SteamOS

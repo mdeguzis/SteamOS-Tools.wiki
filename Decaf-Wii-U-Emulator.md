@@ -1,3 +1,15 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Warning!](#warning)
+- [Decaf](#decaf)
+- [File formats](#file-formats)
+- [Running games](#running-games)
+- [Demo videos](#demo-videos)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Warning!
 
 Decaf is an **experimental** research project

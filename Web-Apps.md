@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Notice!](#notice)
+  - [Supported gamepads](#supported-gamepads)
+  - [Gamepad](#gamepad)
+  - [Logs](#logs)
+  - [Common issues](#common-issues)
+  - [Issue 1: The Google Chrome window for the web app does not cover the entire screen.](#issue-1-the-google-chrome-window-for-the-web-app-does-not-cover-the-entire-screen)
+  - [Issue 2: Exiting Web Apps does not seem to work](#issue-2-exiting-web-apps-does-not-seem-to-work)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Notice!
 
 As of 20151020, in the latest Steam Client beta, and SteamOS beta itself, Netflix and other DRM-protected content (e.g. Amazon video) now work in the native SteamOS browser! You can reference this [short video](https://www.youtube.com/upload) I put together.

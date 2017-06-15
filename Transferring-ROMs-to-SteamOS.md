@@ -3,9 +3,10 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
-- [Local transfer](#local-transfer)
-- [SSH ROM transfer](#ssh-rom-transfer)
-    - [Prompts](#prompts)
+- [Local transfer from your SteamOS installation](#local-transfer-from-your-steamos-installation)
+- [Using SSH (preferred)](#using-ssh-preferred)
+- [Using sshfs to mount the remote directory on your HOST machine](#using-sshfs-to-mount-the-remote-directory-on-your-host-machine)
+- [Using Samba / Graphical file browser](#using-samba--graphical-file-browser)
 - [Please note](#please-note)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->

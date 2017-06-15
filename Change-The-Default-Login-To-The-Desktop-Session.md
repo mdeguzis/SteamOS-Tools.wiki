@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [How To](#how-to)
+- [Source](#source)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 This is really only useful for testing, or those who must rely on VirtualBox (or wish to) for tinkering with SteamOS. Under VirtualBox, the default steamos-session is very slow. Therefore, it is ideal to use desktop mode as the default session.
 

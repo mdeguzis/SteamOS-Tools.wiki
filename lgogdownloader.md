@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Usage](#usage)
+- [Common issues](#common-issues)
+  - [Login fails with "SSL certificate problem: unable to get local issuer certificate"](#login-fails-with-ssl-certificate-problem-unable-to-get-local-issuer-certificate)
+  - [HTTP Login Failed due to reCAPTCHA](#http-login-failed-due-to-recaptcha)
+- [Exporting cookies](#exporting-cookies)
+  - [Chrome](#chrome)
+  - [Chrome (Android)](#chrome-android)
+  - [Firefox](#firefox)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 
 Unofficial GOG downloader.

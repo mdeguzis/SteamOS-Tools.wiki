@@ -3,12 +3,13 @@
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [About](#about)
-- [BlueZ method](#bluez-method)
+- [BlueZ method (preferred)](#bluez-method-preferred)
   - [Prerequisites](#prerequisites)
   - [Pairing](#pairing)
 - [ds4drv method](#ds4drv-method)
   - [Prerequisites](#prerequisites-1)
   - [Installing](#installing)
+  - [Enabling the ds4drv service](#enabling-the-ds4drv-service)
   - [Pairing](#pairing-1)
 - [Please note](#please-note)
 

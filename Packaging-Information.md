@@ -4,13 +4,13 @@
 
 - [About](#about)
 - [Package listings](#package-listings)
-- [Packages sourced by PPA's](#packages-sourced-by-ppas)
+- [Backports packages](#backports-packages)
 - [Binary-only packages](#binary-only-packages)
+- [Packages sourced by PPA's](#packages-sourced-by-ppas)
 - [Notes regarding Ubuntu vs. Debian releases](#notes-regarding-ubuntu-vs-debian-releases)
 - [Known external deb-src URLs and GPG key strings](#known-external-deb-src-urls-and-gpg-key-strings)
   - [Ubuntu packages](#ubuntu-packages)
-  - [Backports packages](#backports-packages)
-  - [Binary-only packages](#binary-only-packages)
+  - [Binary-only packages](#binary-only-packages-1)
     - [Spotify](#spotify)
 - [Annotations](#annotations)
 

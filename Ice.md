@@ -1,3 +1,24 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Getting Started](#getting-started)
+- [Emulators](#emulators)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Running Ice](#running-ice)
+- [So, why do I have to stop Steam?](#so-why-do-i-have-to-stop-steam)
+- [Adding ROMs](#adding-roms)
+- [Removing ROMs / Categories added to to SteamOS](#removing-roms--categories-added-to-to-steamos)
+- [Demo videos](#demo-videos)
+- [Removal](#removal)
+- [Troubleshooting](#troubleshooting)
+  - [Input is not working for some external emulators](#input-is-not-working-for-some-external-emulators)
+  - [Write access errors](#write-access-errors)
+  - [steamwebhelper issues running on a seperate TTY](#steamwebhelper-issues-running-on-a-seperate-tty)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ![Example of Ice](https://raw.githubusercontent.com/scottrice/Ice/master/ice-example.png "Example")
 
 #ice-steamos

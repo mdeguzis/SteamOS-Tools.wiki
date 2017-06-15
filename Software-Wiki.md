@@ -4,6 +4,7 @@
 
 - [Summary](#summary)
 - [Upgrading](#upgrading)
+- [Artwork for software](#artwork-for-software)
 - [Software wiki pages](#software-wiki-pages)
   - [Main](#main)
   - [Games / Gaming](#games--gaming)

@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Resources](#resources)
+- [Steam integration](#steam-integration)
+- [Running the base Lutris client in SteamOS BPM](#running-the-base-lutris-client-in-steamos-bpm)
+- [Kodi integration](#kodi-integration)
+  - [Install](#install)
+  - [Development](#development)
+  - [About](#about-1)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 Lutris is an open source gaming platform for GNU/Linux. It makes gaming on Linux easier by taking care of managing, installing and providing optimal settings for games.Lutris does not sell games, you have to provide your own copy of the games unless they are Open Source or Freeware. The games can be installed anywhere you want on your system, the tool does not impose anything.
 

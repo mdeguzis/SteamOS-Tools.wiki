@@ -2,13 +2,13 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [!!! THIS PAGE IS WIP !!!](#-this-page-is-wip-)
 - [About](#about)
 - [Key files](#key-files)
 - [Set user passwords](#set-user-passwords)
 - [Install the required software](#install-the-required-software)
-- [Install Steam under the "steam" user with PlayOnLinux](#install-steam-under-the-steam-user-with-playonlinux)
-  - [Installing Steam for Windows (under POL):](#installing-steam-for-windows-under-pol)
-  - [Correcting the Wine version for the Steam application (optional)](#correcting-the-wine-version-for-the-steam-application-optional)
+- [Install Steam under the "steam" user with CrossOver Linux](#install-steam-under-the-steam-user-with-crossover-linux)
+  - [Installing Steam for Windows (under CrossOver Linux):](#installing-steam-for-windows-under-crossover-linux)
 - [Install your games](#install-your-games)
 - [Adding your Steam-Wine games to SteamOS / BPM](#adding-your-steam-wine-games-to-steamos--bpm)
   - [Configuring the launcher](#configuring-the-launcher)
@@ -18,6 +18,7 @@
     - [GAME_EXE](#game_exe)
   - [An Example game launcher](#an-example-game-launcher)
   - [Adding the desktop shortcut](#adding-the-desktop-shortcut)
+  - [Adding the game to SteamOS / BPM](#adding-the-game-to-steamos--bpm)
 - [Demo test video](#demo-test-video)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->

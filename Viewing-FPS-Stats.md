@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Viewing FPS stats on SteamOS](#viewing-fps-stats-on-steamos)
+  - [Voglperf](#voglperf)
+  - [Using your Xbox 360 gamepad](#using-your-xbox-360-gamepad)
+  - [Manually running `steamos-displayfps.sh` over SSH](#manually-running-steamos-displayfpssh-over-ssh)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Viewing FPS stats on SteamOS
 Viewing FPS stats on SteamOS is not straightforward at the moment. This is also true for Big Picture Mode users. You may have tried enabling FPS stats in the desktop client in the ordinary Steam for Linux client, only to find that doesn't show up in BPM. You have some options with the custom compositor in SteamOS. One of the following below _should_ work for you.
 

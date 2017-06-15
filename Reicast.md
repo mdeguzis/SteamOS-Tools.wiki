@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Emulator: Reicast](#emulator-reicast)
+- [ROMS](#roms)
+- [BIOS](#bios)
+- [Video Setup Guide](#video-setup-guide)
+- [Tweaks](#tweaks)
+- [VMUs](#vmus)
+- [Controls](#controls)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Cloned from: https://github.com/retropie/retropie-setup/wiki/Dreamcast
 
 ***

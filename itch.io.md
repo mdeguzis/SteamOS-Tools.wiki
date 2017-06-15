@@ -4,11 +4,10 @@
 
 - [About](#about)
 - [Native client logs](#native-client-logs)
-- [Key files](#key-files)
 - [Installing](#installing)
 - [Issues](#issues)
   - [I get "Error on login: socket hang up"](#i-get-error-on-login-socket-hang-up)
-  - [I can't launch games after installing them on SteamOS BPM](#i-cant-launch-games-after-installing-them-on-steamos-bpm)
+  - [I cannot add Itch.io from System > Add Library Shortcut](#i-cannot-add-itchio-from-system--add-library-shortcut)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 

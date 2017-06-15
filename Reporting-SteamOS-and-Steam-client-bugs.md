@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+        - [SteamOS issues](#steamos-issues)
+        - [Steam for Linux client issues](#steam-for-linux-client-issues)
+- [Gather data for a bug submission](#gather-data-for-a-bug-submission)
+- [Gist clients](#gist-clients)
+- [Editor Support](#editor-support)
+- [Command Line](#command-line)
+- [OS X](#os-x)
+- [Bloggin'](#bloggin)
+- [More](#more)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 It is important that bugs and issues with SteamOS or the Linux client are reported to Valve to be seen and heard. While submitting a bug is important, what is more important, is that you provide a good explanation with proper details. Also important, is *where* you submit this report.
 
 Please first see the SteamOS community tracker [README](https://github.com/ValveSoftware/SteamOS/blob/master/README.md)

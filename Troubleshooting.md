@@ -6,7 +6,6 @@
 - [Debugging SteamOS-Tools package issues](#debugging-steamos-tools-package-issues)
 - [Debugging SteamOS upgrade issues](#debugging-steamos-upgrade-issues)
   - [Digging further down the rabbit hole**](#digging-further-down-the-rabbit-hole)
-  - [Examples of logs with issues](#examples-of-logs-with-issues)
   - [Learn more](#learn-more)
 - [Script [NAME] doesn't work! Fix it!](#script-name-doesnt-work-fix-it)
 - [I can't install [PACKAGE_NAME] after adding the extra repositories!](#i-cant-install-package_name-after-adding-the-extra-repositories)

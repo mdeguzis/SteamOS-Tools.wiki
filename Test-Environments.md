@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Using a Debian chroot](#using-a-debian-chroot)
+  - [Usage](#usage)
+  - [OS Types:](#os-types)
+  - [Releases](#releases)
+  - [Arch](#arch)
+  - [Please note](#please-note)
+- [Using docker](#using-docker)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Using a Debian chroot
 ***
 This option builds a Debian Wheezy/Jessie, or SteamOS (brewmaster) chroot for testing. Currently _**only**_ available for use on Debian-based Linux distributions.

@@ -1,3 +1,18 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [About](#about)
+- [Use Cases](#use-cases)
+  - [WiiMote](#wiimote)
+  - [Steam controller](#steam-controller)
+  - [JoyCon](#joycon)
+  - [Your own concoction](#your-own-concoction)
+- [How to install](#how-to-install)
+- [How to run](#how-to-run)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # About
 
 This page details installation and usage of Moltengamepad on SteamOS

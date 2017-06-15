@@ -2,8 +2,7 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [About](#about)
-- [Usage](#usage)
+
   - [Installation via packaged source build](#installation-via-packaged-source-build)
   - [Building from source code:](#building-from-source-code)
 - [Adding to SteamOS](#adding-to-steamos)
@@ -13,6 +12,7 @@
 - [Controls and Navigation](#controls-and-navigation)
 - [Troubleshooting](#troubleshooting)
   - [Netflixbmc will not launch movies?](#netflixbmc-will-not-launch-movies)
+  - [Controller input does not work in Kodi 17?](#controller-input-does-not-work-in-kodi-17)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 #About

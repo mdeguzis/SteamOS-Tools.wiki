@@ -7,7 +7,6 @@
 - [Usage](#usage)
 - [Additional arguments](#additional-arguments)
 - [Volglperf](#volglperf)
-    - [Be Warned:](#be-warned)
 - [Please note](#please-note)
 - [For more information on Voglperf](#for-more-information-on-voglperf)
 
