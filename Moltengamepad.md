@@ -62,4 +62,51 @@ There is also an MG-Files repo with examples for profiles and gendevice mappings
 Install the `moltengamepad` package from the SteamOS Tools `brewmaster main` repository.
 
 # How to run
-TBD
+
+## Run manually
+To start moltengamepad, execute this as the `steam` user:
+```
+moltengamepad --daemon --load-plugins --num-gamepads 1 --no-make-keys
+```
+
+Flags:
+* `--daemon`: runs the process it in the background
+* `--load-plugins` loads controller plugins, when not supplied, no non-generic controllers are detected
+* `--num-gamepads` number of virtual gamepad devices (slots) that are created when MG starts
+* `--no-make-keys` prevents MG from creating a virtual keyboard device, if you want to map your controllers to keyboard events, leave out this option
+
+## Run as a systemd service
+
+MG has a systemd service file upstream at: https://github.com/jgeumlek/MoltenGamepad/blob/master/installation/systemuser/systemd.service
+
+However, that one is specific to the [system user installation method](https://github.com/jgeumlek/MoltenGamepad/tree/master/installation/systemuser). The `moltengamepad` package in the SteamOS-Tools repo is package the simpler [single user installation method](https://github.com/jgeumlek/MoltenGamepad/tree/master/installation/singleuser).
+
+Using this single user installation method, a simpler service file suffices for our use case:
+```
+[Unit]
+Description=MoltenGamepad
+After=network.target
+After=bluetooth.target
+
+[Service]
+User=steam
+Type=forking
+ExecStart=/usr/bin/moltengamepad --daemon --load-plugins --num-gamepads 1 --no-make-keys
+
+[Install]
+WantedBy=default.target
+```
+
+To enable this service:
+* Put the above into `/etc/systemd/system/moltengamepad.service`
+* Run `systemctl daemon-reload` to have systemd pick up the new service file
+* Run `systemctl start moltengamepad` to start the service
+* Run `systemctl enable moltengamepad` to enable the service to start automatically on boot
+
+More systemd operations:
+* Run `systemctl status moltengamepad` to check the service status
+* Run `journalctl -u moltengamepad` to show the service's logs
+* Run `systemctl stop moltengamepad` to stop the service
+
+# Known probems
+**[June 2017]** Recent versions of the Steam client have introduced regressions in multi-controller handling. Sometimes generic controllers will hide the Steam controller in games (but not in the Big Picture Mode interface). The nature of MG constantly exposing a generic gamepad to the system can lead to your Steam controller being unavailable to certain games, especially if they do not have multi-gamepad support. To work around this problem if you encounter it, turn off the moltengamepad service to restore normal Stream Controller operation.
