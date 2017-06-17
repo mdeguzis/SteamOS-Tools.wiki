@@ -20,10 +20,10 @@ This page details installation and usage of Moltengamepad on SteamOS
 Moltengamepad (MG) is an input remapper that can create virtual input devices that forwards events from one or more source input devices (gamepads). In that sense, it is not unlike Steam's controller mapping.
 
 Moltengamepad currently supports the following physical source input devices:
-* WiiMotes (incl. accessories)
-* Steam controllers
-* JoyCons (rudimentary)
-* Any generic input device via custom `gendevice` mappings
+* [WiiMotes](https://github.com/jgeumlek/MoltenGamepad/tree/master/source/plugin/wiimote) (incl. accessories)
+* [Steam controllers](https://github.com/jgeumlek/MoltenGamepad/tree/master/source/plugin/steamcontroller)
+* [JoyCons](https://github.com/jgeumlek/MoltenGamepad/tree/master/source/plugin/joycon) (rudimentary)
+* Any [generic input device] (https://github.com/jgeumlek/MoltenGamepad/blob/master/documentation/gendev.md) via custom `gendevice` mappings
 
 Moltengamepad currently supports mapping events from these source input devices to the following virtual input devices:
 * Generic Gamepad
