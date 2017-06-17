@@ -66,14 +66,17 @@ Install the `moltengamepad` package from the SteamOS Tools `brewmaster main` rep
 ## Run manually
 To start moltengamepad, execute this as the `steam` user:
 ```
-moltengamepad --daemon --load-plugins --num-gamepads 1 --no-make-keys
+moltengamepad --daemon --load-plugins --num-gamepads 1
 ```
 
 Flags:
 * `--daemon`: runs the process it in the background
 * `--load-plugins` loads controller plugins, when not supplied, no non-generic controllers are detected
-* `--num-gamepads` number of virtual gamepad devices (slots) that are created when MG starts
+* `--num-gamepads` number of virtual gamepad devices (slots) that are created when MG starts, change this to your needs
+
+Other interesting flags:
 * `--no-make-keys` prevents MG from creating a virtual keyboard device, if you want to map your controllers to keyboard events, leave out this option
+* `--mimic-xpad` expose virtual controllers as Xbox controllers instead of as generic controllers
 
 ## Run as a systemd service
 
@@ -91,7 +94,7 @@ After=bluetooth.target
 [Service]
 User=steam
 Type=forking
-ExecStart=/usr/bin/moltengamepad --daemon --load-plugins --num-gamepads 1 --no-make-keys
+ExecStart=/usr/bin/moltengamepad --daemon --load-plugins --num-gamepads 1
 
 [Install]
 WantedBy=default.target
@@ -107,6 +110,31 @@ More systemd operations:
 * Run `systemctl status moltengamepad` to check the service status
 * Run `journalctl -u moltengamepad` to show the service's logs
 * Run `systemctl stop moltengamepad` to stop the service
+
+# How to configure
+
+## Configuration files
+
+The configuration folder of MG is at `/etc/xdg/moltengamepad`
+
+There's documentation about the configuration files in the MG repo: https://github.com/jgeumlek/MoltenGamepad/tree/master/documentation
+
+## Configure what plugins to load
+
+By default, the `moltengamepad` package in the SteamOS-Tools repo loads all available gamepad drivers. They reside as separate files in the `/usr/lib/moltengamepad` folder:
+```
+example.so
+joycon.so
+steamcontroller.so
+wiimote.so
+```
+
+Depending on your use case, you might want to disable some of these. For example, when you have a WiiMote and a Steam controller connected and run MG with support for both, MG will hide your Steam controller from the Steam client and will instead expose it as a generic gamepad. If you would rather like to have the Steam client handle the Steam controller and MG only handle the WiiMote, you need to disable the Steam controller support in MG.
+
+To control what plugins to load:
+* `rm /etc/xdg/moltengamepad/plugins` to delete the link referring to all available plugins
+* `ln -s /usr/lib/moltengamepad/wiimote.so /etc/xdg/moltengamepad/plugins/` to link a specific plugin library into the plugin configuration folder (exemplified here by the WiiMote plugin)
+* Restart moltengamepad
 
 # Known probems
 **[June 2017]** Recent versions of the Steam client have introduced regressions in multi-controller handling. Sometimes generic controllers will hide the Steam controller in games (but not in the Big Picture Mode interface). The nature of MG constantly exposing a generic gamepad to the system can lead to your Steam controller being unavailable to certain games, especially if they do not have multi-gamepad support. To work around this problem if you encounter it, turn off the moltengamepad service to restore normal Stream Controller operation.
