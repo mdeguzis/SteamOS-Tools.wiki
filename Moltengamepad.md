@@ -23,7 +23,7 @@ Moltengamepad currently supports the following physical source input devices:
 * [WiiMotes](https://github.com/jgeumlek/MoltenGamepad/tree/master/source/plugin/wiimote) (incl. accessories)
 * [Steam controllers](https://github.com/jgeumlek/MoltenGamepad/tree/master/source/plugin/steamcontroller)
 * [JoyCons](https://github.com/jgeumlek/MoltenGamepad/tree/master/source/plugin/joycon) (rudimentary)
-* Any [generic input device] (https://github.com/jgeumlek/MoltenGamepad/blob/master/documentation/gendev.md) via custom `gendevice` mappings
+* Any [generic input device](https://github.com/jgeumlek/MoltenGamepad/blob/master/documentation/gendev.md) via custom `gendevice` mappings
 
 Moltengamepad currently supports mapping events from these source input devices to the following virtual input devices:
 * Generic Gamepad
