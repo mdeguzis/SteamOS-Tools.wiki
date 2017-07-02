@@ -66,3 +66,17 @@ To
 ```
 Exec=itch
 ```
+
+Example:
+```
+[Desktop Entry]
+Encoding=UTF-8
+Type=Application
+Name=Itch
+Comment=Itch.io client
+Exec=itch
+Icon=itch
+Terminal=false
+Categories=Applications;Games;
+Keywords=games;itchio;
+```
