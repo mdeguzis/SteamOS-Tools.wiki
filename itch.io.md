@@ -34,8 +34,29 @@ sudo apt-get install itch
 **Currently Itch.io functions in Desktop Mode, but not fully in BPM yet**
 
 ```
-cd SteamOS-Tools
-./desktop-software.sh install itchio
+sudo cp SteamOS-Tools/launchers/itchio-launcher /usr/bin/itchio-launcher
+```
+
+Create a desktop file:
+```
+
+Open the file as root
+```
+sudo vim /usr/share/applications/itch-launcher.desktop
+```
+
+Example:
+```
+[Desktop Entry]
+Encoding=UTF-8
+Type=Application
+Name=Itch Launhcer
+Comment=Itch.io client Launcher
+Exec=itchio-launcher
+Icon=itch
+Terminal=false
+Categories=Applications;Games;
+Keywords=games;itchio;
 ```
 
 Add "Itch.io" as a non-Steam game in Settings > Add Library Shortcut.
@@ -50,6 +71,9 @@ log:  http://slexy.org/view/s20Bbqig1m
 See: [this issues ticket](https://github.com/itchio/itch/issues/120) on the Itch.io github tracker.   
 
 ## I cannot add Itch.io from System > Add Library Shortcut
+
+Note: These instructions are for the "vanilla" Itch install only.
+
 Desktop files for SteamOS cannot have spaces in the Exec line (see [here](https://github.com/mdeguzis/SteamOS-Tools/wiki/Working-with-non-Steam-games)). You will need to edit the desktop file after installation:
 
 Open the file as root
