@@ -1,14 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-  - [Main documentation List](#main-documentation-list)
-- [Hardware](#hardware)
-- [Software](#software)
-- [External Links](#external-links)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 <p align=center><img src="https://raw.githubusercontent.com/mdeguzis/SteamOS-Tools/master/artwork/icons/steamos.png" title="home" width="30" height="30" /><span>[[HOME | Home]]</span></p>
 
 ##### Main documentation List
