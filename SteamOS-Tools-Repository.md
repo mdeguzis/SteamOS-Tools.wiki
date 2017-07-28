@@ -89,3 +89,9 @@ sudo cp "$scriptdir/cfgs/apt/60-unattended-steamos-tools" "/etc/apt/apt.conf.d/
 ***
 
 If you or anyone should see a package that is out of date, please let me know. I will try to accomdate updating it in a reasonable amount of time. You can do this by submitting an issues ticket. Most packages that are rebuilt from Ubuntu, are of the Trust release, but this is subject to change.
+
+# Flatpak
+
+Now that Flatpak core software is availale via the SteamOS beta OS channel (Valve), investigation and testing is underway to transition applicable packages produced here from packages.libregeek.org. This will only be done for those not available on [Flathub](https://flathub.org/). Those that present too many issues will remain Debian packages.
+
+See: [Flatpak Tracker](https://github.com/mdeguzis/SteamOS-Tools/wiki/Flatpak-Tracker)
