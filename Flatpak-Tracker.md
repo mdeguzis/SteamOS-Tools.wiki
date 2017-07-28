@@ -458,7 +458,7 @@ brewmaster|main|amd64| python-wxgtk2.8-dbg 2.8.12.1+dfsg2-2ubuntu2
 brewmaster|main|amd64| q4wine 1.3.3+git+bsos-1
 brewmaster|main|amd64| qt5-gtk-platformtheme 5.7.0+git+bsos-1
 brewmaster|main|amd64| repo 0.20160414+git+bsos-1
-brewmaster|main|amd64| retroarch 1.6.0+git20170606.f14473fd2~1 [yes](https://github.com/flathub/org.libretro.RetroArch) | N/A
+brewmaster|main|amd64| retroarch 1.6.0+git20170606.f14473fd2~1 | [yes](https://github.com/flathub/org.libretro.RetroArch) | N/A
 brewmaster|main|amd64| retroarch-assets 0.1+git20170606.81d5e3e~1
 brewmaster|main|amd64| retroarch-cg2glsl 1.3.6+git+bsos3
 brewmaster|main|amd64| retroarch-dbg 1.6.0+git20170606.f14473fd2~1
