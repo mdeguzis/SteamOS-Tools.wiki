@@ -2,6 +2,10 @@
 
 This page was established to track Flatpak packages that will be assessed for use with SteamOS.
 
+# Development
+
+It is unknown at this time if existing Flatpak applications will be forked to add small customization for SteamOS (desktop files, banner images for BPM, tweaks etc...).
+
 # Tracker
 Note: This is a dump of brewmaster main/games from http://packages.libregeek.org/steamos-tools/package_lists/. It includes many sub-packages. Testing packages will not be listed at this time.
 
