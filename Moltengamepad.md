@@ -137,4 +137,4 @@ To control what plugins to load:
 * Restart moltengamepad
 
 # Known probems
-**[June 2017]** Recent versions of the Steam client have introduced regressions in multi-controller handling. Sometimes generic controllers will hide the Steam controller in games (but not in the Big Picture Mode interface). The nature of MG constantly exposing a generic gamepad to the system can lead to your Steam controller being unavailable to certain games, especially if they do not have multi-gamepad support. To work around this problem if you encounter it, turn off the moltengamepad service to restore normal Stream Controller operation.
+**[Oct 2017]** None (an earlier problem in multi controller support in Steam has been resolved)
