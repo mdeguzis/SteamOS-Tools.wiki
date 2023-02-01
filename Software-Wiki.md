@@ -11,6 +11,7 @@
   - [Media](#media)
   - [Miscellaneous](#miscellaneous)
   - [Utilities](#utilities)
+  - [Emulation](#emulation)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -80,3 +81,7 @@ Please note: This listing is not indicative of the entire software library avail
 * [Test Environments](https://github.com/mdeguzis/SteamOS-Tools/wiki/Test-Environments)
 * [Transferring ROMs to SteamOS](https://github.com/mdeguzis/SteamOS-Tools/wiki/Transferring-ROMs-to-SteamOS)
 * Xwiimote
+
+## Emulation
+
+* [Xenia on SteamOS](https://github.com/mdeguzis/SteamOS-Tools/wiki/Xenia-on-SteamOS)
