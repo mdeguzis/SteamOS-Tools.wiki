@@ -40,6 +40,10 @@
 
 You can now return to game mode / SteamOS
 
+## Game Compatibility / Why isn't X working in the game?
+
+See: https://github.com/xenia-project/game-compatibility
+
 ## Helpful Tips and Tricks
 
 ### Fullscreen / Issue: game starts in background
