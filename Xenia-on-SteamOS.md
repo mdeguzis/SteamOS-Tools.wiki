@@ -1,5 +1,3 @@
-# Xenia on SteamOS
-
 ## Please read
 
 * NOTE: This guide is intended for SteamOS 3 on the Steam Deck using Xenia Canary Experimental.
